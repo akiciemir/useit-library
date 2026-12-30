@@ -1,0 +1,110 @@
+Third-party notices for donchitos/claude-code-game-studios
+
+Source: https://github.com/donchitos/claude-code-game-studios at commit abc0de79d6ceb0b5d7aa693945849b3937afbe6a
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/donchitos/claude-code-game-studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Donchitos
+
+Applies to:
+  skills/ai-agents/skill-authoring/donchitos__claude-code-game-studios__skill-improve
+  skills/ai-agents/skill-authoring/donchitos__claude-code-game-studios__skill-test
+  skills/ai-agents/workflow-packs/donchitos__claude-code-game-studios__help
+  skills/design/ux-research/donchitos__claude-code-game-studios__ux-design
+  skills/design/ux-research/donchitos__claude-code-game-studios__ux-review
+  skills/devops/ci-cd/donchitos__claude-code-game-studios__release-checklist
+  skills/engineering/architecture/donchitos__claude-code-game-studios__architecture-decision
+  skills/engineering/architecture/donchitos__claude-code-game-studios__architecture-review
+  skills/engineering/architecture/donchitos__claude-code-game-studios__create-architecture
+  skills/engineering/architecture/donchitos__claude-code-game-studios__create-control-manifest
+  skills/engineering/code-review/donchitos__claude-code-game-studios__code-review
+  skills/engineering/codebase-understanding/donchitos__claude-code-game-studios__onboard
+  skills/engineering/debugging/donchitos__claude-code-game-studios__bug-report
+  skills/engineering/debugging/donchitos__claude-code-game-studios__bug-triage
+  skills/engineering/documentation/donchitos__claude-code-game-studios__changelog
+  skills/engineering/documentation/donchitos__claude-code-game-studios__reverse-document
+  skills/engineering/git/donchitos__claude-code-game-studios__hotfix
+  skills/engineering/implementation/donchitos__claude-code-game-studios__dev-story
+  skills/engineering/migration/donchitos__claude-code-game-studios__adopt
+  skills/engineering/performance/donchitos__claude-code-game-studios__perf-profile
+  skills/engineering/refactoring/donchitos__claude-code-game-studios__tech-debt
+  skills/engineering/testing/donchitos__claude-code-game-studios__qa-plan
+  skills/engineering/testing/donchitos__claude-code-game-studios__regression-suite
+  skills/engineering/testing/donchitos__claude-code-game-studios__smoke-check
+  skills/engineering/testing/donchitos__claude-code-game-studios__soak-test
+  skills/engineering/testing/donchitos__claude-code-game-studios__team-qa
+  skills/engineering/testing/donchitos__claude-code-game-studios__test-evidence-review
+  skills/engineering/testing/donchitos__claude-code-game-studios__test-flakiness
+  skills/engineering/testing/donchitos__claude-code-game-studios__test-helpers
+  skills/engineering/testing/donchitos__claude-code-game-studios__test-setup
+  skills/games/art-audio/donchitos__claude-code-game-studios__art-bible
+  skills/games/art-audio/donchitos__claude-code-game-studios__asset-audit
+  skills/games/art-audio/donchitos__claude-code-game-studios__asset-spec
+  skills/games/art-audio/donchitos__claude-code-game-studios__team-audio
+  skills/games/design/donchitos__claude-code-game-studios__balance-check
+  skills/games/design/donchitos__claude-code-game-studios__brainstorm
+  skills/games/design/donchitos__claude-code-game-studios__consistency-check
+  skills/games/design/donchitos__claude-code-game-studios__design-review
+  skills/games/design/donchitos__claude-code-game-studios__design-system
+  skills/games/design/donchitos__claude-code-game-studios__map-systems
+  skills/games/design/donchitos__claude-code-game-studios__propagate-design-change
+  skills/games/design/donchitos__claude-code-game-studios__quick-design
+  skills/games/design/donchitos__claude-code-game-studios__review-all-gdds
+  skills/games/design/donchitos__claude-code-game-studios__team-combat
+  skills/games/design/donchitos__claude-code-game-studios__team-level
+  skills/games/design/donchitos__claude-code-game-studios__team-narrative
+  skills/games/production/donchitos__claude-code-game-studios__content-audit
+  skills/games/production/donchitos__claude-code-game-studios__create-epics
+  skills/games/production/donchitos__claude-code-game-studios__day-one-patch
+  skills/games/production/donchitos__claude-code-game-studios__estimate
+  skills/games/production/donchitos__claude-code-game-studios__gate-check
+  skills/games/production/donchitos__claude-code-game-studios__launch-checklist
+  skills/games/production/donchitos__claude-code-game-studios__milestone-review
+  skills/games/production/donchitos__claude-code-game-studios__patch-notes
+  skills/games/production/donchitos__claude-code-game-studios__playtest-report
+  skills/games/production/donchitos__claude-code-game-studios__project-stage-detect
+  skills/games/production/donchitos__claude-code-game-studios__retrospective
+  skills/games/production/donchitos__claude-code-game-studios__scope-check
+  skills/games/production/donchitos__claude-code-game-studios__setup-engine
+  skills/games/production/donchitos__claude-code-game-studios__sprint-plan
+  skills/games/production/donchitos__claude-code-game-studios__sprint-status
+  skills/games/production/donchitos__claude-code-game-studios__start
+  skills/games/production/donchitos__claude-code-game-studios__story-done
+  skills/games/production/donchitos__claude-code-game-studios__team-live-ops
+  skills/games/production/donchitos__claude-code-game-studios__team-polish
+  skills/games/production/donchitos__claude-code-game-studios__team-release
+  skills/games/production/donchitos__claude-code-game-studios__team-ui
+  skills/games/production/donchitos__claude-code-game-studios__vertical-slice
+  skills/games/web-other-engines/donchitos__claude-code-game-studios__prototype
+  skills/product/requirements/donchitos__claude-code-game-studios__create-stories
+  skills/product/requirements/donchitos__claude-code-game-studios__story-readiness
+  skills/security/application/donchitos__claude-code-game-studios__security-audit
+  skills/writing/translation/donchitos__claude-code-game-studios__localize
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,107 @@
+Third-party notices for samber/dev-event-organizer-skills
+
+Source: https://github.com/samber/dev-event-organizer-skills at commit 981f116c50094bda074eb1aae45856f696bd67b1
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/samber/dev-event-organizer-skills/blob/981f116c50094bda074eb1aae45856f696bd67b1/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Samuel Berthe
+
+Applies to:
+  skills/education/events/samber__dev-event-organizer-skills__business-event-formats
+  skills/education/events/samber__dev-event-organizer-skills__corporate-event-strategy
+  skills/education/events/samber__dev-event-organizer-skills__cross-event-promotion
+  skills/education/events/samber__dev-event-organizer-skills__dev-event-career
+  skills/education/events/samber__dev-event-organizer-skills__dev-event-hiring
+  skills/education/events/samber__dev-event-organizer-skills__dev-event-kickoff
+  skills/education/events/samber__dev-event-organizer-skills__event-accessibility-inclusion
+  skills/education/events/samber__dev-event-organizer-skills__event-attendee-email-sequences
+  skills/education/events/samber__dev-event-organizer-skills__event-attendee-experience
+  skills/education/events/samber__dev-event-organizer-skills__event-b2b-matchmaking
+  skills/education/events/samber__dev-event-organizer-skills__event-booth-experience
+  skills/education/events/samber__dev-event-organizer-skills__event-budget
+  skills/education/events/samber__dev-event-organizer-skills__event-cfp-design
+  skills/education/events/samber__dev-event-organizer-skills__event-code-of-conduct
+  skills/education/events/samber__dev-event-organizer-skills__event-comms-channels
+  skills/education/events/samber__dev-event-organizer-skills__event-community-building
+  skills/education/events/samber__dev-event-organizer-skills__event-continuous-improvement
+  skills/education/events/samber__dev-event-organizer-skills__event-cultural-identity
+  skills/education/events/samber__dev-event-organizer-skills__event-date-selection
+  skills/education/events/samber__dev-event-organizer-skills__event-debrief
+  skills/education/events/samber__dev-event-organizer-skills__event-feedback
+  skills/education/events/samber__dev-event-organizer-skills__event-first-edition
+  skills/education/events/samber__dev-event-organizer-skills__event-format-selection
+  skills/education/events/samber__dev-event-organizer-skills__event-growth-strategy
+  skills/education/events/samber__dev-event-organizer-skills__event-hospitality
+  skills/education/events/samber__dev-event-organizer-skills__event-landing-page
+  skills/education/events/samber__dev-event-organizer-skills__event-learning-expedition-design
+  skills/education/events/samber__dev-event-organizer-skills__event-market-fit
+  skills/education/events/samber__dev-event-organizer-skills__event-marketing-plan
+  skills/education/events/samber__dev-event-organizer-skills__event-media-partnerships
+  skills/education/events/samber__dev-event-organizer-skills__event-no-show-management
+  skills/education/events/samber__dev-event-organizer-skills__event-official-social-program
+  skills/education/events/samber__dev-event-organizer-skills__event-planning-timeline
+  skills/education/events/samber__dev-event-organizer-skills__event-portfolio-strategy
+  skills/education/events/samber__dev-event-organizer-skills__event-positioning
+  skills/education/events/samber__dev-event-organizer-skills__event-press-relations
+  skills/education/events/samber__dev-event-organizer-skills__event-production
+  skills/education/events/samber__dev-event-organizer-skills__event-risk-management
+  skills/education/events/samber__dev-event-organizer-skills__event-run-of-show
+  skills/education/events/samber__dev-event-organizer-skills__event-schedule-design
+  skills/education/events/samber__dev-event-organizer-skills__event-side-event-coordination
+  skills/education/events/samber__dev-event-organizer-skills__event-social-media
+  skills/education/events/samber__dev-event-organizer-skills__event-speaker-cold-outreach
+  skills/education/events/samber__dev-event-organizer-skills__event-speaker-experience
+  skills/education/events/samber__dev-event-organizer-skills__event-speaker-sourcing
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-agreement
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-fulfillment
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-outreach
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-pricing
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-prospectus
+  skills/education/events/samber__dev-event-organizer-skills__event-sponsor-value-proposition
+  skills/education/events/samber__dev-event-organizer-skills__event-talk-selection
+  skills/education/events/samber__dev-event-organizer-skills__event-team-structure
+  skills/education/events/samber__dev-event-organizer-skills__event-ticket-pricing
+  skills/education/events/samber__dev-event-organizer-skills__event-vendor-sourcing
+  skills/education/events/samber__dev-event-organizer-skills__event-venue-sourcing
+  skills/education/events/samber__dev-event-organizer-skills__event-vip-management
+  skills/education/events/samber__dev-event-organizer-skills__event-vip-social-program
+  skills/education/events/samber__dev-event-organizer-skills__event-volunteer-experience
+  skills/education/events/samber__dev-event-organizer-skills__event-volunteers
+  skills/education/events/samber__dev-event-organizer-skills__hackathon-brief-design
+  skills/education/events/samber__dev-event-organizer-skills__hackathon-cash-prize
+  skills/education/events/samber__dev-event-organizer-skills__hackathon-judging
+  skills/education/events/samber__dev-event-organizer-skills__hackathon-mentoring
+  skills/education/events/samber__dev-event-organizer-skills__hackathon-team-formation
+  skills/education/events/samber__dev-event-organizer-skills__hybrid-event-design
+  skills/education/events/samber__dev-event-organizer-skills__startup-pitch-contest
+  skills/education/events/samber__dev-event-organizer-skills__tech-podcast-youtube-channel
+  skills/education/events/samber__dev-event-organizer-skills__virtual-event-production
+  skills/education/events/samber__dev-event-organizer-skills__workshop-program-design
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

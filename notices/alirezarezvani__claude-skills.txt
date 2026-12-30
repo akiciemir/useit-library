@@ -1,0 +1,210 @@
+Third-party notices for alirezarezvani/claude-skills
+
+Source: https://github.com/alirezarezvani/claude-skills at commit 40b19f35dbeb989f87fae219f700cbc7af635a61
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Alireza Rezvani
+
+Applies to:
+  skills/ai-agents/autonomous-loops/alirezarezvani__claude-skills__setup
+  skills/ai-agents/evaluation/alirezarezvani__claude-skills__eval
+  skills/ai-agents/guardrails/alirezarezvani__claude-skills__ai-security
+  skills/ai-agents/guardrails/alirezarezvani__claude-skills__skill-security-auditor
+  skills/ai-agents/mcp/alirezarezvani__claude-skills__mcp-server-builder
+  skills/ai-agents/orchestration/alirezarezvani__claude-skills__agent-designer
+  skills/ai-agents/orchestration/alirezarezvani__claude-skills__agent-workflow-designer
+  skills/ai-agents/orchestration/alirezarezvani__claude-skills__board
+  skills/ai-agents/orchestration/alirezarezvani__claude-skills__spawn
+  skills/ai-agents/prompt-engineering/alirezarezvani__claude-skills__senior-prompt-engineer
+  skills/ai-agents/rag-search/alirezarezvani__claude-skills__rag-architect
+  skills/ai-agents/skill-discovery/alirezarezvani__claude-skills__engineering-advanced-skills
+  skills/ai-agents/skill-discovery/alirezarezvani__claude-skills__engineering-skills
+  skills/ai-agents/skill-discovery/alirezarezvani__claude-skills__marketing-skills
+  skills/automation/browser/alirezarezvani__claude-skills__browser-automation
+  skills/backend/api-design/alirezarezvani__claude-skills__api-design-reviewer
+  skills/backend/api-design/alirezarezvani__claude-skills__senior-backend
+  skills/business/executive-advisory/alirezarezvani__claude-skills__agent-protocol
+  skills/business/executive-advisory/alirezarezvani__claude-skills__board-meeting
+  skills/business/executive-advisory/alirezarezvani__claude-skills__board-prep
+  skills/business/executive-advisory/alirezarezvani__claude-skills__ceo-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__cfo-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__challenge
+  skills/business/executive-advisory/alirezarezvani__claude-skills__chief-of-staff
+  skills/business/executive-advisory/alirezarezvani__claude-skills__ciso-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__cmo-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__coo-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__cpo-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__cro-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__cto-advisor
+  skills/business/executive-advisory/alirezarezvani__claude-skills__decision-logger
+  skills/business/executive-advisory/alirezarezvani__claude-skills__founder-coach
+  skills/business/executive-advisory/alirezarezvani__claude-skills__hard-call
+  skills/business/executive-advisory/alirezarezvani__claude-skills__stress-test
+  skills/business/hr-recruiting/alirezarezvani__claude-skills__interview-system-designer
+  skills/business/leadership-career/alirezarezvani__claude-skills__change-management
+  skills/business/leadership-career/alirezarezvani__claude-skills__postmortem
+  skills/cloud/aws/alirezarezvani__claude-skills__aws-solution-architect
+  skills/cloud/google-cloud/alirezarezvani__claude-skills__gcp-cloud-architect
+  skills/data/analytics/alirezarezvani__claude-skills__analytics-tracking
+  skills/data/engineering/alirezarezvani__claude-skills__senior-data-engineer
+  skills/data/science/alirezarezvani__claude-skills__senior-data-scientist
+  skills/data/sql-databases/alirezarezvani__claude-skills__database-designer
+  skills/data/sql-databases/alirezarezvani__claude-skills__database-schema-designer
+  skills/data/sql-databases/alirezarezvani__claude-skills__sql-database-assistant
+  skills/design/branding/alirezarezvani__claude-skills__brand-guidelines
+  skills/design/design-systems/alirezarezvani__claude-skills__ui-design-system
+  skills/design/ux-research/alirezarezvani__claude-skills__ux-researcher-designer
+  skills/devops/ci-cd/alirezarezvani__claude-skills__ci-cd-pipeline-builder
+  skills/devops/ci-cd/alirezarezvani__claude-skills__senior-devops
+  skills/devops/containers/alirezarezvani__claude-skills__docker-development
+  skills/devops/infrastructure-as-code/alirezarezvani__claude-skills__terraform-patterns
+  skills/devops/observability/alirezarezvani__claude-skills__observability-designer
+  skills/engineering/architecture/alirezarezvani__claude-skills__senior-architect
+  skills/engineering/architecture/alirezarezvani__claude-skills__tech-stack-evaluator
+  skills/engineering/code-review/alirezarezvani__claude-skills__adversarial-reviewer
+  skills/engineering/code-review/alirezarezvani__claude-skills__code-reviewer
+  skills/engineering/code-review/alirezarezvani__claude-skills__karpathy-coder
+  skills/engineering/codebase-understanding/alirezarezvani__claude-skills__codebase-onboarding
+  skills/engineering/git/alirezarezvani__claude-skills__merge
+  skills/engineering/implementation/alirezarezvani__claude-skills__senior-fullstack
+  skills/engineering/migration/alirezarezvani__claude-skills__migration-architect
+  skills/engineering/performance/alirezarezvani__claude-skills__performance-profiler
+  skills/engineering/planning/alirezarezvani__claude-skills__grill-me
+  skills/engineering/tdd/alirezarezvani__claude-skills__tdd-guide
+  skills/engineering/testing/alirezarezvani__claude-skills__api-test-suite-builder
+  skills/engineering/testing/alirezarezvani__claude-skills__senior-qa
+  skills/finance/modeling/alirezarezvani__claude-skills__finance-skills
+  skills/finance/modeling/alirezarezvani__claude-skills__financial-analyst
+  skills/frontend/accessibility/alirezarezvani__claude-skills__a11y-audit
+  skills/frontend/landing-pages/alirezarezvani__claude-skills__epic-design
+  skills/frontend/landing-pages/alirezarezvani__claude-skills__landing-page-generator
+  skills/frontend/react/alirezarezvani__claude-skills__senior-frontend
+  skills/generative-media/video-production/alirezarezvani__claude-skills__demo-video
+  skills/legal/contracts/alirezarezvani__claude-skills__contract-and-proposal-writer
+  skills/legal/privacy/alirezarezvani__claude-skills__gdpr-dsgvo-expert
+  skills/machine-learning/computer-vision/alirezarezvani__claude-skills__senior-computer-vision
+  skills/machine-learning/mlops/alirezarezvani__claude-skills__senior-ml-engineer
+  skills/marketing/advertising/alirezarezvani__claude-skills__ad-creative
+  skills/marketing/advertising/alirezarezvani__claude-skills__campaign-analytics
+  skills/marketing/advertising/alirezarezvani__claude-skills__marketing-demand-acquisition
+  skills/marketing/content/alirezarezvani__claude-skills__content-creator
+  skills/marketing/content/alirezarezvani__claude-skills__content-production
+  skills/marketing/content/alirezarezvani__claude-skills__content-strategy
+  skills/marketing/conversion/alirezarezvani__claude-skills__marketing-psychology
+  skills/marketing/conversion/alirezarezvani__claude-skills__page-cro
+  skills/marketing/copywriting/alirezarezvani__claude-skills__copy-editing
+  skills/marketing/copywriting/alirezarezvani__claude-skills__copywriting
+  skills/marketing/email/alirezarezvani__claude-skills__email-sequence
+  skills/marketing/growth/alirezarezvani__claude-skills__marketing-ops
+  skills/marketing/research/alirezarezvani__claude-skills__competitive-intel
+  skills/marketing/research/alirezarezvani__claude-skills__competitive-teardown
+  skills/marketing/seo/alirezarezvani__claude-skills__seo-audit
+  skills/marketing/social-media/alirezarezvani__claude-skills__social-content
+  skills/marketing/social-media/alirezarezvani__claude-skills__social-media-analyzer
+  skills/marketing/social-media/alirezarezvani__claude-skills__social-media-manager
+  skills/marketing/social-media/alirezarezvani__claude-skills__x-twitter-growth
+  skills/mobile-desktop/app-stores/alirezarezvani__claude-skills__app-store-optimization
+  skills/mobile-desktop/ios-ui/alirezarezvani__claude-skills__apple-hig-expert
+  skills/office/microsoft-365/alirezarezvani__claude-skills__ms365-tenant-manager
+  skills/office/notes-knowledge/alirezarezvani__claude-skills__confluence-expert
+  skills/office/notes-knowledge/alirezarezvani__claude-skills__llm-wiki
+  skills/product/discovery/alirezarezvani__claude-skills__product-discovery
+  skills/product/metrics/alirezarezvani__claude-skills__product-analytics
+  skills/product/metrics/alirezarezvani__claude-skills__saas-metrics-coach
+  skills/product/project-management/alirezarezvani__claude-skills__atlassian-admin
+  skills/product/project-management/alirezarezvani__claude-skills__atlassian-templates
+  skills/product/project-management/alirezarezvani__claude-skills__jira-expert
+  skills/product/project-management/alirezarezvani__claude-skills__pm-skills
+  skills/product/project-management/alirezarezvani__claude-skills__scrum-master
+  skills/product/project-management/alirezarezvani__claude-skills__senior-pm
+  skills/product/requirements/alirezarezvani__claude-skills__agile-product-owner
+  skills/product/requirements/alirezarezvani__claude-skills__code-to-prd
+  skills/product/requirements/alirezarezvani__claude-skills__product-manager-toolkit
+  skills/product/roadmap-delivery/alirezarezvani__claude-skills__launch-strategy
+  skills/product/strategy/alirezarezvani__claude-skills__marketing-context
+  skills/product/strategy/alirezarezvani__claude-skills__marketing-strategy-pmm
+  skills/product/strategy/alirezarezvani__claude-skills__pricing-strategy
+  skills/product/strategy/alirezarezvani__claude-skills__product-skills
+  skills/product/strategy/alirezarezvani__claude-skills__product-strategist
+  skills/sales/deals/alirezarezvani__claude-skills__business-growth-skills
+  skills/sales/deals/alirezarezvani__claude-skills__revenue-operations
+  skills/sales/deals/alirezarezvani__claude-skills__sales-engineer
+  skills/sales/prospecting/alirezarezvani__claude-skills__cold-email
+  skills/sales/support/alirezarezvani__claude-skills__customer-success-manager
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__capa-officer
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__fda-consultant-specialist
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__mdr-745-specialist
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__qms-audit-expert
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__quality-documentation-manager
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__quality-manager-qmr
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__quality-manager-qms-iso13485
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__ra-qm-skills
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__regulatory-affairs-head
+  skills/science/quality-regulatory/alirezarezvani__claude-skills__risk-management-specialist
+  skills/science/research-methods/alirezarezvani__claude-skills__research-summarizer
+  skills/security/application/alirezarezvani__claude-skills__senior-secops
+  skills/security/application/alirezarezvani__claude-skills__senior-security
+  skills/security/cloud-identity/alirezarezvani__claude-skills__cloud-security
+  skills/security/compliance/alirezarezvani__claude-skills__information-security-manager-iso27001
+  skills/security/compliance/alirezarezvani__claude-skills__isms-audit-expert
+  skills/security/compliance/alirezarezvani__claude-skills__soc2-compliance
+  skills/security/detection-response/alirezarezvani__claude-skills__threat-detection
+  skills/security/penetration-testing/alirezarezvani__claude-skills__red-team
+  skills/security/penetration-testing/alirezarezvani__claude-skills__security-pen-testing
+  skills/security/supply-chain/alirezarezvani__claude-skills__env-secrets-manager
+  skills/security/supply-chain/alirezarezvani__claude-skills__secrets-vault-manager
+  skills/writing/editing/alirezarezvani__claude-skills__content-humanizer
+
+========================================================================
+License: MIT, from https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/playwright-pro/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Reza Rezvani
+
+Applies to:
+  skills/engineering/e2e-testing/alirezarezvani__claude-skills__browserstack
+  skills/engineering/e2e-testing/alirezarezvani__claude-skills__fix
+  skills/engineering/e2e-testing/alirezarezvani__claude-skills__generate
+  skills/engineering/e2e-testing/alirezarezvani__claude-skills__migrate
+  skills/engineering/e2e-testing/alirezarezvani__claude-skills__report
+  skills/engineering/testing/alirezarezvani__claude-skills__coverage
+  skills/engineering/testing/alirezarezvani__claude-skills__testrail
+
+========================================================================
+License: MIT, from https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/self-improving-agent/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Reza Rezvani
+
+Applies to:
+  skills/ai-agents/memory-context/alirezarezvani__claude-skills__promote
+  skills/ai-agents/memory-context/alirezarezvani__claude-skills__remember
+  skills/ai-agents/memory-context/alirezarezvani__claude-skills__self-improving-agent
+  skills/ai-agents/skill-authoring/alirezarezvani__claude-skills__extract
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

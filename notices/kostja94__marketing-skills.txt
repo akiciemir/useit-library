@@ -1,0 +1,209 @@
+Third-party notices for kostja94/marketing-skills
+
+Source: https://github.com/kostja94/marketing-skills at commit 1fd979a0d04d8f99c257526f42d4545343c6285f
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 kostja94
+
+Applies to:
+  skills/business/startup/kostja94__marketing-skills__indie-hacker-strategy
+  skills/data/analytics/kostja94__marketing-skills__analytics-tracking
+  skills/data/analytics/kostja94__marketing-skills__traffic-analysis
+  skills/design/branding/kostja94__marketing-skills__brand-visual-generator
+  skills/design/branding/kostja94__marketing-skills__branding
+  skills/design/branding/kostja94__marketing-skills__logo-generator
+  skills/design/branding/kostja94__marketing-skills__rebranding-strategy
+  skills/design/graphics/kostja94__marketing-skills__favicon-generator
+  skills/engineering/documentation/kostja94__marketing-skills__docs-page-generator
+  skills/engineering/repositories/kostja94__marketing-skills__github
+  skills/frontend/component-libraries/kostja94__marketing-skills__breadcrumb-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__card
+  skills/frontend/component-libraries/kostja94__marketing-skills__carousel
+  skills/frontend/component-libraries/kostja94__marketing-skills__comparison-table-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__cta-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__footer-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__hero-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__list
+  skills/frontend/component-libraries/kostja94__marketing-skills__masonry
+  skills/frontend/component-libraries/kostja94__marketing-skills__navigation-menu-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__newsletter-signup-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__popup-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__sidebar-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__social-share-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__tab-accordion
+  skills/frontend/component-libraries/kostja94__marketing-skills__testimonials-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__toc-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__top-banner-generator
+  skills/frontend/component-libraries/kostja94__marketing-skills__trust-badges-generator
+  skills/frontend/css/kostja94__marketing-skills__grid
+  skills/frontend/css/kostja94__marketing-skills__mobile-friendly
+  skills/frontend/landing-pages/kostja94__marketing-skills__404-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__about-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__affiliate-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__alternatives-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__api-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__article-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__blog-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__careers-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__category-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__changelog-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__contact-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__contest-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__customer-stories-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__download-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__faq-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__features-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__feedback-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__glossary-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__homepage-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__howto-section-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__integrations-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__landing-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__media-kit-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__migration-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__press-coverage-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__pricing-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__products-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__refund-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__resources-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__services-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__shipping-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__showcase-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__signup-login-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__solutions-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__startups-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__status-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__template-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__terms-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__tools-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__use-cases-page-generator
+  skills/frontend/landing-pages/kostja94__marketing-skills__website-structure
+  skills/frontend/performance/kostja94__marketing-skills__core-web-vitals
+  skills/frontend/performance/kostja94__marketing-skills__image-optimization
+  skills/legal/ip/kostja94__marketing-skills__brand-protection
+  skills/legal/privacy/kostja94__marketing-skills__cookie-policy-page-generator
+  skills/legal/privacy/kostja94__marketing-skills__disclosure-page-generator
+  skills/legal/privacy/kostja94__marketing-skills__legal-page-generator
+  skills/legal/privacy/kostja94__marketing-skills__privacy-page-generator
+  skills/marketing/advertising/kostja94__marketing-skills__app-ads
+  skills/marketing/advertising/kostja94__marketing-skills__ctv-ads
+  skills/marketing/advertising/kostja94__marketing-skills__directory-listing-ads
+  skills/marketing/advertising/kostja94__marketing-skills__display-ads
+  skills/marketing/advertising/kostja94__marketing-skills__google-ads
+  skills/marketing/advertising/kostja94__marketing-skills__linkedin-ads
+  skills/marketing/advertising/kostja94__marketing-skills__meta-ads
+  skills/marketing/advertising/kostja94__marketing-skills__native-ads
+  skills/marketing/advertising/kostja94__marketing-skills__paid-ads-strategy
+  skills/marketing/advertising/kostja94__marketing-skills__reddit-ads
+  skills/marketing/advertising/kostja94__marketing-skills__tiktok-ads
+  skills/marketing/advertising/kostja94__marketing-skills__youtube-ads
+  skills/marketing/ai-search/kostja94__marketing-skills__ai-traffic-tracking
+  skills/marketing/ai-search/kostja94__marketing-skills__generative-engine-optimization
+  skills/marketing/content/kostja94__marketing-skills__article-content
+  skills/marketing/content/kostja94__marketing-skills__content-marketing
+  skills/marketing/content/kostja94__marketing-skills__content-strategy
+  skills/marketing/content/kostja94__marketing-skills__grokipedia-recommendations
+  skills/marketing/content/kostja94__marketing-skills__medium-posts
+  skills/marketing/content/kostja94__marketing-skills__podcast-marketing
+  skills/marketing/content/kostja94__marketing-skills__video-marketing
+  skills/marketing/conversion/kostja94__marketing-skills__conversion-optimization
+  skills/marketing/conversion/kostja94__marketing-skills__discount-marketing-strategy
+  skills/marketing/copywriting/kostja94__marketing-skills__copywriting
+  skills/marketing/email/kostja94__marketing-skills__email-marketing
+  skills/marketing/growth/kostja94__marketing-skills__affiliate-marketing
+  skills/marketing/growth/kostja94__marketing-skills__cold-start-strategy
+  skills/marketing/growth/kostja94__marketing-skills__community-forum
+  skills/marketing/growth/kostja94__marketing-skills__distribution-channels
+  skills/marketing/growth/kostja94__marketing-skills__education-program
+  skills/marketing/growth/kostja94__marketing-skills__growth-funnel
+  skills/marketing/growth/kostja94__marketing-skills__gtm-strategy
+  skills/marketing/growth/kostja94__marketing-skills__integrated-marketing
+  skills/marketing/growth/kostja94__marketing-skills__open-source-strategy
+  skills/marketing/growth/kostja94__marketing-skills__product-hunt-launch
+  skills/marketing/growth/kostja94__marketing-skills__product-launch
+  skills/marketing/growth/kostja94__marketing-skills__referral-program
+  skills/marketing/growth/kostja94__marketing-skills__retention-strategy
+  skills/marketing/influencer-pr/kostja94__marketing-skills__creator-program
+  skills/marketing/influencer-pr/kostja94__marketing-skills__influencer-marketing
+  skills/marketing/influencer-pr/kostja94__marketing-skills__public-relations
+  skills/marketing/link-building/kostja94__marketing-skills__backlink-analysis
+  skills/marketing/link-building/kostja94__marketing-skills__directory-submission
+  skills/marketing/link-building/kostja94__marketing-skills__link-building
+  skills/marketing/link-building/kostja94__marketing-skills__parasite-seo
+  skills/marketing/local-seo/kostja94__marketing-skills__local-seo
+  skills/marketing/research/kostja94__marketing-skills__brand-monitoring
+  skills/marketing/research/kostja94__marketing-skills__competitor-research
+  skills/marketing/research/kostja94__marketing-skills__research-sources
+  skills/marketing/seo-content/kostja94__marketing-skills__content-optimization
+  skills/marketing/seo-content/kostja94__marketing-skills__eeat-signals
+  skills/marketing/seo-keywords/kostja94__marketing-skills__featured-snippet
+  skills/marketing/seo-keywords/kostja94__marketing-skills__keyword-research
+  skills/marketing/seo-keywords/kostja94__marketing-skills__serp-features
+  skills/marketing/seo-technical/kostja94__marketing-skills__canonical-tag
+  skills/marketing/seo-technical/kostja94__marketing-skills__domain-architecture
+  skills/marketing/seo-technical/kostja94__marketing-skills__entity-seo
+  skills/marketing/seo-technical/kostja94__marketing-skills__heading-structure
+  skills/marketing/seo-technical/kostja94__marketing-skills__indexing
+  skills/marketing/seo-technical/kostja94__marketing-skills__indexnow
+  skills/marketing/seo-technical/kostja94__marketing-skills__internal-links
+  skills/marketing/seo-technical/kostja94__marketing-skills__meta-description
+  skills/marketing/seo-technical/kostja94__marketing-skills__open-graph
+  skills/marketing/seo-technical/kostja94__marketing-skills__page-metadata
+  skills/marketing/seo-technical/kostja94__marketing-skills__rendering-strategies
+  skills/marketing/seo-technical/kostja94__marketing-skills__robots-txt
+  skills/marketing/seo-technical/kostja94__marketing-skills__schema-markup
+  skills/marketing/seo-technical/kostja94__marketing-skills__site-crawlability
+  skills/marketing/seo-technical/kostja94__marketing-skills__title-tag
+  skills/marketing/seo-technical/kostja94__marketing-skills__url-slug-generator
+  skills/marketing/seo-technical/kostja94__marketing-skills__url-structure
+  skills/marketing/seo-technical/kostja94__marketing-skills__xml-sitemap
+  skills/marketing/seo/kostja94__marketing-skills__domain-selection
+  skills/marketing/seo/kostja94__marketing-skills__google-search-console
+  skills/marketing/seo/kostja94__marketing-skills__multi-domain-brand-seo
+  skills/marketing/seo/kostja94__marketing-skills__programmatic-seo
+  skills/marketing/seo/kostja94__marketing-skills__seo-audit
+  skills/marketing/seo/kostja94__marketing-skills__seo-monitoring
+  skills/marketing/seo/kostja94__marketing-skills__seo-strategy
+  skills/marketing/seo/kostja94__marketing-skills__video-optimization
+  skills/marketing/seo/kostja94__marketing-skills__youtube-seo
+  skills/marketing/social-media/kostja94__marketing-skills__employee-generated-content
+  skills/marketing/social-media/kostja94__marketing-skills__linkedin-posts
+  skills/marketing/social-media/kostja94__marketing-skills__pinterest-posts
+  skills/marketing/social-media/kostja94__marketing-skills__reddit-posts
+  skills/marketing/social-media/kostja94__marketing-skills__tiktok-captions
+  skills/marketing/social-media/kostja94__marketing-skills__twitter-cards
+  skills/marketing/social-media/kostja94__marketing-skills__twitter-x-posts
+  skills/marketing/social-media/kostja94__marketing-skills__visual-content
+  skills/product/metrics/kostja94__marketing-skills__pmf-strategy
+  skills/product/strategy/kostja94__marketing-skills__pricing-strategy
+  skills/writing/translation/kostja94__marketing-skills__localization-strategy
+  skills/writing/translation/kostja94__marketing-skills__translation
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

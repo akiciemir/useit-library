@@ -1,0 +1,611 @@
+Third-party notices for nexu-io/open-design
+
+Source: https://github.com/nexu-io/open-design at commit 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: Apache-2.0, from https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/LICENSE
+Text: Apache-2.0 text 1
+Copyright 2026 Open Design contributors
+
+Applies to:
+  skills/automation/browser/nexu-io__open-design__agent-browser
+  skills/automation/browser/nexu-io__open-design__full-page-screenshot
+  skills/automation/browser/nexu-io__open-design__screenshot
+  skills/business/hr-recruiting/nexu-io__open-design__resume-modern
+  skills/business/startup/nexu-io__open-design__domain-name-brainstormer
+  skills/data/visualization/nexu-io__open-design__d3-visualization
+  skills/data/visualization/nexu-io__open-design__data-report
+  skills/design/branding/nexu-io__open-design__brand-extract
+  skills/design/branding/nexu-io__open-design__brand-guidelines
+  skills/design/design-systems/nexu-io__open-design__design-consultation
+  skills/design/design-systems/nexu-io__open-design__design-md
+  skills/design/design-systems/nexu-io__open-design__reference-design-contract
+  skills/design/design-systems/nexu-io__open-design__wpds
+  skills/design/diagrams/nexu-io__open-design__frame-flowchart-sticky
+  skills/design/diagrams/nexu-io__open-design__hand-drawn-diagrams
+  skills/design/figma-tools/nexu-io__open-design__figma-code-connect-components
+  skills/design/figma-tools/nexu-io__open-design__figma-create-design-system-rules
+  skills/design/figma-tools/nexu-io__open-design__figma-create-new-file
+  skills/design/figma-tools/nexu-io__open-design__figma-generate-design
+  skills/design/figma-tools/nexu-io__open-design__figma-generate-library
+  skills/design/figma-tools/nexu-io__open-design__figma-implement-design
+  skills/design/figma-tools/nexu-io__open-design__figma-use
+  skills/design/graphics/nexu-io__open-design__algorithmic-art
+  skills/design/graphics/nexu-io__open-design__article-magazine
+  skills/design/graphics/nexu-io__open-design__canvas-design
+  skills/design/graphics/nexu-io__open-design__library-curator
+  skills/design/graphics/nexu-io__open-design__mockup-device-3d
+  skills/design/graphics/nexu-io__open-design__poster-hero
+  skills/design/graphics/nexu-io__open-design__social-reddit-card
+  skills/design/graphics/nexu-io__open-design__social-spotify-card
+  skills/design/graphics/nexu-io__open-design__social-x-post-card
+  skills/design/ui-design/nexu-io__open-design__apple-hig
+  skills/design/ui-design/nexu-io__open-design__creative-director
+  skills/design/ui-design/nexu-io__open-design__design-brief
+  skills/design/ui-design/nexu-io__open-design__enhance-prompt
+  skills/design/ui-design/nexu-io__open-design__impeccable-design-polish
+  skills/design/ui-design/nexu-io__open-design__login-flow
+  skills/design/ui-design/nexu-io__open-design__platform-design
+  skills/design/ui-design/nexu-io__open-design__ui-skills
+  skills/design/ui-design/nexu-io__open-design__ui-ux-pro-max
+  skills/design/ui-review/nexu-io__open-design__design-review
+  skills/design/ui-review/nexu-io__open-design__plan-design-review
+  skills/design/ux-research/nexu-io__open-design__research-decision-room
+  skills/design/visual-styles/nexu-io__open-design__color-expert
+  skills/design/visual-styles/nexu-io__open-design__doc-kami-parchment
+  skills/design/visual-styles/nexu-io__open-design__field-notes-editorial-template
+  skills/design/visual-styles/nexu-io__open-design__theme-factory
+  skills/engineering/code-review/nexu-io__open-design__pr-feedback-quality-gate
+  skills/engineering/debugging/nexu-io__open-design__export-download-debugging
+  skills/engineering/documentation/nexu-io__open-design__release-notes-one-pager
+  skills/engineering/planning/nexu-io__open-design__brainstorming
+  skills/engineering/repositories/nexu-io__open-design__od-contribute
+  skills/frontend/component-libraries/nexu-io__open-design__shadcn-ui
+  skills/frontend/landing-pages/nexu-io__open-design__faq-page
+  skills/frontend/landing-pages/nexu-io__open-design__frontend-dev
+  skills/frontend/landing-pages/nexu-io__open-design__frontend-skill
+  skills/frontend/landing-pages/nexu-io__open-design__stitch-loop
+  skills/frontend/react/nexu-io__open-design__artifacts-builder
+  skills/frontend/react/nexu-io__open-design__web-artifacts-builder
+  skills/generative-media/audio/nexu-io__open-design__ai-music-album
+  skills/generative-media/audio/nexu-io__open-design__speech
+  skills/generative-media/audio/nexu-io__open-design__venice-audio-music
+  skills/generative-media/audio/nexu-io__open-design__venice-audio-speech
+  skills/generative-media/image/nexu-io__open-design__ecommerce-image-workflow
+  skills/generative-media/image/nexu-io__open-design__fal-generate
+  skills/generative-media/image/nexu-io__open-design__fal-image-edit
+  skills/generative-media/image/nexu-io__open-design__fal-realtime
+  skills/generative-media/image/nexu-io__open-design__fal-restore
+  skills/generative-media/image/nexu-io__open-design__fal-train
+  skills/generative-media/image/nexu-io__open-design__fal-tryon
+  skills/generative-media/image/nexu-io__open-design__fal-upscale
+  skills/generative-media/image/nexu-io__open-design__gif-sticker-maker
+  skills/generative-media/image/nexu-io__open-design__image-enhancer
+  skills/generative-media/image/nexu-io__open-design__imagegen
+  skills/generative-media/image/nexu-io__open-design__imagen
+  skills/generative-media/image/nexu-io__open-design__od-next-media-inputs
+  skills/generative-media/image/nexu-io__open-design__pixelbin-media
+  skills/generative-media/image/nexu-io__open-design__replicate
+  skills/generative-media/image/nexu-io__open-design__slack-gif-creator
+  skills/generative-media/image/nexu-io__open-design__venice-image-edit
+  skills/generative-media/image/nexu-io__open-design__venice-image-generate
+  skills/generative-media/transcripts/nexu-io__open-design__video-downloader
+  skills/generative-media/video-production/nexu-io__open-design__fal-video-edit
+  skills/generative-media/video-production/nexu-io__open-design__youtube-clipper
+  skills/generative-media/video/nexu-io__open-design__fal-kling-o3
+  skills/generative-media/video/nexu-io__open-design__fal-lip-sync
+  skills/generative-media/video/nexu-io__open-design__sora
+  skills/generative-media/video/nexu-io__open-design__venice-video
+  skills/machine-learning/computer-vision/nexu-io__open-design__fal-vision
+  skills/marketing/advertising/nexu-io__open-design__ad-creative
+  skills/marketing/content/nexu-io__open-design__screenshots-marketing
+  skills/marketing/conversion/nexu-io__open-design__marketing-psychology
+  skills/marketing/conversion/nexu-io__open-design__paywall-upgrade-cro
+  skills/marketing/copywriting/nexu-io__open-design__copywriting
+  skills/marketing/research/nexu-io__open-design__competitive-ads-extractor
+  skills/marketing/social-media/nexu-io__open-design__card-twitter
+  skills/marketing/social-media/nexu-io__open-design__card-xiaohongshu
+  skills/mobile-desktop/flutter/nexu-io__open-design__flutter-animating-apps
+  skills/mobile-desktop/ios-ui/nexu-io__open-design__swiftui-design
+  skills/motion/principles/nexu-io__open-design__motion-design
+  skills/motion/programmatic-video/nexu-io__open-design__8-bit-orbit-video-template
+  skills/motion/programmatic-video/nexu-io__open-design__after-hours-editorial-template
+  skills/motion/programmatic-video/nexu-io__open-design__chat-motion-overlay
+  skills/motion/programmatic-video/nexu-io__open-design__frame-data-chart-nyt
+  skills/motion/programmatic-video/nexu-io__open-design__frame-glitch-title
+  skills/motion/programmatic-video/nexu-io__open-design__frame-light-leak-cinema
+  skills/motion/programmatic-video/nexu-io__open-design__frame-logo-outro
+  skills/motion/programmatic-video/nexu-io__open-design__frame-macos-notification
+  skills/motion/programmatic-video/nexu-io__open-design__vfx-text-cursor
+  skills/motion/programmatic-video/nexu-io__open-design__video-hyperframes
+  skills/motion/programmatic-video/nexu-io__open-design__weread-year-in-review-video-template
+  skills/motion/remotion/nexu-io__open-design__remotion
+  skills/motion/web-animation/nexu-io__open-design__emilkowalski-motion
+  skills/motion/web-animation/nexu-io__open-design__frame-liquid-bg-hero
+  skills/office/documents/nexu-io__open-design__doc
+  skills/office/documents/nexu-io__open-design__docx
+  skills/office/documents/nexu-io__open-design__minimax-docx
+  skills/office/pdf/nexu-io__open-design__minimax-pdf
+  skills/office/pdf/nexu-io__open-design__pdf
+  skills/office/presentations/nexu-io__open-design__deck-guizang-editorial
+  skills/office/presentations/nexu-io__open-design__deck-open-slide-canvas
+  skills/office/presentations/nexu-io__open-design__deck-swiss-international
+  skills/office/presentations/nexu-io__open-design__digits-fintech-swiss-template
+  skills/office/presentations/nexu-io__open-design__editorial-burgundy-principles-template
+  skills/office/presentations/nexu-io__open-design__frontend-slides
+  skills/office/presentations/nexu-io__open-design__html-ppt-retro-quarterly-review
+  skills/office/presentations/nexu-io__open-design__nanobanana-ppt
+  skills/office/presentations/nexu-io__open-design__ppt-keynote
+  skills/office/presentations/nexu-io__open-design__pptx
+  skills/office/presentations/nexu-io__open-design__pptx-generator
+  skills/office/presentations/nexu-io__open-design__pptx-html-fidelity-audit
+  skills/office/presentations/nexu-io__open-design__slides
+  skills/office/presentations/nexu-io__open-design__swiss-creative-mode-template
+  skills/office/presentations/nexu-io__open-design__swiss-user-research-video-template
+  skills/three-d/ai-3d/nexu-io__open-design__fal-3d
+  skills/three-d/web-3d/nexu-io__open-design__shader-dev
+  skills/three-d/web-3d/nexu-io__open-design__threejs
+
+========================================================================
+License: Apache-2.0, from the license file in each folder below
+Text: Apache-2.0 text 2
+The license file has no copyright line.
+
+Applies to:
+  skills/design/ui-design/nexu-io__open-design__frontend-design
+  skills/generative-media/image/nexu-io__open-design__hatch-pet
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2025 Vercel Labs
+
+Applies to:
+  skills/design/ui-review/nexu-io__open-design__web-design-guidelines
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 GreenSock
+
+Applies to:
+  skills/motion/web-animation/nexu-io__open-design__gsap-core
+  skills/motion/web-animation/nexu-io__open-design__gsap-frameworks
+  skills/motion/web-animation/nexu-io__open-design__gsap-performance
+  skills/motion/web-animation/nexu-io__open-design__gsap-plugins
+  skills/motion/web-animation/nexu-io__open-design__gsap-react
+  skills/motion/web-animation/nexu-io__open-design__gsap-scrolltrigger
+  skills/motion/web-animation/nexu-io__open-design__gsap-timeline
+  skills/motion/web-animation/nexu-io__open-design__gsap-utils
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Jane (@xiaoerzhan / 小耳)
+
+Applies to:
+  skills/frontend/landing-pages/nexu-io__open-design__web-clone
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Leonxlnx
+
+Applies to:
+  skills/ai-agents/prompt-engineering/nexu-io__open-design__full-output-enforcement
+  skills/design/branding/nexu-io__open-design__brandkit
+  skills/design/design-systems/nexu-io__open-design__stitch-design-taste
+  skills/design/ui-design/nexu-io__open-design__design-taste-frontend
+  skills/design/ui-design/nexu-io__open-design__design-taste-frontend-v1
+  skills/design/ui-design/nexu-io__open-design__gpt-taste
+  skills/design/ui-design/nexu-io__open-design__high-end-visual-design
+  skills/design/ui-design/nexu-io__open-design__imagegen-frontend-mobile
+  skills/design/ui-design/nexu-io__open-design__redesign-existing-projects
+  skills/design/visual-styles/nexu-io__open-design__industrial-brutalist-ui
+  skills/design/visual-styles/nexu-io__open-design__minimalist-ui
+  skills/frontend/landing-pages/nexu-io__open-design__image-to-code
+  skills/generative-media/image/nexu-io__open-design__imagegen-frontend-web
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Matt Pocock
+
+Applies to:
+  skills/design/ui-design/nexu-io__open-design__emil-design-eng
+  skills/motion/web-animation/nexu-io__open-design__review-animations
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Vercel Labs
+
+Applies to:
+  skills/writing/editing/nexu-io__open-design__writing-guidelines
+
+========================================================================
+Apache-2.0 text 1
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for describing the origin of the Work and
+      reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Support. While redistributing the Work or
+      Derivative Works thereof, You may choose to offer, and charge a
+      fee for, acceptance of support, warranty, indemnity, or other
+      liability obligations and/or rights consistent with this License.
+      However, in accepting such obligations, You may act only on Your
+      own behalf and on Your sole responsibility, not on behalf of any
+      other Contributor, and only if You agree to indemnify, defend,
+      and hold each Contributor harmless for any liability incurred by,
+      or claims asserted against, such Contributor by reason of your
+      accepting any such warranty or support.
+
+   END OF TERMS AND CONDITIONS
+
+========================================================================
+Apache-2.0 text 2
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

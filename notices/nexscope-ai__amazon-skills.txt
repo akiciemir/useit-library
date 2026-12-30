@@ -1,0 +1,89 @@
+Third-party notices for nexscope-ai/amazon-skills
+
+Source: https://github.com/nexscope-ai/amazon-skills at commit 2bcb8cb019cfac6a1e420b11f86209df5ea47686
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/nexscope-ai/amazon-skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Nexscope AI
+
+Applies to:
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-a-plus-content
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-advertising-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-backend-keywords
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-brand-analytics
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-brand-registry
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-brand-tailored-promotions
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-buy-box
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-category-ungating
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-competitor-analysis
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-competitor-monitoring
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-coupon-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-dayparting-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-deal-finder
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-display-ads
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-enhanced-brand-content
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-fba-calculator
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-fba-prep
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-global-selling
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-international-listings
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-inventory-management
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-keyword-research
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-keyword-tracker
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-listing-images
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-listing-optimization
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-negative-keywords
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-niche-finder
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-ppc-campaign
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-price-tracker
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-private-label
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-product-bundling
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-product-compliance
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-product-photography
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-profit-analyzer
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-rank-tracker
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-repricing-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-return-reduction
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-review-analyzer
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-review-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-sales-estimator
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-search-optimization
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-seasonal-planning
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-seller-analytics
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-shipping-calculator
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-storefront-design
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-subscribe-save
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-suspension-appeal
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-trending-products
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-variation-strategy
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-vine-program
+  skills/commerce/amazon/nexscope-ai__amazon-skills__amazon-wholesale-sourcing
+  skills/commerce/amazon/nexscope-ai__amazon-skills__tariff-calculator-amazon
+    Credit: Nexscope AI
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

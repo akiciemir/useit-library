@@ -1,0 +1,222 @@
+Third-party notices for mengto/skills
+
+Source: https://github.com/mengto/skills at commit e822e1e038c94172ed35ecf986c81249795bb7a8
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/mengto/skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Meng To
+
+Applies to:
+  skills/ai-agents/autonomous-loops/mengto__skills__iterate-until-verified
+  skills/ai-agents/orchestration/mengto__skills__workflow-threads-manager
+  skills/ai-agents/prompt-engineering/mengto__skills__html-to-interaction-prompts
+  skills/ai-agents/prompt-engineering/mengto__skills__video-to-superprompt
+  skills/ai-agents/skill-authoring/mengto__skills__article-prompts-to-skills
+  skills/ai-agents/skill-authoring/mengto__skills__web-technique-to-skill
+  skills/design/branding/mengto__skills__generate-reference-inspired-brand-worlds
+  skills/design/design-systems/mengto__skills__agency-grid-layout-minimal
+  skills/design/graphics/mengto__skills__company-logos
+  skills/design/graphics/mengto__skills__illustration-framed-panel
+  skills/design/graphics/mengto__skills__illustration-grainy-gouache
+  skills/design/graphics/mengto__skills__illustration-halftone-line
+  skills/design/graphics/mengto__skills__illustration-ink-sketch
+  skills/design/graphics/mengto__skills__illustration-line-interior
+  skills/design/graphics/mengto__skills__illustration-one-line
+  skills/design/graphics/mengto__skills__relight-painted-surfaces
+  skills/design/graphics/mengto__skills__solar-duotone-bold
+  skills/design/graphics/mengto__skills__unsplash-asset-images
+  skills/design/ui-design/mengto__skills__daily-ui-inspiration-capture
+  skills/design/ui-design/mengto__skills__design-first-ui-prompting
+  skills/design/ui-review/mengto__skills__audit-ai-design-slop
+  skills/design/ui-review/mengto__skills__audit-reference-originality
+  skills/design/ui-review/mengto__skills__no-ai-design-slop
+  skills/design/visual-styles/mengto__skills__blue-cloudy-clean-modern
+  skills/design/visual-styles/mengto__skills__blue-laser-clean-glass-layout
+  skills/design/visual-styles/mengto__skills__book-serif-index
+  skills/design/visual-styles/mengto__skills__bright-green-tech-system-webgl
+  skills/design/visual-styles/mengto__skills__clean-minimal-beige-light-mode
+  skills/design/visual-styles/mengto__skills__dark-blue-contrasting-clean
+  skills/design/visual-styles/mengto__skills__dark-glass-clean-layout
+  skills/design/visual-styles/mengto__skills__dither-laser-dark-mode
+  skills/design/visual-styles/mengto__skills__editorial-tech
+  skills/design/visual-styles/mengto__skills__framed-tech-dark-border-gradient
+  skills/design/visual-styles/mengto__skills__funky-purple-container-tech
+  skills/design/visual-styles/mengto__skills__glass-dark-mode-clock
+  skills/design/visual-styles/mengto__skills__high-contrast-skeuomorphic-clean
+  skills/design/visual-styles/mengto__skills__light-mode-paper-technical
+  skills/design/visual-styles/mengto__skills__mesh-gradient-dark-blue-clean
+  skills/design/visual-styles/mengto__skills__nested-container-clean-agency
+  skills/design/visual-styles/mengto__skills__orange-clean-paper-saas
+  skills/design/visual-styles/mengto__skills__skeuomorphic-ui
+  skills/design/visual-styles/mengto__skills__split-layout-technical
+  skills/design/visual-styles/mengto__skills__sylva-field-guide-layout
+  skills/design/visual-styles/mengto__skills__tech-green-dark-mode-modern
+  skills/design/visual-styles/mengto__skills__technical-wireframe-info-layout
+  skills/engineering/code-review/mengto__skills__audit-verify-explain-grade-5
+  skills/engineering/e2e-testing/mengto__skills__stitched-full-page-capture
+  skills/engineering/e2e-testing/mengto__skills__test-playable-web-games
+  skills/engineering/git/mengto__skills__publish-project-to-github
+  skills/engineering/git/mengto__skills__workflow-ship-change
+  skills/engineering/implementation/mengto__skills__workflow-progress-screenshots
+  skills/engineering/implementation/mengto__skills__workflow-score-to-target
+  skills/frontend/css/mengto__skills__atmosphere-background
+  skills/frontend/css/mengto__skills__beautiful-shadows
+  skills/frontend/css/mengto__skills__container-lines
+  skills/frontend/css/mengto__skills__corner-diagonals
+  skills/frontend/css/mengto__skills__corner-lasers
+  skills/frontend/css/mengto__skills__css-alpha-masking
+  skills/frontend/css/mengto__skills__css-border-gradient
+  skills/frontend/css/mengto__skills__dither-background
+  skills/frontend/css/mengto__skills__framed-grid-layout
+  skills/frontend/css/mengto__skills__glass-dark-ui
+  skills/frontend/css/mengto__skills__gooey-blob-system
+  skills/frontend/css/mengto__skills__image-first-grid-layout
+  skills/frontend/css/mengto__skills__moss-glass-controls
+  skills/frontend/css/mengto__skills__nested-container-frames
+  skills/frontend/css/mengto__skills__number-details
+  skills/frontend/css/mengto__skills__progressive-blur
+  skills/frontend/css/mengto__skills__refract-liquid-glass
+  skills/frontend/css/mengto__skills__reveal-hover-effect
+  skills/frontend/css/mengto__skills__segmented-field-menu
+  skills/frontend/css/mengto__skills__tailwindcss
+  skills/frontend/landing-pages/mengto__skills__build-awwwards-quality-sites
+  skills/frontend/landing-pages/mengto__skills__build-daily-inspiration-sites
+  skills/frontend/landing-pages/mengto__skills__compose-a-woodland-landing-page
+  skills/frontend/landing-pages/mengto__skills__documentary-brutalist-agency
+  skills/frontend/landing-pages/mengto__skills__editorial-portfolio-chapters
+  skills/frontend/landing-pages/mengto__skills__editorial-service-booking
+  skills/frontend/landing-pages/mengto__skills__landing-page
+  skills/frontend/landing-pages/mengto__skills__operational-enterprise-ai
+  skills/frontend/landing-pages/mengto__skills__product-proof-saas
+  skills/frontend/landing-pages/mengto__skills__webgl-landing-steering
+  skills/frontend/performance/mengto__skills__optimize-web-animations
+  skills/frontend/react/mengto__skills__beam-glow-states
+  skills/frontend/react/mengto__skills__liquid-metal-border
+  skills/frontend/react/mengto__skills__thinking-orbs
+  skills/games/art-audio/mengto__skills__build-game-audio-feedback
+  skills/games/art-audio/mengto__skills__build-hybrid-game-assets
+  skills/games/art-audio/mengto__skills__build-rigged-game-assets
+  skills/games/art-audio/mengto__skills__build-vesperfall-review-assets
+  skills/games/art-audio/mengto__skills__create-game-vfx
+  skills/games/art-audio/mengto__skills__game-dev-character-model
+  skills/games/design/mengto__skills__author-game-levels
+  skills/games/design/mengto__skills__build-game-inventory
+  skills/games/design/mengto__skills__build-game-map-editor
+  skills/games/design/mengto__skills__build-game-monster-system
+  skills/games/design/mengto__skills__build-isometric-arpg
+  skills/games/design/mengto__skills__build-threejs-enemy-systems
+  skills/games/design/mengto__skills__design-action-combat
+  skills/games/design/mengto__skills__design-game-encounters
+  skills/games/design/mengto__skills__game-dev-combat-animation
+  skills/games/design/mengto__skills__game-dev-combat-skill-polish
+  skills/games/design/mengto__skills__implement-fog-of-war
+  skills/games/design/mengto__skills__tune-enemy-ai
+  skills/games/production/mengto__skills__build-game-changelog
+  skills/games/production/mengto__skills__optimize-threejs-games
+  skills/games/production/mengto__skills__ship-web-games
+  skills/games/web-other-engines/mengto__skills__build-game-camera-controls
+  skills/games/web-other-engines/mengto__skills__build-mobile-threejs-games
+  skills/games/web-other-engines/mengto__skills__matterjs
+  skills/generative-media/audio/mengto__skills__elevenlabs-tts
+  skills/generative-media/image/mengto__skills__aura-asset-images
+  skills/generative-media/image/mengto__skills__codex-gpt-image-2-5-flare
+  skills/generative-media/video-production/mengto__skills__browser-video-recording
+  skills/generative-media/video/mengto__skills__create-ai-avatar
+  skills/generative-media/video/mengto__skills__digital-twin
+  skills/generative-media/video/mengto__skills__genjutsu-scene
+  skills/marketing/conversion/mengto__skills__pricing-page
+  skills/marketing/social-media/mengto__skills__write-like-meng-on-x
+  skills/marketing/social-media/mengto__skills__x-bookmark-quote-posts
+  skills/mobile-desktop/ios/mengto__skills__performance-profiling
+  skills/motion/principles/mengto__skills__animation-systems
+  skills/motion/programmatic-video/mengto__skills__html-demo
+  skills/motion/programmatic-video/mengto__skills__html-explainer-video
+  skills/motion/programmatic-video/mengto__skills__html-reel
+  skills/motion/programmatic-video/mengto__skills__url-to-motion-design
+  skills/motion/web-animation/mengto__skills__ambient-section-particles
+  skills/motion/web-animation/mengto__skills__animation-on-scroll
+  skills/motion/web-animation/mengto__skills__cinematic-gsap-lenis-motion-system
+  skills/motion/web-animation/mengto__skills__cinematic-scroll-storytelling
+  skills/motion/web-animation/mengto__skills__gsap
+  skills/motion/web-animation/mengto__skills__gsap-scrolltrigger-storytelling
+  skills/motion/web-animation/mengto__skills__horizontal-scroll-scenes
+  skills/motion/web-animation/mengto__skills__marquee-loop
+  skills/motion/web-animation/mengto__skills__masked-reveal
+  skills/motion/web-animation/mengto__skills__paper-cinder-transition
+  skills/motion/web-animation/mengto__skills__pointer-trail-emitter
+  skills/motion/web-animation/mengto__skills__pollen-pointer-trail
+  skills/motion/web-animation/mengto__skills__scroll-mesh-survey
+  skills/motion/web-animation/mengto__skills__scroll-progress-timeline
+  skills/motion/web-animation/mengto__skills__scroll-scrubbed-visual-sequence
+  skills/motion/web-animation/mengto__skills__scroll-scrubbed-word-reveal
+  skills/motion/web-animation/mengto__skills__scroll-world-storytelling
+  skills/motion/web-animation/mengto__skills__staggered-word-reveal
+  skills/motion/web-animation/mengto__skills__unicorn-studio
+  skills/three-d/web-3d/mengto__skills__3d-cloth-material
+  skills/three-d/web-3d/mengto__skills__3d-construction-sequence
+  skills/three-d/web-3d/mengto__skills__3d-falling-leaves
+  skills/three-d/web-3d/mengto__skills__3d-four-seasons
+  skills/three-d/web-3d/mengto__skills__3d-harbour-water
+  skills/three-d/web-3d/mengto__skills__3d-high-poly-models
+  skills/three-d/web-3d/mengto__skills__3d-high-resolution-textures
+  skills/three-d/web-3d/mengto__skills__3d-kasumidera-ultra-realism
+  skills/three-d/web-3d/mengto__skills__3d-modular-buildings
+  skills/three-d/web-3d/mengto__skills__3d-orbit-inspect-demo
+  skills/three-d/web-3d/mengto__skills__3d-paper-material
+  skills/three-d/web-3d/mengto__skills__3d-retina-resolution
+  skills/three-d/web-3d/mengto__skills__3d-sky-background
+  skills/three-d/web-3d/mengto__skills__3d-sky-rays
+  skills/three-d/web-3d/mengto__skills__3d-survey-scan
+  skills/three-d/web-3d/mengto__skills__3d-ultra-realistic-water
+  skills/three-d/web-3d/mengto__skills__3d-underwater-god-rays
+  skills/three-d/web-3d/mengto__skills__3d-virtual-tour
+  skills/three-d/web-3d/mengto__skills__3d-wood-lighting-scorecard
+  skills/three-d/web-3d/mengto__skills__3d-wood-material
+  skills/three-d/web-3d/mengto__skills__add-mouse-driven-orbit
+  skills/three-d/web-3d/mengto__skills__add-shader-cursor-trail
+  skills/three-d/web-3d/mengto__skills__background-grid-webgl
+  skills/three-d/web-3d/mengto__skills__build-interactive-particle-trail
+  skills/three-d/web-3d/mengto__skills__build-threejs-scroll-worlds
+  skills/three-d/web-3d/mengto__skills__build-ultra-realistic-game-interiors
+  skills/three-d/web-3d/mengto__skills__build-wireframe-scan-reveal
+  skills/three-d/web-3d/mengto__skills__cobejs
+  skills/three-d/web-3d/mengto__skills__falling-leaves
+  skills/three-d/web-3d/mengto__skills__fire-paper-loader
+  skills/three-d/web-3d/mengto__skills__globe-gl
+  skills/three-d/web-3d/mengto__skills__globe-particles
+  skills/three-d/web-3d/mengto__skills__shaders-cursor-ripples
+  skills/three-d/web-3d/mengto__skills__threejs
+  skills/three-d/web-3d/mengto__skills__threejs-landscape
+  skills/three-d/web-3d/mengto__skills__threejs-towers
+  skills/three-d/web-3d/mengto__skills__threejs-weather
+  skills/three-d/web-3d/mengto__skills__vantajs
+  skills/three-d/web-3d/mengto__skills__webgl-3d-object
+  skills/three-d/web-3d/mengto__skills__webgl-laser
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

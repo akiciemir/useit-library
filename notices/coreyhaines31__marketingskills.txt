@@ -1,0 +1,47 @@
+Third-party notices for coreyhaines31/marketingskills
+
+Source: https://github.com/coreyhaines31/marketingskills at commit 52e78c716af775e50b80f72025413872aa0b09b5
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Corey Haines
+
+Applies to:
+  skills/design/graphics/coreyhaines31__marketingskills__image
+  skills/education/events/coreyhaines31__marketingskills__events
+  skills/marketing/advertising/coreyhaines31__marketingskills__ad-creative
+  skills/marketing/advertising/coreyhaines31__marketingskills__ads
+  skills/marketing/advertising/coreyhaines31__marketingskills__conversion-tracking
+  skills/marketing/ai-search/coreyhaines31__marketingskills__ai-seo
+  skills/marketing/growth/coreyhaines31__marketingskills__marketing-plan
+  skills/marketing/link-building/coreyhaines31__marketingskills__link-building
+  skills/marketing/research/coreyhaines31__marketingskills__reverse-engineer-marketing
+  skills/product/strategy/coreyhaines31__marketingskills__pricing
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

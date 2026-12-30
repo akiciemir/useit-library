@@ -1,0 +1,367 @@
+Third-party notices for affaan-m/ecc
+
+Source: https://github.com/affaan-m/ecc at commit 88e768f5966094ce7ee163d205ce61c0a566ae31
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/affaan-m/ecc/blob/88e768f5966094ce7ee163d205ce61c0a566ae31/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Affaan Mustafa
+
+Applies to:
+  skills/ai-agents/autonomous-loops/affaan-m__ecc__autonomous-loops
+  skills/ai-agents/autonomous-loops/affaan-m__ecc__continuous-agent-loop
+  skills/ai-agents/autonomous-loops/affaan-m__ecc__gan-style-harness
+  skills/ai-agents/autonomous-loops/affaan-m__ecc__loop-design-check
+  skills/ai-agents/coding-assistants/affaan-m__ecc__config-gc
+  skills/ai-agents/coding-assistants/affaan-m__ecc__config-health
+  skills/ai-agents/coding-assistants/affaan-m__ecc__hookify-rules
+  skills/ai-agents/coding-assistants/affaan-m__ecc__inherit-legacy-style
+  skills/ai-agents/coding-assistants/affaan-m__ecc__terminal-opener
+  skills/ai-agents/evaluation/affaan-m__ecc__agent-eval
+  skills/ai-agents/evaluation/affaan-m__ecc__agent-introspection-debugging
+  skills/ai-agents/evaluation/affaan-m__ecc__agent-self-evaluation
+  skills/ai-agents/evaluation/affaan-m__ecc__eval-harness
+  skills/ai-agents/evaluation/affaan-m__ecc__santa-method
+  skills/ai-agents/evaluation/affaan-m__ecc__skill-comply
+  skills/ai-agents/guardrails/affaan-m__ecc__agent-security-hardening
+  skills/ai-agents/guardrails/affaan-m__ecc__counterparty-channel-discipline
+  skills/ai-agents/guardrails/affaan-m__ecc__delivery-gate
+  skills/ai-agents/guardrails/affaan-m__ecc__gateguard
+  skills/ai-agents/guardrails/affaan-m__ecc__operator-approval-loop
+  skills/ai-agents/guardrails/affaan-m__ecc__safety-guard
+  skills/ai-agents/llm-apps/affaan-m__ecc__regex-vs-llm-structured-text
+  skills/ai-agents/mcp/affaan-m__ecc__documentation-lookup
+  skills/ai-agents/mcp/affaan-m__ecc__mcp-dependency-review
+  skills/ai-agents/mcp/affaan-m__ecc__mcp-server-patterns
+  skills/ai-agents/memory-context/affaan-m__ecc__ck
+    Credit: sreedhargs89
+  skills/ai-agents/memory-context/affaan-m__ecc__context-budget
+  skills/ai-agents/memory-context/affaan-m__ecc__growth-log
+  skills/ai-agents/memory-context/affaan-m__ecc__knowledge-ops
+  skills/ai-agents/memory-context/affaan-m__ecc__strategic-compact
+  skills/ai-agents/memory-context/affaan-m__ecc__unified-memory
+  skills/ai-agents/orchestration/affaan-m__ecc__agent-architecture-audit
+  skills/ai-agents/orchestration/affaan-m__ecc__agentic-engineering
+  skills/ai-agents/orchestration/affaan-m__ecc__agentic-os
+  skills/ai-agents/orchestration/affaan-m__ecc__council
+  skills/ai-agents/orchestration/affaan-m__ecc__council-multi-model
+  skills/ai-agents/orchestration/affaan-m__ecc__dev-team
+  skills/ai-agents/orchestration/affaan-m__ecc__devfleet
+  skills/ai-agents/orchestration/affaan-m__ecc__dmux-workflows
+  skills/ai-agents/orchestration/affaan-m__ecc__dynamic-workflow-mode
+  skills/ai-agents/orchestration/affaan-m__ecc__enterprise-agent-ops
+  skills/ai-agents/orchestration/affaan-m__ecc__nasiko-control-plane
+  skills/ai-agents/orchestration/affaan-m__ecc__orch-pipeline
+  skills/ai-agents/orchestration/affaan-m__ecc__parallel-execution-optimizer
+  skills/ai-agents/orchestration/affaan-m__ecc__ralphinho-rfc-pipeline
+  skills/ai-agents/orchestration/affaan-m__ecc__recursive-decision-ledger
+  skills/ai-agents/orchestration/affaan-m__ecc__team-agent-orchestration
+  skills/ai-agents/orchestration/affaan-m__ecc__team-builder
+  skills/ai-agents/prompt-engineering/affaan-m__ecc__openclaw-persona-forge
+  skills/ai-agents/prompt-engineering/affaan-m__ecc__prompt-optimizer
+  skills/ai-agents/rag-search/affaan-m__ecc__iterative-retrieval
+  skills/ai-agents/skill-authoring/affaan-m__ecc__continuous-learning
+  skills/ai-agents/skill-authoring/affaan-m__ecc__ecc-contribution-review
+  skills/ai-agents/skill-authoring/affaan-m__ecc__hermes-imports
+  skills/ai-agents/skill-authoring/affaan-m__ecc__project-guidelines-example
+  skills/ai-agents/skill-authoring/affaan-m__ecc__rules-distill
+  skills/ai-agents/skill-authoring/affaan-m__ecc__skill-host-compat
+  skills/ai-agents/skill-authoring/affaan-m__ecc__skill-stocktake
+  skills/ai-agents/skill-discovery/affaan-m__ecc__skill-scout
+  skills/ai-agents/token-cost/affaan-m__ecc__cost-aware-llm-pipeline
+  skills/ai-agents/token-cost/affaan-m__ecc__cost-tracking
+  skills/ai-agents/token-cost/affaan-m__ecc__ecc-tools-cost-audit
+  skills/ai-agents/token-cost/affaan-m__ecc__prompt-caching-strategy
+  skills/ai-agents/token-cost/affaan-m__ecc__token-budget-advisor
+  skills/ai-agents/token-cost/affaan-m__ecc__token-card
+  skills/ai-agents/workflow-packs/affaan-m__ecc__agent-sort
+  skills/ai-agents/workflow-packs/affaan-m__ecc__configure-ecc
+  skills/ai-agents/workflow-packs/affaan-m__ecc__deepseek-harness-setup
+  skills/ai-agents/workflow-packs/affaan-m__ecc__ecc-guide
+  skills/ai-agents/workflow-packs/affaan-m__ecc__ecc-recipes
+    Credit: KyawZinLatt
+  skills/ai-agents/workflow-packs/affaan-m__ecc__nanoclaw-repl
+  skills/ai-agents/workflow-packs/affaan-m__ecc__workspace-surface-audit
+  skills/automation/browser/affaan-m__ecc__esign-field-placement
+  skills/automation/messaging-bots/affaan-m__ecc__messages-ops
+  skills/automation/web-scraping/affaan-m__ecc__data-scraper-agent
+  skills/automation/web-search/affaan-m__ecc__exa-search
+  skills/automation/workflow-tools/affaan-m__ecc__automation-audit-ops
+  skills/backend/api-design/affaan-m__ecc__api-connector-builder
+  skills/backend/api-design/affaan-m__ecc__api-design
+  skills/backend/api-design/affaan-m__ecc__contract-first
+  skills/backend/dotnet-web/affaan-m__ecc__dotnet-patterns
+  skills/backend/java-spring/affaan-m__ecc__jpa-patterns
+  skills/backend/java-spring/affaan-m__ecc__mybatis-patterns
+  skills/backend/java-spring/affaan-m__ecc__quarkus-patterns
+  skills/backend/java-spring/affaan-m__ecc__quarkus-security
+  skills/backend/java-spring/affaan-m__ecc__quarkus-tdd
+  skills/backend/java-spring/affaan-m__ecc__quarkus-verification
+  skills/backend/java-spring/affaan-m__ecc__springboot-patterns
+  skills/backend/java-spring/affaan-m__ecc__springboot-security
+  skills/backend/java-spring/affaan-m__ecc__springboot-tdd
+  skills/backend/java-spring/affaan-m__ecc__springboot-verification
+  skills/backend/node/affaan-m__ecc__backend-patterns
+  skills/backend/node/affaan-m__ecc__bun-runtime
+  skills/backend/node/affaan-m__ecc__nestjs-patterns
+  skills/backend/other-frameworks/affaan-m__ecc__rails-patterns
+  skills/backend/other-frameworks/affaan-m__ecc__rails-security
+  skills/backend/payments/affaan-m__ecc__agent-payment-x402
+  skills/backend/payments/affaan-m__ecc__customer-billing-ops
+  skills/backend/php-web/affaan-m__ecc__laravel-patterns
+  skills/backend/php-web/affaan-m__ecc__laravel-plugin-discovery
+  skills/backend/php-web/affaan-m__ecc__laravel-security
+  skills/backend/php-web/affaan-m__ecc__laravel-tdd
+  skills/backend/php-web/affaan-m__ecc__laravel-verification
+  skills/backend/python-web/affaan-m__ecc__django-celery
+  skills/backend/python-web/affaan-m__ecc__django-patterns
+  skills/backend/python-web/affaan-m__ecc__django-security
+  skills/backend/python-web/affaan-m__ecc__django-tdd
+  skills/backend/python-web/affaan-m__ecc__django-verification
+  skills/backend/python-web/affaan-m__ecc__fastapi-patterns
+  skills/blockchain/defi-crypto/affaan-m__ecc__evm-token-decimals
+  skills/blockchain/defi-crypto/affaan-m__ecc__roundhouse-x402
+  skills/blockchain/smart-contracts/affaan-m__ecc__defi-amm-security
+  skills/blockchain/smart-contracts/affaan-m__ecc__nodejs-keccak256
+  skills/business/startup/affaan-m__ecc__investor-materials
+  skills/business/startup/affaan-m__ecc__investor-outreach
+  skills/data/engineering/affaan-m__ecc__data-throughput-accelerator
+  skills/data/nosql/affaan-m__ecc__redis-patterns
+  skills/data/sql-databases/affaan-m__ecc__clickhouse-io
+  skills/data/sql-databases/affaan-m__ecc__database-migrations
+  skills/data/sql-databases/affaan-m__ecc__mysql-patterns
+  skills/data/sql-databases/affaan-m__ecc__postgres-patterns
+  skills/data/sql-databases/affaan-m__ecc__prisma-patterns
+  skills/design/branding/affaan-m__ecc__brand-discovery
+  skills/design/design-systems/affaan-m__ecc__design-system
+  skills/design/ui-design/affaan-m__ecc__frontend-design-direction
+  skills/design/ui-design/affaan-m__ecc__make-interfaces-feel-better
+  skills/design/ui-design/affaan-m__ecc__ui-canvas
+  skills/devops/ci-cd/affaan-m__ecc__deployment-patterns
+  skills/devops/containers/affaan-m__ecc__docker-patterns
+  skills/devops/containers/affaan-m__ecc__flox-environments
+  skills/devops/containers/affaan-m__ecc__platform-factory
+  skills/devops/containers/affaan-m__ecc__uncloud
+  skills/devops/infrastructure-as-code/affaan-m__ecc__terraform-patterns
+  skills/devops/kubernetes/affaan-m__ecc__kubernetes-patterns
+  skills/devops/networking-systems/affaan-m__ecc__cisco-ios-patterns
+  skills/devops/networking-systems/affaan-m__ecc__homelab-network-readiness
+  skills/devops/networking-systems/affaan-m__ecc__homelab-network-setup
+  skills/devops/networking-systems/affaan-m__ecc__homelab-pihole-dns
+  skills/devops/networking-systems/affaan-m__ecc__homelab-vlan-segmentation
+  skills/devops/networking-systems/affaan-m__ecc__homelab-wireguard-vpn
+  skills/devops/networking-systems/affaan-m__ecc__netmiko-ssh-automation
+  skills/devops/networking-systems/affaan-m__ecc__network-bgp-diagnostics
+  skills/devops/networking-systems/affaan-m__ecc__network-config-validation
+  skills/devops/networking-systems/affaan-m__ecc__network-interface-health
+  skills/devops/observability/affaan-m__ecc__canary-watch
+  skills/devops/observability/affaan-m__ecc__dashboard-builder
+  skills/devops/observability/affaan-m__ecc__unified-notifications-ops
+  skills/devops/reliability/affaan-m__ecc__production-audit
+  skills/engineering/architecture/affaan-m__ecc__architecture-decision-records
+  skills/engineering/architecture/affaan-m__ecc__brownfield-retrospective
+  skills/engineering/architecture/affaan-m__ecc__hexagonal-architecture
+  skills/engineering/architecture/affaan-m__ecc__module-governance
+  skills/engineering/code-review/affaan-m__ecc__change-impact
+  skills/engineering/code-review/affaan-m__ecc__codehealth-mcp
+  skills/engineering/code-review/affaan-m__ecc__coding-standards
+  skills/engineering/code-review/affaan-m__ecc__plankton-code-quality
+  skills/engineering/codebase-understanding/affaan-m__ecc__code-tour
+  skills/engineering/codebase-understanding/affaan-m__ecc__codebase-onboarding
+  skills/engineering/debugging/affaan-m__ecc__orch-fix-defect
+  skills/engineering/debugging/affaan-m__ecc__terminal-ops
+  skills/engineering/documentation/affaan-m__ecc__docs-governance
+  skills/engineering/documentation/affaan-m__ecc__living-docs-governance
+  skills/engineering/e2e-testing/affaan-m__ecc__browser-qa
+  skills/engineering/e2e-testing/affaan-m__ecc__e2e-testing
+  skills/engineering/git/affaan-m__ecc__conventional-commit-review
+  skills/engineering/git/affaan-m__ecc__ecc-conventions
+  skills/engineering/git/affaan-m__ecc__git-workflow
+  skills/engineering/git/affaan-m__ecc__github-ops
+  skills/engineering/implementation/affaan-m__ecc__error-handling
+  skills/engineering/implementation/affaan-m__ecc__orch-add-feature
+  skills/engineering/implementation/affaan-m__ecc__orch-change-feature
+  skills/engineering/implementation/affaan-m__ecc__search-first
+  skills/engineering/performance/affaan-m__ecc__benchmark
+  skills/engineering/performance/affaan-m__ecc__benchmark-optimization-loop
+  skills/engineering/performance/affaan-m__ecc__content-hash-cache-pattern
+  skills/engineering/performance/affaan-m__ecc__latency-critical-systems
+  skills/engineering/planning/affaan-m__ecc__ai-first-engineering
+  skills/engineering/planning/affaan-m__ecc__blueprint
+  skills/engineering/planning/affaan-m__ecc__orch-build-mvp
+  skills/engineering/planning/affaan-m__ecc__plan-canvas
+  skills/engineering/planning/affaan-m__ecc__plan-orchestrate
+  skills/engineering/refactoring/affaan-m__ecc__orch-refine-code
+  skills/engineering/repositories/affaan-m__ecc__issue-review
+  skills/engineering/repositories/affaan-m__ecc__opensource-pipeline
+  skills/engineering/tdd/affaan-m__ecc__tdd-workflow
+  skills/engineering/testing/affaan-m__ecc__agent-runtime-gateway-smoke-test
+  skills/engineering/testing/affaan-m__ecc__ai-regression-testing
+  skills/engineering/testing/affaan-m__ecc__click-path-audit
+  skills/engineering/testing/affaan-m__ecc__module-regression
+  skills/engineering/testing/affaan-m__ecc__python-testing
+  skills/engineering/testing/affaan-m__ecc__test-collaboration
+  skills/engineering/verification/affaan-m__ecc__verification-loop
+  skills/finance/accounting/affaan-m__ecc__finance-billing-ops
+  skills/finance/investment-research/affaan-m__ecc__ito-baskets
+  skills/finance/investment-research/affaan-m__ecc__prediction-market-oracle-research
+  skills/finance/trading/affaan-m__ecc__llm-trading-agent-security
+  skills/finance/trading/affaan-m__ecc__prediction-market-risk-review
+  skills/frontend/accessibility/affaan-m__ecc__accessibility
+  skills/frontend/accessibility/affaan-m__ecc__frontend-a11y
+  skills/frontend/angular/affaan-m__ecc__angular-developer
+  skills/frontend/nextjs/affaan-m__ecc__nextjs-turbopack
+  skills/frontend/performance/affaan-m__ecc__react-performance
+  skills/frontend/performance/affaan-m__ecc__vite-patterns
+  skills/frontend/react/affaan-m__ecc__frontend-patterns
+  skills/frontend/react/affaan-m__ecc__react-patterns
+  skills/frontend/react/affaan-m__ecc__react-testing
+  skills/frontend/vue/affaan-m__ecc__nuxt4-patterns
+  skills/frontend/vue/affaan-m__ecc__ui-to-vue
+  skills/frontend/vue/affaan-m__ecc__vue-patterns
+  skills/games/godot/affaan-m__ecc__godot-patterns
+  skills/games/godot/affaan-m__ecc__godot-testing
+  skills/generative-media/image/affaan-m__ecc__fal-ai-media
+  skills/generative-media/video-production/affaan-m__ecc__taste
+  skills/generative-media/video-production/affaan-m__ecc__taste-application
+  skills/generative-media/video-production/affaan-m__ecc__taste-distillation
+  skills/generative-media/video-production/affaan-m__ecc__tasteforge-video
+  skills/generative-media/video-production/affaan-m__ecc__ui-demo
+  skills/generative-media/video-production/affaan-m__ecc__video-editing
+  skills/generative-media/video-production/affaan-m__ecc__videodb
+  skills/languages/c-cpp/affaan-m__ecc__cpp-coding-standards
+  skills/languages/c-cpp/affaan-m__ecc__cpp-testing
+  skills/languages/csharp/affaan-m__ecc__csharp-testing
+  skills/languages/functional-other/affaan-m__ecc__fsharp-testing
+  skills/languages/functional-other/affaan-m__ecc__perl-patterns
+  skills/languages/functional-other/affaan-m__ecc__perl-security
+  skills/languages/functional-other/affaan-m__ecc__perl-testing
+  skills/languages/go/affaan-m__ecc__golang-patterns
+  skills/languages/go/affaan-m__ecc__golang-testing
+  skills/languages/java-kotlin/affaan-m__ecc__java-coding-standards
+  skills/languages/java-kotlin/affaan-m__ecc__kotlin-coroutines-flows
+  skills/languages/java-kotlin/affaan-m__ecc__kotlin-exposed-patterns
+  skills/languages/java-kotlin/affaan-m__ecc__kotlin-ktor-patterns
+  skills/languages/java-kotlin/affaan-m__ecc__kotlin-patterns
+  skills/languages/java-kotlin/affaan-m__ecc__kotlin-testing
+  skills/languages/java-kotlin/affaan-m__ecc__tinystruct-patterns
+  skills/languages/python/affaan-m__ecc__generating-python-installer
+  skills/languages/python/affaan-m__ecc__python-patterns
+  skills/languages/rust/affaan-m__ecc__rust-patterns
+  skills/languages/rust/affaan-m__ecc__rust-testing
+  skills/languages/typescript-javascript/affaan-m__ecc__typescript-patterns
+  skills/legal/contracts/affaan-m__ecc__master-agreement-generator
+  skills/legal/ip/affaan-m__ecc__scientific-db-uspto-database
+  skills/machine-learning/classical/affaan-m__ecc__recsys-pipeline-architect
+  skills/machine-learning/inference/affaan-m__ecc__ito-compute
+  skills/machine-learning/inference/affaan-m__ecc__ito-inference
+  skills/machine-learning/mlops/affaan-m__ecc__ml-adoption-playbook
+  skills/machine-learning/mlops/affaan-m__ecc__mle-workflow
+  skills/machine-learning/speech-nlp/affaan-m__ecc__bengali-nlp
+  skills/machine-learning/training/affaan-m__ecc__ito-training
+  skills/machine-learning/training/affaan-m__ecc__pytorch-patterns
+  skills/marketing/copywriting/affaan-m__ecc__brand-voice
+  skills/marketing/email/affaan-m__ecc__mailtrap-email-integration
+  skills/marketing/growth/affaan-m__ecc__marketing-campaign
+  skills/marketing/research/affaan-m__ecc__benchmark-methodology
+  skills/marketing/research/affaan-m__ecc__competitive-platform-analysis
+  skills/marketing/research/affaan-m__ecc__competitive-report-structure
+  skills/marketing/research/affaan-m__ecc__market-research
+  skills/marketing/seo/affaan-m__ecc__seo
+  skills/marketing/social-media/affaan-m__ecc__content-engine
+  skills/marketing/social-publishing/affaan-m__ecc__crosspost
+  skills/marketing/social-publishing/affaan-m__ecc__short-video-distribution
+  skills/marketing/social-publishing/affaan-m__ecc__social-publisher
+  skills/marketing/social-publishing/affaan-m__ecc__x-api
+  skills/mobile-desktop/android/affaan-m__ecc__android-clean-architecture
+  skills/mobile-desktop/android/affaan-m__ecc__compose-multiplatform-patterns
+  skills/mobile-desktop/desktop/affaan-m__ecc__windows-desktop-e2e
+  skills/mobile-desktop/flutter/affaan-m__ecc__dart-flutter-patterns
+  skills/mobile-desktop/flutter/affaan-m__ecc__flutter-dart-code-review
+  skills/mobile-desktop/ios-ui/affaan-m__ecc__liquid-glass-design
+  skills/mobile-desktop/ios-ui/affaan-m__ecc__swiftui-patterns
+  skills/mobile-desktop/ios/affaan-m__ecc__foundation-models-on-device
+  skills/mobile-desktop/ios/affaan-m__ecc__ios-icon-gen
+  skills/mobile-desktop/ios/affaan-m__ecc__swift-actor-persistence
+  skills/mobile-desktop/ios/affaan-m__ecc__swift-concurrency-6-2
+  skills/mobile-desktop/ios/affaan-m__ecc__swift-protocol-di-testing
+  skills/mobile-desktop/react-native/affaan-m__ecc__react-native-patterns
+  skills/motion/programmatic-video/affaan-m__ecc__manim-video
+  skills/motion/remotion/affaan-m__ecc__remotion-video-creation
+  skills/motion/web-animation/affaan-m__ecc__motion-advanced
+    Credit: jeff
+  skills/motion/web-animation/affaan-m__ecc__motion-foundations
+    Credit: jeff
+  skills/motion/web-animation/affaan-m__ecc__motion-patterns
+    Credit: jeff
+  skills/office/google-workspace/affaan-m__ecc__google-workspace-ops
+  skills/office/pdf/affaan-m__ecc__nutrient-document-processing
+  skills/office/personal-productivity/affaan-m__ecc__email-ops
+  skills/office/presentations/affaan-m__ecc__frontend-slides
+  skills/product/discovery/affaan-m__ecc__product-lens
+  skills/product/project-management/affaan-m__ecc__jira-integration
+  skills/product/project-management/affaan-m__ecc__project-flow-ops
+  skills/product/project-management/affaan-m__ecc__story-lifecycle
+  skills/product/requirements/affaan-m__ecc__intent-driven-development
+  skills/product/requirements/affaan-m__ecc__product-capability
+  skills/sales/prospecting/affaan-m__ecc__connections-optimizer
+  skills/sales/prospecting/affaan-m__ecc__lead-intelligence
+  skills/sales/prospecting/affaan-m__ecc__social-graph-ranker
+  skills/science/biology-genomics/affaan-m__ecc__scientific-pkg-gget
+  skills/science/medicine/affaan-m__ecc__healthcare-cdss-patterns
+  skills/science/medicine/affaan-m__ecc__healthcare-emr-patterns
+  skills/science/medicine/affaan-m__ecc__healthcare-eval-harness
+  skills/science/research-methods/affaan-m__ecc__deep-research
+  skills/science/research-methods/affaan-m__ecc__research-ops
+  skills/science/research-methods/affaan-m__ecc__scientific-db-openalex-database
+  skills/science/research-methods/affaan-m__ecc__scientific-db-pubmed-database
+  skills/science/research-methods/affaan-m__ecc__scientific-thinking-literature-review
+  skills/science/research-methods/affaan-m__ecc__scientific-thinking-scholar-evaluation
+  skills/security/application/affaan-m__ecc__security-review
+  skills/security/application/affaan-m__ecc__security-scan
+  skills/security/bug-bounty/affaan-m__ecc__security-bounty-hunter
+  skills/security/compliance/affaan-m__ecc__healthcare-phi-compliance
+  skills/security/compliance/affaan-m__ecc__hipaa-compliance
+  skills/security/penetration-testing/affaan-m__ecc__web-perimeter-owasp-2025-audit
+  skills/security/reverse-engineering/affaan-m__ecc__leanrea
+  skills/security/static-analysis/affaan-m__ecc__repo-scan
+  skills/three-d/blender/affaan-m__ecc__blender-motion-state-inspection
+  skills/writing/editing/affaan-m__ecc__article-writing
+  skills/writing/translation/affaan-m__ecc__i18n-sync
+  skills/writing/translation/affaan-m__ecc__visa-doc-translate
+  skills/writing/translation/affaan-m__ecc__yoruba-localization-testing
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Matt Pocock
+
+Applies to:
+  skills/engineering/architecture/affaan-m__ecc__context-and-decisions
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

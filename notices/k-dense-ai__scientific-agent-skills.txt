@@ -1,0 +1,163 @@
+Third-party notices for k-dense-ai/scientific-agent-skills
+
+Source: https://github.com/k-dense-ai/scientific-agent-skills at commit e4e38c16181e688f379e7fbe287a9fae882b447d
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/k-dense-ai/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/LICENSE.md
+Text: MIT text 1
+Copyright (c) 2025 K-Dense Inc.
+
+Applies to:
+  skills/ai-agents/skill-authoring/k-dense-ai__scientific-agent-skills__autoskill
+  skills/automation/web-search/k-dense-ai__scientific-agent-skills__exa-search
+  skills/automation/web-search/k-dense-ai__scientific-agent-skills__parallel-web
+  skills/data/public-data/k-dense-ai__scientific-agent-skills__usfiscaldata
+  skills/data/science/k-dense-ai__scientific-agent-skills__exploratory-data-analysis
+  skills/data/science/k-dense-ai__scientific-agent-skills__matlab
+  skills/data/science/k-dense-ai__scientific-agent-skills__simpy
+  skills/data/science/k-dense-ai__scientific-agent-skills__statistical-analysis
+  skills/data/science/k-dense-ai__scientific-agent-skills__vaex
+  skills/data/visualization/k-dense-ai__scientific-agent-skills__scientific-visualization
+  skills/design/diagrams/k-dense-ai__scientific-agent-skills__scientific-schematics
+  skills/design/graphics/k-dense-ai__scientific-agent-skills__infographics
+  skills/devops/networking-systems/k-dense-ai__scientific-agent-skills__get-available-resources
+  skills/generative-media/image/k-dense-ai__scientific-agent-skills__generate-image
+  skills/hardware/electronics-robotics/k-dense-ai__scientific-agent-skills__pylabrobot
+  skills/lifestyle/thinking-tools/k-dense-ai__scientific-agent-skills__consciousness-council
+  skills/machine-learning/ai-research/k-dense-ai__scientific-agent-skills__hugging-science
+  skills/machine-learning/classical/k-dense-ai__scientific-agent-skills__scikit-survival
+  skills/machine-learning/classical/k-dense-ai__scientific-agent-skills__shap
+  skills/machine-learning/inference/k-dense-ai__scientific-agent-skills__optimize-for-gpu
+  skills/machine-learning/training/k-dense-ai__scientific-agent-skills__pufferlib
+  skills/machine-learning/training/k-dense-ai__scientific-agent-skills__stable-baselines3
+  skills/machine-learning/training/k-dense-ai__scientific-agent-skills__torch-geometric
+  skills/marketing/research/k-dense-ai__scientific-agent-skills__market-research-reports
+  skills/office/documents/k-dense-ai__scientific-agent-skills__markitdown
+  skills/office/presentations/k-dense-ai__scientific-agent-skills__latex-posters
+  skills/office/presentations/k-dense-ai__scientific-agent-skills__pptx-posters
+  skills/office/presentations/k-dense-ai__scientific-agent-skills__scientific-slides
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__13c-metabolic-flux
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__adaptyv
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__alphagenome
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__benchling-integration
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__bulk-rnaseq
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__cellprofiler
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__cellxgene-census
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__dnanexus-integration
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__esm
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__flowkit
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__geniml
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__genomic-coordinates
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__genomic-intelligence
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__gtars
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__latchbio-integration
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__mageck
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__ncats-arax
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__omero-integration
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__onekgpd
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__ontology-term-resolution
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__opentrons-integration
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__pathogen-variant-surveillance
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__pathway-enrichment
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__primer-design
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__pydeseq2
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__pysam
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__qiime2-amplicon
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__relion
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__tellurium
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__tiledbvcf
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__waypoint-bio
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__zarr-python
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__cantera
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__deepchem
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__diffdock
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__molecular-dynamics
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__nmrglue
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__pybamm
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__pycalphad
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__pymatgen
+  skills/science/chemistry-materials/k-dense-ai__scientific-agent-skills__tamarind
+  skills/science/earth-space/k-dense-ai__scientific-agent-skills__geomaster
+  skills/science/earth-space/k-dense-ai__scientific-agent-skills__geopandas
+  skills/science/earth-space/k-dense-ai__scientific-agent-skills__marine-carbonate-chemistry
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__analytical-method-validation
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__clinical-decision-support
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__clinical-reports
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__folklore-variant-evidence
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__neurokit2
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__neuropixels-analysis
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__nwb-conversion
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__paperclip
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__pathml
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__pkpd-modeling
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__pydicom
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__pyhealth
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__pytdc
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__relsa-severity-assessment
+  skills/science/medicine/k-dense-ai__scientific-agent-skills__treatment-plans
+  skills/science/physics-math/k-dense-ai__scientific-agent-skills__fluidsim
+  skills/science/physics-math/k-dense-ai__scientific-agent-skills__qutip
+  skills/science/physics-math/k-dense-ai__scientific-agent-skills__uncertainty-and-units
+  skills/science/quality-regulatory/k-dense-ai__scientific-agent-skills__iso-standards-readiness
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__arbor
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__bgpt-paper-search
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__citation-management
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__database-lookup
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__datalad
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__experimental-design
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__hypogenic
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__hypothesis-generation
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__labarchive-integration
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__literature-review
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__open-notebook
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__paper-lookup
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__paperzilla
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__peer-review
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__protocolsio-integration
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__pyzotero
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__research-grants
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__research-lookup
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__scholar-evaluation
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__scientific-brainstorming
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__scientific-critical-thinking
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__statistical-power
+  skills/science/research-methods/k-dense-ai__scientific-agent-skills__venue-templates
+  skills/three-d/cad/k-dense-ai__scientific-agent-skills__fictiv
+  skills/three-d/cad/k-dense-ai__scientific-agent-skills__lab-hardware-cad
+  skills/writing/academic/k-dense-ai__scientific-agent-skills__scientific-writing
+  skills/writing/editing/k-dense-ai__scientific-agent-skills__dhdna-profiler
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026 Beifang Niu
+
+Applies to:
+  skills/science/biology-genomics/k-dense-ai__scientific-agent-skills__pacsomatic
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

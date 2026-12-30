@@ -1,0 +1,143 @@
+Third-party notices for social-media-skills/skills
+
+Source: https://github.com/social-media-skills/skills at commit f28cef2b7067ec64e79c9d85421c022c06659e03
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Frank Heijdenrijk
+
+Applies to:
+  skills/data/visualization/social-media-skills__skills__infographic-and-data-viz
+  skills/design/branding/social-media-skills__skills__brand-profile
+  skills/design/design-systems/social-media-skills__skills__design-and-templates
+  skills/design/graphics/social-media-skills__skills__canva
+  skills/design/graphics/social-media-skills__skills__pinterest-pin-design
+  skills/design/graphics/social-media-skills__skills__quote-cards-and-text-graphics
+  skills/design/graphics/social-media-skills__skills__thumbnail-design
+  skills/generative-media/audio/social-media-skills__skills__ai-music-and-sound
+  skills/generative-media/audio/social-media-skills__skills__ai-voiceover
+  skills/generative-media/audio/social-media-skills__skills__suno
+  skills/generative-media/image/social-media-skills__skills__ai-image-editing
+  skills/generative-media/image/social-media-skills__skills__flux
+  skills/generative-media/image/social-media-skills__skills__ideogram
+  skills/generative-media/image/social-media-skills__skills__image-prompt
+  skills/generative-media/image/social-media-skills__skills__nano-banana
+  skills/generative-media/video-production/social-media-skills__skills__capcut
+  skills/generative-media/video-production/social-media-skills__skills__captions-and-clipping
+  skills/generative-media/video-production/social-media-skills__skills__descript
+  skills/generative-media/video-production/social-media-skills__skills__opus-clip
+  skills/generative-media/video-production/social-media-skills__skills__podcast-and-audiograms
+  skills/generative-media/video-production/social-media-skills__skills__reels-script
+  skills/generative-media/video-production/social-media-skills__skills__scripting-and-storyboarding
+  skills/generative-media/video-production/social-media-skills__skills__short-form-video-script
+  skills/generative-media/video-production/social-media-skills__skills__talking-head-and-piece-to-camera
+  skills/generative-media/video-production/social-media-skills__skills__tiktok-script
+  skills/generative-media/video/social-media-skills__skills__ai-video
+  skills/generative-media/video/social-media-skills__skills__heygen
+  skills/generative-media/video/social-media-skills__skills__kling
+  skills/generative-media/video/social-media-skills__skills__luma
+  skills/generative-media/video/social-media-skills__skills__runway
+  skills/generative-media/video/social-media-skills__skills__synthesia
+  skills/generative-media/video/social-media-skills__skills__veo-3
+  skills/marketing/ai-search/social-media-skills__skills__ai-search-optimization
+  skills/marketing/content/social-media-skills__skills__content-audit
+  skills/marketing/content/social-media-skills__skills__content-pillars
+  skills/marketing/content/social-media-skills__skills__content-recycling
+  skills/marketing/content/social-media-skills__skills__content-research-and-sourcing
+  skills/marketing/content/social-media-skills__skills__data-and-original-research
+  skills/marketing/content/social-media-skills__skills__educational-content-and-how-to
+  skills/marketing/content/social-media-skills__skills__idea-generation-and-ideation
+  skills/marketing/content/social-media-skills__skills__listicle-and-roundup
+  skills/marketing/content/social-media-skills__skills__seasonal-and-moment-marketing
+  skills/marketing/content/social-media-skills__skills__viral-reverse-engineering
+  skills/marketing/conversion/social-media-skills__skills__experimentation-and-ab-testing
+  skills/marketing/conversion/social-media-skills__skills__lead-magnets-and-funnels
+  skills/marketing/conversion/social-media-skills__skills__social-proof-and-testimonials
+  skills/marketing/email/social-media-skills__skills__email-and-newsletter
+  skills/marketing/growth/social-media-skills__skills__campaign-and-launch-planning
+  skills/marketing/growth/social-media-skills__skills__goals-and-kpis
+  skills/marketing/influencer-pr/social-media-skills__skills__collabs-and-cross-promotion
+  skills/marketing/influencer-pr/social-media-skills__skills__creator-monetization
+  skills/marketing/influencer-pr/social-media-skills__skills__ugc-and-influencer
+  skills/marketing/research/social-media-skills__skills__audience-research
+  skills/marketing/research/social-media-skills__skills__competitor-analysis
+  skills/marketing/seo/social-media-skills__skills__instagram-seo
+  skills/marketing/seo/social-media-skills__skills__pinterest-seo
+  skills/marketing/seo/social-media-skills__skills__social-seo
+  skills/marketing/seo/social-media-skills__skills__youtube-publishing-and-metadata
+  skills/marketing/social-media/social-media-skills__skills__analytics-and-reporting
+  skills/marketing/social-media/social-media-skills__skills__batch-content-plan
+  skills/marketing/social-media/social-media-skills__skills__before-after-and-transformation
+  skills/marketing/social-media/social-media-skills__skills__behind-the-scenes-and-founder
+  skills/marketing/social-media/social-media-skills__skills__caption-writer
+  skills/marketing/social-media/social-media-skills__skills__carousel-writer
+  skills/marketing/social-media/social-media-skills__skills__community-management
+  skills/marketing/social-media/social-media-skills__skills__content-calendar
+  skills/marketing/social-media/social-media-skills__skills__contrarian-and-opinion
+  skills/marketing/social-media/social-media-skills__skills__crisis-and-moderation
+  skills/marketing/social-media/social-media-skills__skills__cross-platform-repurposing
+  skills/marketing/social-media/social-media-skills__skills__engagement-routine
+  skills/marketing/social-media/social-media-skills__skills__facebook-groups
+  skills/marketing/social-media/social-media-skills__skills__facebook-strategy
+  skills/marketing/social-media/social-media-skills__skills__hashtag-strategy
+  skills/marketing/social-media/social-media-skills__skills__hook-writer
+  skills/marketing/social-media/social-media-skills__skills__instagram-growth
+  skills/marketing/social-media/social-media-skills__skills__interactive-content
+  skills/marketing/social-media/social-media-skills__skills__link-in-bio-and-traffic
+  skills/marketing/social-media/social-media-skills__skills__linkedin-company-pages
+  skills/marketing/social-media/social-media-skills__skills__linkedin-growth
+  skills/marketing/social-media/social-media-skills__skills__linkedin-post-writer
+  skills/marketing/social-media/social-media-skills__skills__livestream-and-realtime
+  skills/marketing/social-media/social-media-skills__skills__meme-and-culture
+  skills/marketing/social-media/social-media-skills__skills__pinterest-growth
+  skills/marketing/social-media/social-media-skills__skills__platform-specs-and-validation
+  skills/marketing/social-media/social-media-skills__skills__profile-optimization
+  skills/marketing/social-media/social-media-skills__skills__reddit-marketing
+  skills/marketing/social-media/social-media-skills__skills__reply-and-comment-writer
+  skills/marketing/social-media/social-media-skills__skills__social-strategy
+  skills/marketing/social-media/social-media-skills__skills__story-writer
+  skills/marketing/social-media/social-media-skills__skills__text-post-and-microblog
+  skills/marketing/social-media/social-media-skills__skills__thread-writer
+  skills/marketing/social-media/social-media-skills__skills__threads-growth
+  skills/marketing/social-media/social-media-skills__skills__threads-post
+  skills/marketing/social-media/social-media-skills__skills__tiktok-growth
+  skills/marketing/social-media/social-media-skills__skills__tiktok-photo-mode
+  skills/marketing/social-media/social-media-skills__skills__trend-jacking
+  skills/marketing/social-media/social-media-skills__skills__x-growth
+  skills/marketing/social-media/social-media-skills__skills__youtube-long-form
+  skills/marketing/social-media/social-media-skills__skills__youtube-shorts
+  skills/marketing/social-publishing/social-media-skills__skills__instagram-reels-publishing
+  skills/marketing/social-publishing/social-media-skills__skills__scheduling-and-queue
+  skills/marketing/social-publishing/social-media-skills__skills__tiktok-video-publishing
+  skills/sales/prospecting/social-media-skills__skills__social-selling-and-dm
+  skills/writing/creative/social-media-skills__skills__storytelling-and-narrative
+  skills/writing/editing/social-media-skills__skills__voice-builder
+  skills/writing/editing/social-media-skills__skills__writing-style-and-tone
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

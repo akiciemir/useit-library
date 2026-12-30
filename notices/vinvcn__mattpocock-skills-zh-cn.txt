@@ -1,0 +1,74 @@
+Third-party notices for vinvcn/mattpocock-skills-zh-cn
+
+Source: https://github.com/vinvcn/mattpocock-skills-zh-cn at commit d57f982c9f80517d55c8c7fcf6856d74e073d197
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/vinvcn/mattpocock-skills-zh-cn/blob/d57f982c9f80517d55c8c7fcf6856d74e073d197/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Matt Pocock
+
+Applies to:
+  skills/ai-agents/coding-assistants/vinvcn__mattpocock-skills-zh-cn__git-guardrails-claude-code
+  skills/ai-agents/project-instructions/vinvcn__mattpocock-skills-zh-cn__writing-for-agents
+  skills/ai-agents/session-handoff/vinvcn__mattpocock-skills-zh-cn__claude-handoff
+  skills/ai-agents/session-handoff/vinvcn__mattpocock-skills-zh-cn__handoff
+  skills/ai-agents/session-handoff/vinvcn__mattpocock-skills-zh-cn__retro
+  skills/ai-agents/workflow-packs/vinvcn__mattpocock-skills-zh-cn__ask-matt
+  skills/ai-agents/workflow-packs/vinvcn__mattpocock-skills-zh-cn__setup-matt-pocock-skills
+  skills/devops/ci-cd/vinvcn__mattpocock-skills-zh-cn__setup-pre-commit
+  skills/education/learning/vinvcn__mattpocock-skills-zh-cn__teach
+  skills/education/teaching/vinvcn__mattpocock-skills-zh-cn__scaffold-exercises
+  skills/engineering/architecture/vinvcn__mattpocock-skills-zh-cn__codebase-design
+  skills/engineering/architecture/vinvcn__mattpocock-skills-zh-cn__domain-modeling
+  skills/engineering/architecture/vinvcn__mattpocock-skills-zh-cn__improve-codebase-architecture
+  skills/engineering/architecture/vinvcn__mattpocock-skills-zh-cn__setup-ts-deep-modules
+  skills/engineering/code-review/vinvcn__mattpocock-skills-zh-cn__code-review
+  skills/engineering/debugging/vinvcn__mattpocock-skills-zh-cn__diagnosing-bugs
+  skills/engineering/git/vinvcn__mattpocock-skills-zh-cn__pr
+  skills/engineering/implementation/vinvcn__mattpocock-skills-zh-cn__implement
+  skills/engineering/implementation/vinvcn__mattpocock-skills-zh-cn__implement-spec
+  skills/engineering/implementation/vinvcn__mattpocock-skills-zh-cn__prototype
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__grill-me
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__grill-with-docs
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__grilling
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__loop-me
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__to-spec
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__to-tickets
+  skills/engineering/planning/vinvcn__mattpocock-skills-zh-cn__wayfinder
+  skills/engineering/repositories/vinvcn__mattpocock-skills-zh-cn__triage
+  skills/engineering/tdd/vinvcn__mattpocock-skills-zh-cn__tdd
+  skills/engineering/testing/vinvcn__mattpocock-skills-zh-cn__migrate-to-shoehorn
+  skills/languages/shell/vinvcn__mattpocock-skills-zh-cn__wizard
+  skills/product/discovery/vinvcn__mattpocock-skills-zh-cn__to-questionnaire
+  skills/science/research-methods/vinvcn__mattpocock-skills-zh-cn__research
+  skills/writing/creative/vinvcn__mattpocock-skills-zh-cn__writing-beats
+  skills/writing/creative/vinvcn__mattpocock-skills-zh-cn__writing-fragments
+  skills/writing/editing/vinvcn__mattpocock-skills-zh-cn__wait-what
+  skills/writing/editing/vinvcn__mattpocock-skills-zh-cn__writing-shape
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

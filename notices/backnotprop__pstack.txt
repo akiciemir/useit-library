@@ -1,0 +1,53 @@
+Third-party notices for backnotprop/pstack
+
+Source: https://github.com/backnotprop/pstack at commit 8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/backnotprop/pstack/blob/8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Lauren Tan
+
+Applies to:
+  skills/ai-agents/autonomous-loops/backnotprop__pstack__show-me-your-work
+  skills/ai-agents/memory-context/backnotprop__pstack__reflect
+  skills/ai-agents/orchestration/backnotprop__pstack__arena
+  skills/ai-agents/orchestration/backnotprop__pstack__swarm
+  skills/ai-agents/prompt-engineering/backnotprop__pstack__no-prose
+  skills/ai-agents/session-handoff/backnotprop__pstack__ketchup
+  skills/ai-agents/session-handoff/backnotprop__pstack__recall
+  skills/ai-agents/skill-authoring/backnotprop__pstack__automate-me
+  skills/ai-agents/workflow-packs/backnotprop__pstack__poteto-help
+  skills/ai-agents/workflow-packs/backnotprop__pstack__poteto-mode
+  skills/ai-agents/workflow-packs/backnotprop__pstack__setup-pstack
+  skills/engineering/code-review/backnotprop__pstack__interrogate
+  skills/engineering/codebase-understanding/backnotprop__pstack__how
+  skills/engineering/refactoring/backnotprop__pstack__no-comments
+  skills/engineering/verification/backnotprop__pstack__create-verification-skill
+  skills/engineering/verification/backnotprop__pstack__maintain-verification-skill
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

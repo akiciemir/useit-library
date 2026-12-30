@@ -1,0 +1,1825 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "ai-agents",
+      "en": "AI agents",
+      "tr": "Yapay zekâ ajanları",
+      "topics": [
+        {
+          "id": "ai-agents/orchestration",
+          "en": "Multi-agent orchestration",
+          "tr": "Çoklu ajan yönetimi",
+          "covers": "Coordinating several agents: swarms, subagents, parallel work, agent teams, councils"
+        },
+        {
+          "id": "ai-agents/agent-frameworks",
+          "en": "Agent frameworks",
+          "tr": "Ajan geliştirme çatıları",
+          "covers": "Designing and building agents with LangGraph, LangChain, CrewAI, ADK, Agent Framework, Mastra, Pydantic AI"
+        },
+        {
+          "id": "ai-agents/cli-delegation",
+          "en": "Delegating to other CLIs",
+          "tr": "Başka CLI ajanlarına iş verme",
+          "covers": "Handing work from one coding agent to another CLI: Codex, Gemini, Grok, Copilot, Qwen"
+        },
+        {
+          "id": "ai-agents/autonomous-loops",
+          "en": "Autonomous loops",
+          "tr": "Otonom döngüler",
+          "covers": "Ralph loops, autopilot, autoresearch, long unattended runs"
+        },
+        {
+          "id": "ai-agents/workflow-packs",
+          "en": "Workflow packs",
+          "tr": "Hazır iş akışı paketleri",
+          "covers": "Commands, setup and help of ready-made workflow systems: GSD, Conductor, Superpowers, pstack, oh-my-claudecode, ECC"
+        },
+        {
+          "id": "ai-agents/memory-context",
+          "en": "Memory and context",
+          "tr": "Hafıza ve bağlam",
+          "covers": "Agent memory, learned rules, context windows, compaction"
+        },
+        {
+          "id": "ai-agents/session-handoff",
+          "en": "Session handoff and history",
+          "tr": "Oturum devri ve geçmişi",
+          "covers": "Handing over, pausing and resuming sessions, catching up, searching and reviewing past sessions"
+        },
+        {
+          "id": "ai-agents/prompt-engineering",
+          "en": "Prompt engineering",
+          "tr": "Prompt yazımı",
+          "covers": "Writing and optimizing prompts and system prompts"
+        },
+        {
+          "id": "ai-agents/mcp",
+          "en": "MCP servers",
+          "tr": "MCP sunucuları",
+          "covers": "Building or using MCP servers and tools"
+        },
+        {
+          "id": "ai-agents/skill-authoring",
+          "en": "Writing skills and plugins",
+          "tr": "Skill ve eklenti yazımı",
+          "covers": "Creating, testing, improving and publishing agent skills and plugins"
+        },
+        {
+          "id": "ai-agents/skill-discovery",
+          "en": "Finding and managing skills",
+          "tr": "Skill bulma ve yönetme",
+          "covers": "Finding, choosing, installing, updating and removing skills and plugins"
+        },
+        {
+          "id": "ai-agents/coding-assistants",
+          "en": "Coding assistant setup",
+          "tr": "Kodlama asistanı ayarları",
+          "covers": "Settings, hooks, permissions, status lines and guides for Claude Code, Cursor, Codex, Copilot"
+        },
+        {
+          "id": "ai-agents/project-instructions",
+          "en": "Project instruction files",
+          "tr": "Proje talimat dosyaları",
+          "covers": "AGENTS.md, CLAUDE.md, Copilot instructions, rules files, docs written for agents"
+        },
+        {
+          "id": "ai-agents/token-cost",
+          "en": "Token use and cost",
+          "tr": "Token kullanımı ve maliyet",
+          "covers": "Measuring and lowering token use and model cost, prompt caching, terse output"
+        },
+        {
+          "id": "ai-agents/llm-apps",
+          "en": "LLM applications",
+          "tr": "LLM uygulamaları",
+          "covers": "Apps on LLM APIs and SDKs, model gateways, chatbots, structured output"
+        },
+        {
+          "id": "ai-agents/rag-search",
+          "en": "RAG and semantic search",
+          "tr": "RAG ve anlamsal arama",
+          "covers": "Retrieval, embeddings, vector stores, semantic search"
+        },
+        {
+          "id": "ai-agents/evaluation",
+          "en": "Evaluation and tracing",
+          "tr": "Değerlendirme ve izleme",
+          "covers": "Evals, benchmarks, tracing and observability of LLM systems"
+        },
+        {
+          "id": "ai-agents/guardrails",
+          "en": "Agent safety",
+          "tr": "Ajan güvenliği",
+          "covers": "Guardrails, prompt injection defense, agent governance, vetting skills before installing"
+        }
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "en": "Machine learning",
+      "tr": "Makine öğrenmesi",
+      "topics": [
+        {
+          "id": "machine-learning/training",
+          "en": "Training and fine-tuning",
+          "tr": "Eğitim ve ince ayar",
+          "covers": "Training, fine-tuning, RLHF, distributed training"
+        },
+        {
+          "id": "machine-learning/inference",
+          "en": "Inference and serving",
+          "tr": "Çıkarım ve model sunma",
+          "covers": "Serving, quantization, GPU inference"
+        },
+        {
+          "id": "machine-learning/computer-vision",
+          "en": "Computer vision",
+          "tr": "Bilgisayarlı görü",
+          "covers": "Vision models, detection, OCR models"
+        },
+        {
+          "id": "machine-learning/speech-nlp",
+          "en": "Speech and language models",
+          "tr": "Konuşma ve dil modelleri",
+          "covers": "Speech recognition, tokenizers, text processing models"
+        },
+        {
+          "id": "machine-learning/classical",
+          "en": "Classical ML and forecasting",
+          "tr": "Klasik makine öğrenmesi ve tahmin",
+          "covers": "Tabular ML, scikit-learn, forecasting, statistics models"
+        },
+        {
+          "id": "machine-learning/mlops",
+          "en": "MLOps",
+          "tr": "MLOps",
+          "covers": "Pipelines, experiment tracking, model registry, Hugging Face Hub tools"
+        },
+        {
+          "id": "machine-learning/ai-research",
+          "en": "AI research",
+          "tr": "Yapay zekâ araştırmaları",
+          "covers": "Reading, planning and reproducing AI research, interpretability"
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "en": "Frontend",
+      "tr": "Frontend",
+      "topics": [
+        {
+          "id": "frontend/react",
+          "en": "React",
+          "tr": "React",
+          "covers": "React components, hooks, patterns"
+        },
+        {
+          "id": "frontend/nextjs",
+          "en": "Next.js",
+          "tr": "Next.js",
+          "covers": "Next.js"
+        },
+        {
+          "id": "frontend/vue",
+          "en": "Vue and Nuxt",
+          "tr": "Vue ve Nuxt",
+          "covers": "Vue and Nuxt"
+        },
+        {
+          "id": "frontend/angular",
+          "en": "Angular",
+          "tr": "Angular",
+          "covers": "Angular"
+        },
+        {
+          "id": "frontend/svelte-other",
+          "en": "Svelte, Astro and others",
+          "tr": "Svelte, Astro ve diğerleri",
+          "covers": "Svelte, Solid, Astro, HTMX and other frameworks"
+        },
+        {
+          "id": "frontend/css",
+          "en": "CSS and layout",
+          "tr": "CSS ve sayfa düzeni",
+          "covers": "CSS, Tailwind, layout, responsive design"
+        },
+        {
+          "id": "frontend/component-libraries",
+          "en": "Component libraries",
+          "tr": "Bileşen kütüphaneleri",
+          "covers": "UI kits and ready components such as shadcn, MUI, Syncfusion, page section generators"
+        },
+        {
+          "id": "frontend/state-data",
+          "en": "State, forms and data",
+          "tr": "Durum, form ve veri yönetimi",
+          "covers": "State management, forms, data fetching"
+        },
+        {
+          "id": "frontend/performance",
+          "en": "Web performance",
+          "tr": "Web performansı",
+          "covers": "Web performance, Core Web Vitals, bundling"
+        },
+        {
+          "id": "frontend/accessibility",
+          "en": "Accessibility",
+          "tr": "Erişilebilirlik",
+          "covers": "WCAG, ARIA, a11y audits"
+        },
+        {
+          "id": "frontend/landing-pages",
+          "en": "Landing pages and websites",
+          "tr": "Açılış sayfaları ve web siteleri",
+          "covers": "Landing pages, marketing sites, website builders"
+        },
+        {
+          "id": "frontend/browser-extensions",
+          "en": "Browser and editor extensions",
+          "tr": "Tarayıcı ve editör eklentileri",
+          "covers": "Chrome, Safari and VS Code extensions"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "en": "Design",
+      "tr": "Tasarım",
+      "topics": [
+        {
+          "id": "design/ui-design",
+          "en": "Interface design",
+          "tr": "Arayüz tasarımı",
+          "covers": "Designing and polishing interfaces, prototypes, layout and design laws"
+        },
+        {
+          "id": "design/ui-review",
+          "en": "Design reviews",
+          "tr": "Tasarım incelemesi",
+          "covers": "Critique and audits of interfaces, scoring, finding generic AI-made design"
+        },
+        {
+          "id": "design/ux-research",
+          "en": "UX research",
+          "tr": "Kullanıcı deneyimi araştırması",
+          "covers": "User research, usability, journeys, information architecture"
+        },
+        {
+          "id": "design/design-systems",
+          "en": "Design systems",
+          "tr": "Tasarım sistemleri",
+          "covers": "Tokens, design systems, component specs"
+        },
+        {
+          "id": "design/visual-styles",
+          "en": "Visual styles and themes",
+          "tr": "Görsel stiller ve temalar",
+          "covers": "Named visual styles and themes"
+        },
+        {
+          "id": "design/branding",
+          "en": "Branding and logos",
+          "tr": "Marka kimliği ve logo",
+          "covers": "Brand identity, logos, guidelines"
+        },
+        {
+          "id": "design/figma-tools",
+          "en": "Figma and design tools",
+          "tr": "Figma ve tasarım araçları",
+          "covers": "Figma and other design tools"
+        },
+        {
+          "id": "design/graphics",
+          "en": "Graphics and illustration",
+          "tr": "Grafik ve illüstrasyon",
+          "covers": "Posters, icons, illustrations, social cards, thumbnails, mockups"
+        },
+        {
+          "id": "design/diagrams",
+          "en": "Diagrams",
+          "tr": "Diyagramlar",
+          "covers": "Mermaid, draw.io, Excalidraw, PlantUML, flowcharts and schematics"
+        },
+        {
+          "id": "design/typography",
+          "en": "Typography and fonts",
+          "tr": "Tipografi ve yazı tipleri",
+          "covers": "Text rendering, type scales, making and checking font files"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "en": "Motion and animation",
+      "tr": "Hareket ve animasyon",
+      "topics": [
+        {
+          "id": "motion/web-animation",
+          "en": "Web animation",
+          "tr": "Web animasyonu",
+          "covers": "GSAP, Framer Motion, Lottie, CSS and scroll animation"
+        },
+        {
+          "id": "motion/interface-motion",
+          "en": "Interface motion",
+          "tr": "Arayüz hareketleri",
+          "covers": "Motion for buttons, lists, forms, loading, notifications and page transitions"
+        },
+        {
+          "id": "motion/principles",
+          "en": "Animation principles",
+          "tr": "Animasyon ilkeleri",
+          "covers": "Animation principles, timing, easing"
+        },
+        {
+          "id": "motion/remotion",
+          "en": "Remotion",
+          "tr": "Remotion",
+          "covers": "Making videos with Remotion and working on the Remotion project itself"
+        },
+        {
+          "id": "motion/programmatic-video",
+          "en": "Video made with code",
+          "tr": "Kodla video yapımı",
+          "covers": "HyperFrames, Manim, Motion Canvas and similar tools"
+        }
+      ]
+    },
+    {
+      "id": "three-d",
+      "en": "3D and CAD",
+      "tr": "3B ve CAD",
+      "topics": [
+        {
+          "id": "three-d/blender",
+          "en": "Blender",
+          "tr": "Blender",
+          "covers": "Blender modeling, rigging, materials, rendering, scripting, export"
+        },
+        {
+          "id": "three-d/blender-styles",
+          "en": "Blender art styles and worlds",
+          "tr": "Blender sanat stilleri ve dünyaları",
+          "covers": "Art direction for Blender: visual styles, moods, worlds, looks by game genre"
+        },
+        {
+          "id": "three-d/modeling-tools",
+          "en": "Maya and ZBrush",
+          "tr": "Maya ve ZBrush",
+          "covers": "3D modeling, sculpting and animation in Maya, ZBrush and similar programs"
+        },
+        {
+          "id": "three-d/ai-3d",
+          "en": "AI 3D generation",
+          "tr": "Yapay zekâ ile 3B üretim",
+          "covers": "3D models, worlds and motion generated by AI models"
+        },
+        {
+          "id": "three-d/web-3d",
+          "en": "3D on the web",
+          "tr": "Web'de 3B",
+          "covers": "Three.js, WebGL, WebGPU, shaders"
+        },
+        {
+          "id": "three-d/cad",
+          "en": "CAD and 3D printing",
+          "tr": "CAD ve 3B baskı",
+          "covers": "CAD, 3D printing, engineering drawings"
+        },
+        {
+          "id": "three-d/ldraw",
+          "en": "LEGO models with LDraw",
+          "tr": "LDraw ile LEGO modelleri",
+          "covers": "Designing, rendering and checking brick models in the LDraw format"
+        }
+      ]
+    },
+    {
+      "id": "generative-media",
+      "en": "Generative media",
+      "tr": "Üretken medya",
+      "topics": [
+        {
+          "id": "generative-media/image",
+          "en": "AI images",
+          "tr": "Yapay zekâ ile görsel",
+          "covers": "AI image generation and editing"
+        },
+        {
+          "id": "generative-media/video",
+          "en": "AI video",
+          "tr": "Yapay zekâ ile video",
+          "covers": "AI video generation"
+        },
+        {
+          "id": "generative-media/audio",
+          "en": "AI voice and music",
+          "tr": "Yapay zekâ ile ses ve müzik",
+          "covers": "Voice, music and sound generation"
+        },
+        {
+          "id": "generative-media/video-production",
+          "en": "Video production",
+          "tr": "Video kurgu ve yapım",
+          "covers": "Editing, subtitles, scripts, production pipelines"
+        },
+        {
+          "id": "generative-media/transcripts",
+          "en": "Transcripts and video downloads",
+          "tr": "Transkript ve video indirme",
+          "covers": "Transcripts, summaries and downloads of YouTube videos, podcasts and recordings"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "en": "Game development",
+      "tr": "Oyun geliştirme",
+      "topics": [
+        {
+          "id": "games/unity",
+          "en": "Unity",
+          "tr": "Unity",
+          "covers": "Unity"
+        },
+        {
+          "id": "games/unreal",
+          "en": "Unreal Engine",
+          "tr": "Unreal Engine",
+          "covers": "Unreal Engine"
+        },
+        {
+          "id": "games/godot",
+          "en": "Godot",
+          "tr": "Godot",
+          "covers": "Godot"
+        },
+        {
+          "id": "games/roblox",
+          "en": "Roblox",
+          "tr": "Roblox",
+          "covers": "Roblox Studio, Luau, data stores, assets, monetization"
+        },
+        {
+          "id": "games/web-other-engines",
+          "en": "Web games and other engines",
+          "tr": "Web oyunları ve diğer motorlar",
+          "covers": "Browser games, Phaser, PixiJS, Bevy, Pygame, LÖVE, Minecraft plugins"
+        },
+        {
+          "id": "games/design",
+          "en": "Game design",
+          "tr": "Oyun tasarımı",
+          "covers": "Game design, mechanics, balance, narrative"
+        },
+        {
+          "id": "games/art-audio",
+          "en": "Game art and audio",
+          "tr": "Oyun görselleri ve sesleri",
+          "covers": "Game assets, sprites, levels, sound"
+        },
+        {
+          "id": "games/production",
+          "en": "Game production and release",
+          "tr": "Oyun yapım süreci ve yayını",
+          "covers": "Studio process, sprints, QA, release, store pages"
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "en": "Backend",
+      "tr": "Backend",
+      "topics": [
+        {
+          "id": "backend/api-design",
+          "en": "API design",
+          "tr": "API tasarımı",
+          "covers": "REST, OpenAPI, versioning, API architecture"
+        },
+        {
+          "id": "backend/graphql-grpc",
+          "en": "GraphQL, gRPC and tRPC",
+          "tr": "GraphQL, gRPC ve tRPC",
+          "covers": "GraphQL, gRPC, tRPC"
+        },
+        {
+          "id": "backend/node",
+          "en": "Node.js servers",
+          "tr": "Node.js sunucuları",
+          "covers": "Node.js, Express, NestJS, Bun, Deno servers"
+        },
+        {
+          "id": "backend/python-web",
+          "en": "Python web frameworks",
+          "tr": "Python web çatıları",
+          "covers": "Django, FastAPI, Flask"
+        },
+        {
+          "id": "backend/java-spring",
+          "en": "Spring and Java servers",
+          "tr": "Spring ve Java sunucuları",
+          "covers": "Spring Boot and Java servers"
+        },
+        {
+          "id": "backend/dotnet-web",
+          "en": "ASP.NET Core and Blazor",
+          "tr": "ASP.NET Core ve Blazor",
+          "covers": "ASP.NET Core, Blazor, Aspire and .NET services"
+        },
+        {
+          "id": "backend/php-web",
+          "en": "Laravel and PHP web",
+          "tr": "Laravel ve PHP web",
+          "covers": "Laravel and other PHP web frameworks"
+        },
+        {
+          "id": "backend/other-frameworks",
+          "en": "Rails, Phoenix and others",
+          "tr": "Rails, Phoenix ve diğerleri",
+          "covers": "Rails, Phoenix, Hono, Axum and other web servers"
+        },
+        {
+          "id": "backend/platforms",
+          "en": "Supabase, Firebase and Convex",
+          "tr": "Supabase, Firebase ve Convex",
+          "covers": "Ready backend platforms: database, auth, functions and storage in one service"
+        },
+        {
+          "id": "backend/auth",
+          "en": "Login and authorization",
+          "tr": "Giriş ve yetkilendirme",
+          "covers": "Login, OAuth, sessions, permissions"
+        },
+        {
+          "id": "backend/realtime-messaging",
+          "en": "Queues and events",
+          "tr": "Kuyruklar ve olay akışları",
+          "covers": "WebSockets, queues, Kafka, event-driven systems, durable workflows"
+        },
+        {
+          "id": "backend/calls-messaging",
+          "en": "Calls, meetings and voice agents",
+          "tr": "Görüşme, toplantı ve sesli ajanlar",
+          "covers": "Zoom and TRTC SDKs, in-app chat and video, phone calls, voice agents"
+        },
+        {
+          "id": "backend/payments",
+          "en": "Payments and billing",
+          "tr": "Ödeme ve faturalama",
+          "covers": "Stripe, billing, subscriptions"
+        },
+        {
+          "id": "backend/cms-platforms",
+          "en": "WordPress and other CMS",
+          "tr": "WordPress ve diğer CMS'ler",
+          "covers": "WordPress, WooCommerce, Drupal, Sanity, Ghost, Webflow"
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "en": "Programming languages",
+      "tr": "Programlama dilleri",
+      "topics": [
+        {
+          "id": "languages/python",
+          "en": "Python",
+          "tr": "Python",
+          "covers": "Python"
+        },
+        {
+          "id": "languages/typescript-javascript",
+          "en": "TypeScript and JavaScript",
+          "tr": "TypeScript ve JavaScript",
+          "covers": "TypeScript and JavaScript"
+        },
+        {
+          "id": "languages/rust",
+          "en": "Rust",
+          "tr": "Rust",
+          "covers": "Rust"
+        },
+        {
+          "id": "languages/go",
+          "en": "Go",
+          "tr": "Go",
+          "covers": "Go"
+        },
+        {
+          "id": "languages/java-kotlin",
+          "en": "Java, Kotlin and Scala",
+          "tr": "Java, Kotlin ve Scala",
+          "covers": "Java, Kotlin, Scala"
+        },
+        {
+          "id": "languages/csharp",
+          "en": "C# and .NET",
+          "tr": "C# ve .NET",
+          "covers": "C# and .NET language, tooling and upgrades"
+        },
+        {
+          "id": "languages/c-cpp",
+          "en": "C and C++",
+          "tr": "C ve C++",
+          "covers": "C and C++"
+        },
+        {
+          "id": "languages/php-ruby",
+          "en": "PHP and Ruby",
+          "tr": "PHP ve Ruby",
+          "covers": "PHP and Ruby"
+        },
+        {
+          "id": "languages/shell",
+          "en": "Shell and terminal",
+          "tr": "Kabuk ve terminal",
+          "covers": "Bash, PowerShell, CLI tools"
+        },
+        {
+          "id": "languages/functional-other",
+          "en": "Functional and other languages",
+          "tr": "Fonksiyonel ve diğer diller",
+          "covers": "Haskell, Elixir, Clojure, Lua, R and others"
+        },
+        {
+          "id": "languages/low-level",
+          "en": "Low-level programming",
+          "tr": "Düşük seviye programlama",
+          "covers": "Assembly, compilers, linkers, kernels, profiling tools"
+        }
+      ]
+    },
+    {
+      "id": "mobile-desktop",
+      "en": "Mobile and desktop",
+      "tr": "Mobil ve masaüstü",
+      "topics": [
+        {
+          "id": "mobile-desktop/ios",
+          "en": "iOS and Apple platforms",
+          "tr": "iOS ve Apple platformları",
+          "covers": "Swift, Apple frameworks, building and debugging iOS apps"
+        },
+        {
+          "id": "mobile-desktop/ios-ui",
+          "en": "SwiftUI and Apple design",
+          "tr": "SwiftUI ve Apple tasarımı",
+          "covers": "SwiftUI views, Liquid Glass, Apple Human Interface Guidelines"
+        },
+        {
+          "id": "mobile-desktop/android",
+          "en": "Android",
+          "tr": "Android",
+          "covers": "Android, Jetpack Compose"
+        },
+        {
+          "id": "mobile-desktop/flutter",
+          "en": "Flutter and Dart",
+          "tr": "Flutter ve Dart",
+          "covers": "Flutter and Dart"
+        },
+        {
+          "id": "mobile-desktop/react-native",
+          "en": "React Native and Expo",
+          "tr": "React Native ve Expo",
+          "covers": "React Native, Expo"
+        },
+        {
+          "id": "mobile-desktop/desktop",
+          "en": "Desktop apps",
+          "tr": "Masaüstü uygulamaları",
+          "covers": "Tauri, Electron, WPF, WinUI, native desktop"
+        },
+        {
+          "id": "mobile-desktop/app-stores",
+          "en": "App stores",
+          "tr": "Uygulama mağazaları",
+          "covers": "App store listing, review and release"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "en": "Cloud",
+      "tr": "Bulut",
+      "topics": [
+        {
+          "id": "cloud/aws",
+          "en": "AWS compute and general",
+          "tr": "AWS: genel ve işlem",
+          "covers": "Lambda, EC2, containers, networking, CDK, AgentCore and general AWS work"
+        },
+        {
+          "id": "cloud/aws-data",
+          "en": "AWS databases and data",
+          "tr": "AWS: veritabanı ve veri",
+          "covers": "Databases, storage, analytics, data lakes and streaming on AWS"
+        },
+        {
+          "id": "cloud/aws-operations",
+          "en": "AWS security and operations",
+          "tr": "AWS: güvenlik ve işletim",
+          "covers": "IAM, secrets, monitoring, resilience and cost on AWS"
+        },
+        {
+          "id": "cloud/azure",
+          "en": "Azure general",
+          "tr": "Azure: genel",
+          "covers": "Azure infrastructure, deployment, identity, Key Vault, Functions and management SDKs"
+        },
+        {
+          "id": "cloud/azure-ai",
+          "en": "Azure AI services",
+          "tr": "Azure: yapay zekâ servisleri",
+          "covers": "Azure AI Foundry, OpenAI, vision, speech, language and agent SDKs"
+        },
+        {
+          "id": "cloud/azure-data",
+          "en": "Azure data and messaging",
+          "tr": "Azure: veri ve mesajlaşma",
+          "covers": "Storage, Event Hubs, Event Grid, Service Bus, communication and data services"
+        },
+        {
+          "id": "cloud/google-cloud",
+          "en": "Google Cloud",
+          "tr": "Google Cloud",
+          "covers": "Google Cloud services, agent platform, architecture and troubleshooting"
+        },
+        {
+          "id": "cloud/cloudflare-edge",
+          "en": "Cloudflare, Vercel and edge",
+          "tr": "Cloudflare, Vercel ve uç platformlar",
+          "covers": "Cloudflare, Vercel, Netlify, edge platforms"
+        },
+        {
+          "id": "cloud/other-providers",
+          "en": "Other clouds and hosting",
+          "tr": "Diğer bulutlar ve barındırma",
+          "covers": "Other clouds, hosting, self-hosting"
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "en": "DevOps",
+      "tr": "DevOps",
+      "topics": [
+        {
+          "id": "devops/containers",
+          "en": "Docker and containers",
+          "tr": "Docker ve konteynerler",
+          "covers": "Docker, images, registries"
+        },
+        {
+          "id": "devops/kubernetes",
+          "en": "Kubernetes",
+          "tr": "Kubernetes",
+          "covers": "Kubernetes, Helm, service mesh"
+        },
+        {
+          "id": "devops/infrastructure-as-code",
+          "en": "Infrastructure as code",
+          "tr": "Kod olarak altyapı",
+          "covers": "Terraform, Pulumi, Ansible"
+        },
+        {
+          "id": "devops/ci-cd",
+          "en": "CI/CD and releases",
+          "tr": "CI/CD ve sürüm yayınlama",
+          "covers": "Pipelines, GitHub Actions, releases, deployment"
+        },
+        {
+          "id": "devops/observability",
+          "en": "Monitoring and logs",
+          "tr": "İzleme ve loglar",
+          "covers": "Metrics, logs, traces, alerts, OpenTelemetry, Datadog, cloud monitoring"
+        },
+        {
+          "id": "devops/grafana-prometheus",
+          "en": "Grafana and Prometheus",
+          "tr": "Grafana ve Prometheus",
+          "covers": "Grafana, Prometheus, Loki, Tempo, Mimir, k6"
+        },
+        {
+          "id": "devops/reliability",
+          "en": "Reliability and incidents",
+          "tr": "Güvenilirlik ve olay yönetimi",
+          "covers": "SRE, incidents, postmortems, on-call"
+        },
+        {
+          "id": "devops/networking-systems",
+          "en": "Networking and servers",
+          "tr": "Ağ ve sunucu yönetimi",
+          "covers": "Linux, networking, DNS, servers"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "en": "Data",
+      "tr": "Veri",
+      "topics": [
+        {
+          "id": "data/sql-databases",
+          "en": "SQL databases",
+          "tr": "SQL veritabanları",
+          "covers": "SQL, PostgreSQL, MySQL, schema design, tuning"
+        },
+        {
+          "id": "data/nosql",
+          "en": "NoSQL and search engines",
+          "tr": "NoSQL ve arama motorları",
+          "covers": "MongoDB, Redis, Elasticsearch, graph databases"
+        },
+        {
+          "id": "data/engineering",
+          "en": "Data engineering",
+          "tr": "Veri mühendisliği",
+          "covers": "ETL, dbt, Spark, Airflow, warehouses"
+        },
+        {
+          "id": "data/analytics",
+          "en": "Analytics and BI",
+          "tr": "Veri analizi ve BI",
+          "covers": "Data analysis, BI, dashboards, product analytics"
+        },
+        {
+          "id": "data/visualization",
+          "en": "Charts and dashboards",
+          "tr": "Grafikler ve panolar",
+          "covers": "Charts and data visualization"
+        },
+        {
+          "id": "data/science",
+          "en": "Data science",
+          "tr": "Veri bilimi",
+          "covers": "Data science, notebooks, pandas, statistics"
+        },
+        {
+          "id": "data/public-data",
+          "en": "Government and public data",
+          "tr": "Devlet ve kamu verileri",
+          "covers": "Official statistics, company registries, permits, public tenders, many of them Korean"
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "en": "Software engineering",
+      "tr": "Yazılım mühendisliği",
+      "topics": [
+        {
+          "id": "engineering/architecture",
+          "en": "Software architecture",
+          "tr": "Yazılım mimarisi",
+          "covers": "System design, patterns, DDD, microservices, architecture decision records"
+        },
+        {
+          "id": "engineering/planning",
+          "en": "Specs and planning",
+          "tr": "Şartname ve planlama",
+          "covers": "Specs, implementation plans, task breakdown, questioning an idea before coding"
+        },
+        {
+          "id": "engineering/implementation",
+          "en": "Building features",
+          "tr": "Özellik geliştirme",
+          "covers": "General coding workflow and feature building"
+        },
+        {
+          "id": "engineering/testing",
+          "en": "Testing",
+          "tr": "Test",
+          "covers": "Unit, integration and API tests, QA, test strategy"
+        },
+        {
+          "id": "engineering/tdd",
+          "en": "Test-driven development",
+          "tr": "Test güdümlü geliştirme",
+          "covers": "Red-green-refactor, writing the test first"
+        },
+        {
+          "id": "engineering/verification",
+          "en": "Proving that it works",
+          "tr": "Çalıştığını kanıtlama",
+          "covers": "Checks before calling work done, evidence, acceptance, visual comparison"
+        },
+        {
+          "id": "engineering/e2e-testing",
+          "en": "Browser and end-to-end tests",
+          "tr": "Tarayıcı ve uçtan uca testler",
+          "covers": "Browser and end-to-end tests, Playwright, Cypress"
+        },
+        {
+          "id": "engineering/debugging",
+          "en": "Debugging",
+          "tr": "Hata ayıklama",
+          "covers": "Finding causes, fixing errors"
+        },
+        {
+          "id": "engineering/code-review",
+          "en": "Code review",
+          "tr": "Kod inceleme",
+          "covers": "Reviewing code and pull requests"
+        },
+        {
+          "id": "engineering/refactoring",
+          "en": "Refactoring and clean code",
+          "tr": "Yeniden düzenleme ve temiz kod",
+          "covers": "Clean code, simplification, tech debt"
+        },
+        {
+          "id": "engineering/performance",
+          "en": "Performance",
+          "tr": "Performans iyileştirme",
+          "covers": "Profiling and optimization"
+        },
+        {
+          "id": "engineering/migration",
+          "en": "Migration and upgrades",
+          "tr": "Geçiş ve sürüm yükseltme",
+          "covers": "Upgrades, framework and dependency migration"
+        },
+        {
+          "id": "engineering/documentation",
+          "en": "Documentation",
+          "tr": "Dokümantasyon",
+          "covers": "READMEs, API docs, wikis, C4 docs, changelogs"
+        },
+        {
+          "id": "engineering/git",
+          "en": "Git and pull requests",
+          "tr": "Git ve pull request",
+          "covers": "Git, commits, branches, pull requests, worktrees"
+        },
+        {
+          "id": "engineering/repositories",
+          "en": "Repositories and issues",
+          "tr": "Depo ve issue yönetimi",
+          "covers": "Monorepos, open-source upkeep, issue triage"
+        },
+        {
+          "id": "engineering/codebase-understanding",
+          "en": "Understanding a codebase",
+          "tr": "Kod tabanını anlama",
+          "covers": "Exploring, mapping and explaining existing code, onboarding, code search"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "en": "Security",
+      "tr": "Güvenlik",
+      "topics": [
+        {
+          "id": "security/application",
+          "en": "Secure coding",
+          "tr": "Güvenli kodlama",
+          "covers": "Secure coding, OWASP, security reviews and scans of applications"
+        },
+        {
+          "id": "security/supply-chain",
+          "en": "Dependencies and secrets",
+          "tr": "Bağımlılık ve sır güvenliği",
+          "covers": "Supply chain attacks, SBOM, dependency and container scanning, leaked secrets"
+        },
+        {
+          "id": "security/threat-modeling",
+          "en": "Threat modeling",
+          "tr": "Tehdit modelleme",
+          "covers": "STRIDE, attack trees, security requirements"
+        },
+        {
+          "id": "security/web-injection",
+          "en": "Web injection attacks",
+          "tr": "Web: enjeksiyon saldırıları",
+          "covers": "XSS, SQL injection, SSRF, SSTI, deserialization, file, cache and header attacks"
+        },
+        {
+          "id": "security/web-access",
+          "en": "Web access and logic flaws",
+          "tr": "Web: yetki ve mantık açıkları",
+          "covers": "Authentication, access control, sessions, APIs, business logic, misconfiguration"
+        },
+        {
+          "id": "security/exploit-development",
+          "en": "Exploit development",
+          "tr": "Exploit geliştirme",
+          "covers": "Memory corruption, heap, ROP, kernel and browser exploitation"
+        },
+        {
+          "id": "security/osint-recon",
+          "en": "OSINT and recon",
+          "tr": "OSINT ve keşif",
+          "covers": "Open-source intelligence, attack surface mapping, reconnaissance"
+        },
+        {
+          "id": "security/penetration-testing",
+          "en": "Penetration testing",
+          "tr": "Sızma testi",
+          "covers": "Red teaming, Active Directory, privilege escalation, network, mobile and cloud testing"
+        },
+        {
+          "id": "security/bug-bounty",
+          "en": "Bug bounty",
+          "tr": "Bug bounty",
+          "covers": "Hunting methods, scope, triage and reports for bounty programs"
+        },
+        {
+          "id": "security/reverse-engineering",
+          "en": "Reverse engineering and malware",
+          "tr": "Tersine mühendislik ve zararlı yazılım",
+          "covers": "Malware analysis, binaries, CTF"
+        },
+        {
+          "id": "security/static-analysis",
+          "en": "Static analysis and fuzzing",
+          "tr": "Statik analiz ve fuzzing",
+          "covers": "CodeQL, Semgrep, fuzzing, formal methods"
+        },
+        {
+          "id": "security/cloud-identity",
+          "en": "Cloud and identity security",
+          "tr": "Bulut ve kimlik güvenliği",
+          "covers": "Cloud, network and identity security"
+        },
+        {
+          "id": "security/detection-response",
+          "en": "Detection and response",
+          "tr": "Tehdit tespiti ve müdahale",
+          "covers": "SOC, SIEM, forensics, threat intelligence"
+        },
+        {
+          "id": "security/cryptography",
+          "en": "Cryptography",
+          "tr": "Kriptografi",
+          "covers": "Cryptography and key handling"
+        },
+        {
+          "id": "security/compliance",
+          "en": "Security compliance",
+          "tr": "Güvenlik uyumluluğu",
+          "covers": "SOC 2, ISO 27001, GDPR and HIPAA controls"
+        }
+      ]
+    },
+    {
+      "id": "blockchain",
+      "en": "Blockchain",
+      "tr": "Blokzincir",
+      "topics": [
+        {
+          "id": "blockchain/smart-contracts",
+          "en": "Smart contracts",
+          "tr": "Akıllı sözleşmeler",
+          "covers": "Solidity, contract development and audits"
+        },
+        {
+          "id": "blockchain/defi-crypto",
+          "en": "DeFi and crypto",
+          "tr": "DeFi ve kripto",
+          "covers": "DeFi, wallets, tokens, on-chain data"
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "en": "Hardware and robotics",
+      "tr": "Donanım ve robotik",
+      "topics": [
+        {
+          "id": "hardware/embedded-iot",
+          "en": "Embedded systems and IoT",
+          "tr": "Gömülü sistemler ve IoT",
+          "covers": "Firmware, microcontrollers, IoT"
+        },
+        {
+          "id": "hardware/electronics-robotics",
+          "en": "Electronics and robotics",
+          "tr": "Elektronik ve robotik",
+          "covers": "Circuits, PCB, FPGA, radio, robots and lab automation"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "en": "Product management",
+      "tr": "Ürün yönetimi",
+      "topics": [
+        {
+          "id": "product/strategy",
+          "en": "Product strategy and pricing",
+          "tr": "Ürün stratejisi ve fiyatlandırma",
+          "covers": "Vision, positioning, pricing, business models, product lifecycle"
+        },
+        {
+          "id": "product/discovery",
+          "en": "Product discovery",
+          "tr": "Ürün keşfi ve doğrulama",
+          "covers": "Customer interviews, opportunities, validation"
+        },
+        {
+          "id": "product/requirements",
+          "en": "Product requirements",
+          "tr": "Ürün gereksinimleri",
+          "covers": "PRDs, user stories, acceptance criteria"
+        },
+        {
+          "id": "product/roadmap-delivery",
+          "en": "Roadmaps and launches",
+          "tr": "Yol haritası ve lansman",
+          "covers": "Prioritization, roadmaps, launches"
+        },
+        {
+          "id": "product/metrics",
+          "en": "Metrics and experiments",
+          "tr": "Metrikler ve deneyler",
+          "covers": "KPIs, experiments, A/B tests"
+        },
+        {
+          "id": "product/project-management",
+          "en": "Project management",
+          "tr": "Proje yönetimi",
+          "covers": "Sprints, Jira, Linear, status reports"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "en": "Marketing",
+      "tr": "Pazarlama",
+      "topics": [
+        {
+          "id": "marketing/seo",
+          "en": "SEO strategy and audits",
+          "tr": "SEO: strateji ve denetim",
+          "covers": "SEO plans, site audits, programmatic SEO, monitoring, YouTube and social SEO"
+        },
+        {
+          "id": "marketing/seo-keywords",
+          "en": "Keywords and rankings",
+          "tr": "SEO: anahtar kelime ve sıralama",
+          "covers": "Keyword research, search results analysis, rank tracking, traffic forecasts"
+        },
+        {
+          "id": "marketing/seo-content",
+          "en": "SEO content",
+          "tr": "SEO: içerik",
+          "covers": "Briefs, writing, refreshing and checking content for search"
+        },
+        {
+          "id": "marketing/seo-technical",
+          "en": "Technical and on-page SEO",
+          "tr": "SEO: teknik ve sayfa içi",
+          "covers": "Meta tags, schema markup, sitemaps, robots, indexing, internal links"
+        },
+        {
+          "id": "marketing/link-building",
+          "en": "Link building",
+          "tr": "SEO: bağlantı kazanma",
+          "covers": "Backlinks, domain authority, guest posts, directories"
+        },
+        {
+          "id": "marketing/local-seo",
+          "en": "Local SEO",
+          "tr": "SEO: yerel arama",
+          "covers": "Google Business Profile, local citations, service area pages"
+        },
+        {
+          "id": "marketing/ai-search",
+          "en": "AI search visibility",
+          "tr": "Yapay zekâ aramalarında görünürlük",
+          "covers": "GEO and AEO: being cited in ChatGPT, Gemini, Perplexity and AI Overviews"
+        },
+        {
+          "id": "marketing/content",
+          "en": "Content marketing",
+          "tr": "İçerik pazarlaması",
+          "covers": "Content strategy, blogs, newsletters"
+        },
+        {
+          "id": "marketing/social-media",
+          "en": "Social media content",
+          "tr": "Sosyal medya içeriği",
+          "covers": "Posts, captions, calendars and growth on social platforms"
+        },
+        {
+          "id": "marketing/social-publishing",
+          "en": "Social media publishing tools",
+          "tr": "Sosyal medya yayın araçları",
+          "covers": "Publishing, scheduling and account automation on social platforms"
+        },
+        {
+          "id": "marketing/advertising",
+          "en": "Advertising",
+          "tr": "Reklam",
+          "covers": "Paid ads and campaigns"
+        },
+        {
+          "id": "marketing/email",
+          "en": "Email marketing",
+          "tr": "E-posta pazarlaması",
+          "covers": "Email campaigns, sequences, deliverability, transactional email"
+        },
+        {
+          "id": "marketing/copywriting",
+          "en": "Copywriting and messaging",
+          "tr": "Reklam metni ve mesaj",
+          "covers": "Sales copy, headlines, messaging"
+        },
+        {
+          "id": "marketing/conversion",
+          "en": "Conversion optimization",
+          "tr": "Dönüşüm iyileştirme",
+          "covers": "CRO, funnels, forms, pricing pages, persuasion psychology"
+        },
+        {
+          "id": "marketing/growth",
+          "en": "Growth and go-to-market",
+          "tr": "Büyüme ve pazara çıkış",
+          "covers": "Growth, referrals, launch, community growth"
+        },
+        {
+          "id": "marketing/research",
+          "en": "Market and competitor research",
+          "tr": "Pazar ve rakip araştırması",
+          "covers": "Audience, competitor and market research"
+        },
+        {
+          "id": "marketing/influencer-pr",
+          "en": "Influencers and PR",
+          "tr": "Influencer ve halkla ilişkiler",
+          "covers": "PR, influencers, partnerships"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "en": "E-commerce",
+      "tr": "E-ticaret",
+      "topics": [
+        {
+          "id": "commerce/amazon",
+          "en": "Amazon",
+          "tr": "Amazon",
+          "covers": "Amazon sellers"
+        },
+        {
+          "id": "commerce/etsy",
+          "en": "Etsy",
+          "tr": "Etsy",
+          "covers": "Etsy shops: listings, search, pricing, shipping, reviews"
+        },
+        {
+          "id": "commerce/tiktok-shop",
+          "en": "TikTok Shop",
+          "tr": "TikTok Shop",
+          "covers": "TikTok Shop sellers: products, creators, ads, fulfillment"
+        },
+        {
+          "id": "commerce/shopify",
+          "en": "Shopify",
+          "tr": "Shopify",
+          "covers": "Shopify stores, themes and apps"
+        },
+        {
+          "id": "commerce/listings-products",
+          "en": "Products, listings and pricing",
+          "tr": "Ürün, listeleme ve fiyat",
+          "covers": "Product research, listings and pricing across stores, Walmart, product feeds"
+        },
+        {
+          "id": "commerce/operations",
+          "en": "Store operations",
+          "tr": "Mağaza işletimi",
+          "covers": "Inventory, shipping, returns, reviews, cross-border selling"
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "en": "Sales and customers",
+      "tr": "Satış ve müşteri",
+      "topics": [
+        {
+          "id": "sales/prospecting",
+          "en": "Leads and outreach",
+          "tr": "Müşteri adayı bulma ve erişim",
+          "covers": "Leads, outreach, enrichment"
+        },
+        {
+          "id": "sales/deals",
+          "en": "Deals and proposals",
+          "tr": "Satış görüşmeleri ve teklifler",
+          "covers": "Calls, proposals, negotiation, pipeline"
+        },
+        {
+          "id": "sales/salesforce",
+          "en": "Salesforce platform",
+          "tr": "Salesforce: platform",
+          "covers": "Apex, metadata, data, permissions, DevOps, OmniStudio"
+        },
+        {
+          "id": "sales/salesforce-ui",
+          "en": "Salesforce interfaces",
+          "tr": "Salesforce: arayüz",
+          "covers": "Lightning Web Components, Experience Cloud, UI bundles, mobile apps"
+        },
+        {
+          "id": "sales/salesforce-service",
+          "en": "Salesforce service and Agentforce",
+          "tr": "Salesforce: servis ve Agentforce",
+          "covers": "Service Cloud, IT service, messaging channels, Agentforce agents"
+        },
+        {
+          "id": "sales/crm-other",
+          "en": "HubSpot and other CRMs",
+          "tr": "HubSpot ve diğer CRM'ler",
+          "covers": "HubSpot and other CRMs"
+        },
+        {
+          "id": "sales/support",
+          "en": "Customer support",
+          "tr": "Müşteri desteği",
+          "covers": "Customer support and success"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "en": "Finance",
+      "tr": "Finans",
+      "topics": [
+        {
+          "id": "finance/trading",
+          "en": "Trading and market signals",
+          "tr": "Alım satım ve piyasa sinyalleri",
+          "covers": "Market analysis, screeners, trade planning, orders and execution"
+        },
+        {
+          "id": "finance/quant",
+          "en": "Quantitative strategies",
+          "tr": "Nicel stratejiler ve geriye dönük test",
+          "covers": "Strategy design, backtests, overfitting checks, position sizing"
+        },
+        {
+          "id": "finance/investment-research",
+          "en": "Investment research",
+          "tr": "Yatırım araştırması",
+          "covers": "Equity and bond research, filings, earnings, valuation, screeners"
+        },
+        {
+          "id": "finance/portfolio-wealth",
+          "en": "Portfolio and wealth management",
+          "tr": "Portföy ve varlık yönetimi",
+          "covers": "Allocation, risk, performance reporting, client reviews"
+        },
+        {
+          "id": "finance/investment-banking",
+          "en": "Investment banking and deals",
+          "tr": "Yatırım bankacılığı ve işlemler",
+          "covers": "Deal sourcing, due diligence, pitch material, private equity"
+        },
+        {
+          "id": "finance/compliance",
+          "en": "Financial compliance",
+          "tr": "Finansal uyum",
+          "covers": "KYC, anti-money laundering, rules for advisers and brokers"
+        },
+        {
+          "id": "finance/modeling",
+          "en": "Financial modeling",
+          "tr": "Finansal modelleme",
+          "covers": "Financial models, DCF, LBO, forecasts"
+        },
+        {
+          "id": "finance/accounting",
+          "en": "Accounting and tax",
+          "tr": "Muhasebe ve vergi",
+          "covers": "Bookkeeping, close, audit, tax"
+        },
+        {
+          "id": "finance/banking-insurance",
+          "en": "Banking and insurance",
+          "tr": "Bankacılık ve sigorta",
+          "covers": "Accounts, lending, settlement, fees, payments operations"
+        },
+        {
+          "id": "finance/personal",
+          "en": "Personal finance",
+          "tr": "Kişisel finans",
+          "covers": "Budgeting and personal finance"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "en": "Legal",
+      "tr": "Hukuk",
+      "topics": [
+        {
+          "id": "legal/contracts",
+          "en": "Contracts",
+          "tr": "Sözleşmeler",
+          "covers": "Contract review and drafting"
+        },
+        {
+          "id": "legal/privacy",
+          "en": "Privacy and data protection",
+          "tr": "Gizlilik ve veri koruma",
+          "covers": "Privacy law and data protection"
+        },
+        {
+          "id": "legal/corporate",
+          "en": "Corporate law",
+          "tr": "Şirketler hukuku",
+          "covers": "Corporate, M&A, governance"
+        },
+        {
+          "id": "legal/employment",
+          "en": "Employment law",
+          "tr": "İş hukuku",
+          "covers": "Employment law"
+        },
+        {
+          "id": "legal/ip",
+          "en": "Patents, trademarks and copyright",
+          "tr": "Patent, marka ve telif",
+          "covers": "Patents, trademarks, copyright"
+        },
+        {
+          "id": "legal/litigation-regulatory",
+          "en": "Disputes and legal research",
+          "tr": "Dava ve hukuk araştırması",
+          "covers": "Disputes, regulation, legal research"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "en": "Business and operations",
+      "tr": "İş ve operasyon",
+      "topics": [
+        {
+          "id": "business/startup",
+          "en": "Startups and fundraising",
+          "tr": "Girişim ve yatırım bulma",
+          "covers": "Ideas, fundraising, pitch decks"
+        },
+        {
+          "id": "business/strategy-consulting",
+          "en": "Business strategy",
+          "tr": "İş stratejisi",
+          "covers": "Strategy frameworks, reports, decision making"
+        },
+        {
+          "id": "business/executive-advisory",
+          "en": "Executive advisors",
+          "tr": "Üst yönetim danışmanlığı",
+          "covers": "CEO, CTO, CFO and other executive roles, boards, hard decisions"
+        },
+        {
+          "id": "business/leadership-career",
+          "en": "Leadership and career",
+          "tr": "Liderlik ve kariyer",
+          "covers": "Management, coaching, career"
+        },
+        {
+          "id": "business/hr-recruiting",
+          "en": "HR and recruiting",
+          "tr": "İnsan kaynakları ve işe alım",
+          "covers": "Hiring, resumes, onboarding, performance"
+        },
+        {
+          "id": "business/operations",
+          "en": "Operations and supply chain",
+          "tr": "Operasyon ve tedarik zinciri",
+          "covers": "Processes, vendors, logistics, production, risk"
+        },
+        {
+          "id": "business/erp",
+          "en": "ERP and Odoo",
+          "tr": "ERP ve Odoo",
+          "covers": "Odoo, Business Central and other ERP systems"
+        },
+        {
+          "id": "business/registers",
+          "en": "Business records and registers",
+          "tr": "İşletme kayıtları ve takip çizelgeleri",
+          "covers": "Templates for client, asset, document, time and vendor registers"
+        },
+        {
+          "id": "business/meetings-communication",
+          "en": "Meetings and communication",
+          "tr": "Toplantı ve iletişim",
+          "covers": "Meetings, internal communication, updates"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "en": "Office and productivity",
+      "tr": "Ofis ve üretkenlik",
+      "topics": [
+        {
+          "id": "office/documents",
+          "en": "Documents and Word",
+          "tr": "Belgeler ve Word",
+          "covers": "Word and other documents"
+        },
+        {
+          "id": "office/presentations",
+          "en": "Presentations",
+          "tr": "Sunumlar",
+          "covers": "Slides"
+        },
+        {
+          "id": "office/spreadsheets",
+          "en": "Spreadsheets",
+          "tr": "Hesap tabloları",
+          "covers": "Excel, Google Sheets"
+        },
+        {
+          "id": "office/pdf",
+          "en": "PDF",
+          "tr": "PDF",
+          "covers": "PDF"
+        },
+        {
+          "id": "office/google-workspace",
+          "en": "Google Workspace",
+          "tr": "Google Workspace",
+          "covers": "Gmail, Drive, Calendar and Docs automation"
+        },
+        {
+          "id": "office/microsoft-365",
+          "en": "Microsoft 365",
+          "tr": "Microsoft 365",
+          "covers": "Outlook, Teams, SharePoint, Power Platform"
+        },
+        {
+          "id": "office/notes-knowledge",
+          "en": "Notes and knowledge bases",
+          "tr": "Notlar ve bilgi bankaları",
+          "covers": "Notion, Obsidian, knowledge bases"
+        },
+        {
+          "id": "office/personal-productivity",
+          "en": "Personal productivity",
+          "tr": "Kişisel verimlilik",
+          "covers": "Tasks, calendars, habits, files"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "en": "Automation and integrations",
+      "tr": "Otomasyon ve entegrasyon",
+      "topics": [
+        {
+          "id": "automation/web-scraping",
+          "en": "Web scraping",
+          "tr": "Web kazıma",
+          "covers": "Extracting data from web pages, crawlers, Apify actors"
+        },
+        {
+          "id": "automation/social-media-data",
+          "en": "Social media data",
+          "tr": "Sosyal medya verisi",
+          "covers": "Collecting posts, profiles, creators and trends from Instagram, TikTok, X, YouTube, Reddit"
+        },
+        {
+          "id": "automation/web-search",
+          "en": "Web search tools",
+          "tr": "Web arama araçları",
+          "covers": "Search APIs and search result data for agents"
+        },
+        {
+          "id": "automation/browser",
+          "en": "Browser and desktop control",
+          "tr": "Tarayıcı ve masaüstü kontrolü",
+          "covers": "Browser and desktop control"
+        },
+        {
+          "id": "automation/workflow-tools",
+          "en": "Workflow automation",
+          "tr": "İş akışı otomasyonu",
+          "covers": "n8n, Zapier, Make, schedulers"
+        },
+        {
+          "id": "automation/saas-integrations",
+          "en": "Service connectors",
+          "tr": "Hizmet bağlantıları",
+          "covers": "Connectors for one web service or API that has no topic of its own"
+        },
+        {
+          "id": "automation/messaging-bots",
+          "en": "Messaging and bots",
+          "tr": "Mesajlaşma ve botlar",
+          "covers": "Slack, Discord, Telegram, WhatsApp bots"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "en": "Science",
+      "tr": "Bilim",
+      "topics": [
+        {
+          "id": "science/biology-genomics",
+          "en": "Biology and genomics",
+          "tr": "Biyoloji ve genomik",
+          "covers": "Bioinformatics, genomics, proteins"
+        },
+        {
+          "id": "science/chemistry-materials",
+          "en": "Chemistry and materials",
+          "tr": "Kimya ve malzeme bilimi",
+          "covers": "Chemistry, drug discovery, materials"
+        },
+        {
+          "id": "science/medicine",
+          "en": "Medicine",
+          "tr": "Tıp",
+          "covers": "Clinical work, medical research"
+        },
+        {
+          "id": "science/quality-regulatory",
+          "en": "Quality and medical regulation",
+          "tr": "Kalite ve tıbbi mevzuat",
+          "covers": "ISO 13485, FDA, MDR, GMP, CAPA, audits and quality management"
+        },
+        {
+          "id": "science/physics-math",
+          "en": "Physics and mathematics",
+          "tr": "Fizik ve matematik",
+          "covers": "Physics, mathematics, simulation"
+        },
+        {
+          "id": "science/earth-space",
+          "en": "Earth, weather and space",
+          "tr": "Yer, hava ve uzay bilimleri",
+          "covers": "Geospatial, climate, astronomy"
+        },
+        {
+          "id": "science/research-methods",
+          "en": "Research methods",
+          "tr": "Araştırma yöntemleri",
+          "covers": "Literature review, experiments, grants, citations"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "en": "Writing and language",
+      "tr": "Yazı ve dil",
+      "topics": [
+        {
+          "id": "writing/editing",
+          "en": "Editing and tone",
+          "tr": "Düzelti ve üslup",
+          "covers": "Editing, tone, removing AI style"
+        },
+        {
+          "id": "writing/creative",
+          "en": "Creative writing",
+          "tr": "Yaratıcı yazarlık",
+          "covers": "Fiction, stories, scripts, lyrics"
+        },
+        {
+          "id": "writing/technical",
+          "en": "Technical writing",
+          "tr": "Teknik yazarlık",
+          "covers": "Technical and tutorial writing"
+        },
+        {
+          "id": "writing/academic",
+          "en": "Academic writing",
+          "tr": "Akademik yazım",
+          "covers": "Papers, theses"
+        },
+        {
+          "id": "writing/translation",
+          "en": "Translation and localization",
+          "tr": "Çeviri ve yerelleştirme",
+          "covers": "Translation and localization, i18n"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "en": "Education and community",
+      "tr": "Eğitim ve topluluk",
+      "topics": [
+        {
+          "id": "education/teaching",
+          "en": "Teaching",
+          "tr": "Öğretim",
+          "covers": "Lessons, courses, tutoring"
+        },
+        {
+          "id": "education/learning",
+          "en": "Learning",
+          "tr": "Öğrenme",
+          "covers": "Study methods, explaining topics"
+        },
+        {
+          "id": "education/developer-relations",
+          "en": "Developer relations",
+          "tr": "Geliştirici ilişkileri",
+          "covers": "DevRel, talks, developer content"
+        },
+        {
+          "id": "education/events",
+          "en": "Events",
+          "tr": "Etkinlik düzenleme",
+          "covers": "Organizing events, conferences, meetups"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "en": "Daily life",
+      "tr": "Günlük yaşam",
+      "topics": [
+        {
+          "id": "lifestyle/travel",
+          "en": "Travel and transport",
+          "tr": "Seyahat ve ulaşım",
+          "covers": "Trips, maps, transport"
+        },
+        {
+          "id": "lifestyle/food",
+          "en": "Food",
+          "tr": "Yemek",
+          "covers": "Recipes, restaurants"
+        },
+        {
+          "id": "lifestyle/health-fitness",
+          "en": "Health and fitness",
+          "tr": "Sağlık ve spor",
+          "covers": "Health, fitness, wellbeing"
+        },
+        {
+          "id": "lifestyle/local-services",
+          "en": "Local services",
+          "tr": "Yerel hizmetler",
+          "covers": "Everyday services of one country or city, mostly Korea"
+        },
+        {
+          "id": "lifestyle/shopping-home",
+          "en": "Shopping and home",
+          "tr": "Alışveriş ve ev",
+          "covers": "Price search, coupons, second-hand goods, home"
+        },
+        {
+          "id": "lifestyle/real-estate",
+          "en": "Real estate and auctions",
+          "tr": "Emlak ve açık artırmalar",
+          "covers": "Property search and prices, public housing, court and property auctions"
+        },
+        {
+          "id": "lifestyle/sports",
+          "en": "Sports",
+          "tr": "Spor sonuçları ve analizi",
+          "covers": "Scores, tables, players and odds"
+        },
+        {
+          "id": "lifestyle/news-entertainment",
+          "en": "News and entertainment",
+          "tr": "Haber ve eğlence",
+          "covers": "News, books, films, music, tickets"
+        },
+        {
+          "id": "lifestyle/personas",
+          "en": "Famous minds",
+          "tr": "Ünlü kişi simülasyonları",
+          "covers": "Simulated views and styles of well-known people"
+        },
+        {
+          "id": "lifestyle/thinking-tools",
+          "en": "Thinking tools",
+          "tr": "Düşünme araçları",
+          "covers": "Mental models, structured reflection, philosophy, fortune-telling"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "en": "Other",
+      "tr": "Diğer",
+      "topics": [
+        {
+          "id": "other/general",
+          "en": "General",
+          "tr": "Genel",
+          "covers": "Fits nowhere else, or the description says too little"
+        }
+      ]
+    }
+  ]
+}

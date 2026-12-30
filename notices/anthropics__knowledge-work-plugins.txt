@@ -1,0 +1,533 @@
+Third-party notices for anthropics/knowledge-work-plugins
+
+Source: https://github.com/anthropics/knowledge-work-plugins at commit cda82fc853026cda5cfac488ea6d931cf5c89859
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__comp-analysis
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__draft-offer
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__interview-prep
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__job-post-builder
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__onboarding
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__org-planning
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__people-report
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__performance-review
+  skills/business/hr-recruiting/anthropics__knowledge-work-plugins__recruiting-pipeline
+  skills/business/meetings-communication/anthropics__knowledge-work-plugins__standup
+  skills/business/operations/anthropics__knowledge-work-plugins__business-pulse
+  skills/business/operations/anthropics__knowledge-work-plugins__change-request
+  skills/business/operations/anthropics__knowledge-work-plugins__monday-brief
+  skills/business/operations/anthropics__knowledge-work-plugins__policy-lookup
+  skills/business/operations/anthropics__knowledge-work-plugins__process-doc
+  skills/business/operations/anthropics__knowledge-work-plugins__process-optimization
+  skills/business/operations/anthropics__knowledge-work-plugins__risk-assessment
+  skills/business/operations/anthropics__knowledge-work-plugins__smb-onboard
+  skills/business/operations/anthropics__knowledge-work-plugins__smb-router
+  skills/business/operations/anthropics__knowledge-work-plugins__vendor-review
+  skills/design/design-systems/anthropics__knowledge-work-plugins__design-handoff
+  skills/design/design-systems/anthropics__knowledge-work-plugins__design-system
+  skills/design/ui-design/anthropics__knowledge-work-plugins__ux-copy
+  skills/design/ui-review/anthropics__knowledge-work-plugins__design-critique
+  skills/design/ux-research/anthropics__knowledge-work-plugins__research-synthesis
+  skills/design/ux-research/anthropics__knowledge-work-plugins__user-research
+  skills/devops/ci-cd/anthropics__knowledge-work-plugins__deploy-checklist
+  skills/devops/reliability/anthropics__knowledge-work-plugins__incident-response
+  skills/devops/reliability/anthropics__knowledge-work-plugins__runbook
+  skills/engineering/architecture/anthropics__knowledge-work-plugins__architecture
+  skills/engineering/architecture/anthropics__knowledge-work-plugins__system-design
+  skills/engineering/code-review/anthropics__knowledge-work-plugins__code-review
+  skills/engineering/debugging/anthropics__knowledge-work-plugins__debug
+  skills/engineering/documentation/anthropics__knowledge-work-plugins__documentation
+  skills/engineering/refactoring/anthropics__knowledge-work-plugins__tech-debt
+  skills/engineering/testing/anthropics__knowledge-work-plugins__testing-strategy
+  skills/finance/accounting/anthropics__knowledge-work-plugins__cash-flow-snapshot
+  skills/finance/accounting/anthropics__knowledge-work-plugins__close-month
+  skills/finance/accounting/anthropics__knowledge-work-plugins__invoice-chase
+  skills/finance/accounting/anthropics__knowledge-work-plugins__month-end-prep
+  skills/finance/accounting/anthropics__knowledge-work-plugins__plan-payroll
+  skills/finance/accounting/anthropics__knowledge-work-plugins__tax-prep
+  skills/finance/accounting/anthropics__knowledge-work-plugins__tax-season-organizer
+  skills/frontend/accessibility/anthropics__knowledge-work-plugins__accessibility-review
+  skills/legal/contracts/anthropics__knowledge-work-plugins__contract-review
+  skills/marketing/ai-search/anthropics__knowledge-work-plugins__seo-ai-visibility
+  skills/marketing/content/anthropics__knowledge-work-plugins__content-strategy
+  skills/marketing/social-media/anthropics__knowledge-work-plugins__canva-creator
+  skills/product/project-management/anthropics__knowledge-work-plugins__capacity-plan
+  skills/product/project-management/anthropics__knowledge-work-plugins__status-report
+  skills/sales/deals/anthropics__knowledge-work-plugins__proposal-builder
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__call-list
+  skills/sales/support/anthropics__knowledge-work-plugins__ticket-deflector
+  skills/security/compliance/anthropics__knowledge-work-plugins__compliance-tracking
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/bio-research/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/science/biology-genomics/anthropics__knowledge-work-plugins__start
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/cowork-plugin-management/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/ai-agents/skill-authoring/anthropics__knowledge-work-plugins__create-cowork-plugin
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/sales/support/anthropics__knowledge-work-plugins__customer-escalation
+  skills/sales/support/anthropics__knowledge-work-plugins__customer-research
+  skills/sales/support/anthropics__knowledge-work-plugins__draft-response
+  skills/sales/support/anthropics__knowledge-work-plugins__ticket-triage
+  skills/writing/technical/anthropics__knowledge-work-plugins__kb-article
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/data/analytics/anthropics__knowledge-work-plugins__analyze
+  skills/data/analytics/anthropics__knowledge-work-plugins__data-context-extractor
+  skills/data/analytics/anthropics__knowledge-work-plugins__explore-data
+  skills/data/analytics/anthropics__knowledge-work-plugins__validate-data
+  skills/data/science/anthropics__knowledge-work-plugins__statistical-analysis
+  skills/data/sql-databases/anthropics__knowledge-work-plugins__sql-queries
+  skills/data/sql-databases/anthropics__knowledge-work-plugins__write-query
+  skills/data/visualization/anthropics__knowledge-work-plugins__build-dashboard
+  skills/data/visualization/anthropics__knowledge-work-plugins__create-viz
+  skills/data/visualization/anthropics__knowledge-work-plugins__data-visualization
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/enterprise-search/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/ai-agents/mcp/anthropics__knowledge-work-plugins__source-management
+  skills/ai-agents/rag-search/anthropics__knowledge-work-plugins__knowledge-synthesis
+  skills/ai-agents/rag-search/anthropics__knowledge-work-plugins__search
+  skills/ai-agents/rag-search/anthropics__knowledge-work-plugins__search-strategy
+  skills/office/personal-productivity/anthropics__knowledge-work-plugins__digest
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/finance/accounting/anthropics__knowledge-work-plugins__audit-support
+  skills/finance/accounting/anthropics__knowledge-work-plugins__close-management
+  skills/finance/accounting/anthropics__knowledge-work-plugins__financial-statements
+  skills/finance/accounting/anthropics__knowledge-work-plugins__journal-entry
+  skills/finance/accounting/anthropics__knowledge-work-plugins__journal-entry-prep
+  skills/finance/accounting/anthropics__knowledge-work-plugins__reconciliation
+  skills/finance/accounting/anthropics__knowledge-work-plugins__sox-testing
+  skills/finance/accounting/anthropics__knowledge-work-plugins__variance-analysis
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/business/meetings-communication/anthropics__knowledge-work-plugins__meeting-briefing
+  skills/business/operations/anthropics__knowledge-work-plugins__vendor-check
+  skills/legal/contracts/anthropics__knowledge-work-plugins__review-contract
+  skills/legal/contracts/anthropics__knowledge-work-plugins__signature-request
+  skills/legal/contracts/anthropics__knowledge-work-plugins__triage-nda
+  skills/legal/litigation-regulatory/anthropics__knowledge-work-plugins__brief
+  skills/legal/litigation-regulatory/anthropics__knowledge-work-plugins__legal-response
+  skills/legal/litigation-regulatory/anthropics__knowledge-work-plugins__legal-risk-assessment
+  skills/security/compliance/anthropics__knowledge-work-plugins__compliance-check
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/design/branding/anthropics__knowledge-work-plugins__brand-review
+  skills/marketing/advertising/anthropics__knowledge-work-plugins__campaign-plan
+  skills/marketing/advertising/anthropics__knowledge-work-plugins__performance-report
+  skills/marketing/content/anthropics__knowledge-work-plugins__content-creation
+  skills/marketing/content/anthropics__knowledge-work-plugins__draft-content
+  skills/marketing/email/anthropics__knowledge-work-plugins__email-sequence
+  skills/marketing/research/anthropics__knowledge-work-plugins__competitive-brief
+  skills/marketing/seo/anthropics__knowledge-work-plugins__seo-audit
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/partner-built/common-room/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/sales/deals/anthropics__knowledge-work-plugins__weekly-prep-brief
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__compose-outreach
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__contact-research
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/pdf-viewer/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/office/pdf/anthropics__knowledge-work-plugins__view-pdf
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/business/meetings-communication/anthropics__knowledge-work-plugins__stakeholder-update
+  skills/design/ux-research/anthropics__knowledge-work-plugins__synthesize-research
+  skills/product/metrics/anthropics__knowledge-work-plugins__metrics-review
+  skills/product/project-management/anthropics__knowledge-work-plugins__sprint-planning
+  skills/product/requirements/anthropics__knowledge-work-plugins__write-spec
+  skills/product/roadmap-delivery/anthropics__knowledge-work-plugins__roadmap-update
+  skills/product/strategy/anthropics__knowledge-work-plugins__product-brainstorming
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/productivity/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/ai-agents/memory-context/anthropics__knowledge-work-plugins__memory-management
+  skills/office/personal-productivity/anthropics__knowledge-work-plugins__task-management
+  skills/office/personal-productivity/anthropics__knowledge-work-plugins__update
+
+========================================================================
+License: Apache-2.0, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/marketing/research/anthropics__knowledge-work-plugins__competitive-intelligence
+  skills/office/personal-productivity/anthropics__knowledge-work-plugins__daily-briefing
+  skills/sales/deals/anthropics__knowledge-work-plugins__call-prep
+  skills/sales/deals/anthropics__knowledge-work-plugins__call-summary
+  skills/sales/deals/anthropics__knowledge-work-plugins__create-an-asset
+  skills/sales/deals/anthropics__knowledge-work-plugins__forecast
+  skills/sales/deals/anthropics__knowledge-work-plugins__pipeline-review
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__account-research
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__draft-outreach
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__lead-triage
+
+========================================================================
+License: Apache-2.0, from the license file in each folder below
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/ai-agents/skill-authoring/anthropics__knowledge-work-plugins__cowork-plugin-customizer
+  skills/science/biology-genomics/anthropics__knowledge-work-plugins__nextflow-development
+  skills/science/biology-genomics/anthropics__knowledge-work-plugins__scvi-tools
+  skills/science/biology-genomics/anthropics__knowledge-work-plugins__single-cell-rna-qc
+  skills/science/chemistry-materials/anthropics__knowledge-work-plugins__instrument-data-to-allotrope
+  skills/science/research-methods/anthropics__knowledge-work-plugins__scientific-problem-selection
+
+========================================================================
+License: MIT, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/partner-built/apollo/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Apollo.io
+
+Applies to:
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__enrich-lead
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__prospect
+  skills/sales/prospecting/anthropics__knowledge-work-plugins__sequence-load
+
+========================================================================
+License: MIT, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/partner-built/brand-voice/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Tribe AI
+
+Applies to:
+  skills/design/branding/anthropics__knowledge-work-plugins__brand-voice-enforcement
+  skills/design/branding/anthropics__knowledge-work-plugins__discover-brand
+  skills/design/branding/anthropics__knowledge-work-plugins__guideline-generation
+
+========================================================================
+License: MIT, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/partner-built/slack/LICENSE
+Text: MIT text 2
+Copyright (c) 2020- Slack Technologies, LLC
+
+Applies to:
+  skills/automation/messaging-bots/anthropics__knowledge-work-plugins__slack-messaging
+  skills/automation/messaging-bots/anthropics__knowledge-work-plugins__slack-search
+
+========================================================================
+License: MIT, from https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/partner-built/zoom-plugin/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Zoom Video Communications, Inc.
+
+Applies to:
+  skills/ai-agents/mcp/anthropics__knowledge-work-plugins__design-mcp-workflow
+  skills/automation/messaging-bots/anthropics__knowledge-work-plugins__build-zoom-team-chat-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-bot
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-contact-center-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-meeting-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-meeting-sdk-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-phone-integration
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-rest-api-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-video-sdk-app
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__build-zoom-virtual-agent
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__choose-zoom-approach
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__debug-zoom
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__debug-zoom-integration
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__plan-zoom-integration
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__plan-zoom-product
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__probe-sdk
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__rivet-sdk
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__scribe
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__setup-zoom-mcp
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__setup-zoom-oauth
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__setup-zoom-webhooks
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__setup-zoom-websockets
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-apps-sdk
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-cobrowse-sdk
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-general
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-mcp
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-oauth
+  skills/backend/calls-messaging/anthropics__knowledge-work-plugins__zoom-rtms
+
+========================================================================
+Apache-2.0 text 1
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+MIT text 2
+
+The MIT License (MIT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

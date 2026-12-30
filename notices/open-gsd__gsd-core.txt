@@ -1,0 +1,108 @@
+Third-party notices for open-gsd/gsd-core
+
+Source: https://github.com/open-gsd/gsd-core at commit beb17c906edaa287abbf28181975992a1e82734d
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/open-gsd/gsd-core/blob/beb17c906edaa287abbf28181975992a1e82734d/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Open GSD
+
+Applies to:
+  skills/ai-agents/evaluation/open-gsd__gsd-core__gsd-eval-review
+  skills/ai-agents/llm-apps/open-gsd__gsd-core__gsd-ai-integration-phase
+  skills/ai-agents/memory-context/open-gsd__gsd-core__gsd-extract-learnings
+  skills/ai-agents/memory-context/open-gsd__gsd-core__gsd-mempalace-capture
+  skills/ai-agents/memory-context/open-gsd__gsd-core__gsd-mempalace-recall
+  skills/ai-agents/session-handoff/open-gsd__gsd-core__gsd-pause-work
+  skills/ai-agents/session-handoff/open-gsd__gsd-core__gsd-resume-work
+  skills/ai-agents/session-handoff/open-gsd__gsd-core__gsd-thread
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-audit-milestone
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-autonomous
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-capture
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-cleanup
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-complete-milestone
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-config
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-discuss-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-execute-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-explore
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-fast
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-health
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-help
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-import
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-manager
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-mvp-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-new-milestone
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-new-project
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-next
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-context
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-ideate
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-manage
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-project
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-review
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ns-workflow
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-plan-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-profile-user
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-progress
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-quick
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-review-backlog
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-settings
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-spec-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-spike
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-stats
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-surface
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-ultraplan-phase
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-update
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-workspace
+  skills/ai-agents/workflow-packs/open-gsd__gsd-core__gsd-workstreams
+  skills/design/ui-design/open-gsd__gsd-core__gsd-sketch
+  skills/design/ui-design/open-gsd__gsd-core__gsd-ui-phase
+  skills/design/ui-review/open-gsd__gsd-core__gsd-ui-review
+  skills/engineering/code-review/open-gsd__gsd-core__gsd-code-review
+  skills/engineering/code-review/open-gsd__gsd-core__gsd-plan-review-convergence
+  skills/engineering/code-review/open-gsd__gsd-core__gsd-review
+  skills/engineering/codebase-understanding/open-gsd__gsd-core__gsd-graphify
+  skills/engineering/codebase-understanding/open-gsd__gsd-core__gsd-map-codebase
+  skills/engineering/codebase-understanding/open-gsd__gsd-core__gsd-onboard
+  skills/engineering/debugging/open-gsd__gsd-core__gsd-audit-fix
+  skills/engineering/debugging/open-gsd__gsd-core__gsd-debug
+  skills/engineering/debugging/open-gsd__gsd-core__gsd-forensics
+  skills/engineering/documentation/open-gsd__gsd-core__gsd-docs-update
+  skills/engineering/documentation/open-gsd__gsd-core__gsd-ingest-docs
+  skills/engineering/documentation/open-gsd__gsd-core__gsd-milestone-summary
+  skills/engineering/git/open-gsd__gsd-core__gsd-pr-branch
+  skills/engineering/git/open-gsd__gsd-core__gsd-ship
+  skills/engineering/git/open-gsd__gsd-core__gsd-undo
+  skills/engineering/repositories/open-gsd__gsd-core__gsd-inbox
+  skills/engineering/testing/open-gsd__gsd-core__gsd-add-tests
+  skills/engineering/verification/open-gsd__gsd-core__gsd-audit-uat
+  skills/engineering/verification/open-gsd__gsd-core__gsd-validate-phase
+  skills/engineering/verification/open-gsd__gsd-core__gsd-verify-work
+  skills/security/application/open-gsd__gsd-core__gsd-secure-phase
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

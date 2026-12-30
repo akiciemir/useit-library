@@ -1,0 +1,225 @@
+Third-party notices for orchestra-research/ai-research-skills
+
+Source: https://github.com/orchestra-research/ai-research-skills at commit 773a52944ba4747a18bd4ae9ade53fff041adcbc
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/orchestra-research/ai-research-skills/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Claude AI Research Skills Contributors
+
+Applies to:
+  skills/ai-agents/agent-frameworks/orchestra-research__ai-research-skills__autogpt-agents
+    Credit: Orchestra Research
+  skills/ai-agents/agent-frameworks/orchestra-research__ai-research-skills__crewai-multi-agent
+    Credit: Orchestra Research
+  skills/ai-agents/agent-frameworks/orchestra-research__ai-research-skills__evolving-ai-agents
+    Credit: A-EVO Lab
+  skills/ai-agents/agent-frameworks/orchestra-research__ai-research-skills__langchain
+    Credit: Orchestra Research
+  skills/ai-agents/evaluation/orchestra-research__ai-research-skills__evaluating-code-models
+    Credit: Orchestra Research
+  skills/ai-agents/evaluation/orchestra-research__ai-research-skills__evaluating-llms-harness
+    Credit: Orchestra Research
+  skills/ai-agents/evaluation/orchestra-research__ai-research-skills__langsmith-observability
+    Credit: Orchestra Research
+  skills/ai-agents/evaluation/orchestra-research__ai-research-skills__nemo-evaluator-sdk
+    Credit: Orchestra Research
+  skills/ai-agents/evaluation/orchestra-research__ai-research-skills__phoenix-observability
+    Credit: Orchestra Research
+  skills/ai-agents/guardrails/orchestra-research__ai-research-skills__constitutional-ai
+    Credit: Orchestra Research
+  skills/ai-agents/guardrails/orchestra-research__ai-research-skills__llamaguard
+    Credit: Orchestra Research
+  skills/ai-agents/guardrails/orchestra-research__ai-research-skills__nemo-guardrails
+    Credit: Orchestra Research
+  skills/ai-agents/guardrails/orchestra-research__ai-research-skills__prompt-guard
+    Credit: Orchestra Research
+  skills/ai-agents/llm-apps/orchestra-research__ai-research-skills__instructor
+    Credit: Orchestra Research
+  skills/ai-agents/llm-apps/orchestra-research__ai-research-skills__outlines
+    Credit: Orchestra Research
+  skills/ai-agents/prompt-engineering/orchestra-research__ai-research-skills__dspy
+    Credit: Orchestra Research
+  skills/ai-agents/prompt-engineering/orchestra-research__ai-research-skills__guidance
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__chroma
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__faiss
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__llamaindex
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__pinecone
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__qdrant-vector-search
+    Credit: Orchestra Research
+  skills/ai-agents/rag-search/orchestra-research__ai-research-skills__sentence-transformers
+    Credit: Orchestra Research
+  skills/cloud/other-providers/orchestra-research__ai-research-skills__lambda-labs-gpu-cloud
+    Credit: Orchestra Research
+  skills/cloud/other-providers/orchestra-research__ai-research-skills__modal-serverless-gpu
+    Credit: Orchestra Research
+  skills/cloud/other-providers/orchestra-research__ai-research-skills__skypilot-multi-cloud-orchestration
+    Credit: Orchestra Research
+  skills/data/engineering/orchestra-research__ai-research-skills__nemo-curator
+    Credit: Orchestra Research
+  skills/data/engineering/orchestra-research__ai-research-skills__ray-data
+    Credit: Orchestra Research
+  skills/data/visualization/orchestra-research__ai-research-skills__academic-plotting
+    Credit: Orchestra Research
+  skills/generative-media/audio/orchestra-research__ai-research-skills__audiocraft-audio-generation
+    Credit: Orchestra Research
+  skills/generative-media/image/orchestra-research__ai-research-skills__stable-diffusion-image-generation
+    Credit: Orchestra Research
+  skills/hardware/electronics-robotics/orchestra-research__ai-research-skills__evaluating-cosmos-policy
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__autoresearch
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__brainstorming-research-ideas
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__creative-thinking-for-research
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__nnsight-remote-interpretability
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__pyvene-interventions
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__sparse-autoencoder-training
+    Credit: Orchestra Research
+  skills/machine-learning/ai-research/orchestra-research__ai-research-skills__transformer-lens-interpretability
+    Credit: Orchestra Research
+  skills/machine-learning/computer-vision/orchestra-research__ai-research-skills__blip-2-vision-language
+    Credit: Orchestra Research
+  skills/machine-learning/computer-vision/orchestra-research__ai-research-skills__clip
+    Credit: Orchestra Research
+  skills/machine-learning/computer-vision/orchestra-research__ai-research-skills__llava
+    Credit: Orchestra Research
+  skills/machine-learning/computer-vision/orchestra-research__ai-research-skills__segment-anything-model
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__awq-quantization
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__gguf-quantization
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__gptq
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__hqq-quantization
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__llama-cpp
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__model-pruning
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__optimizing-attention-flash
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__quantizing-models-bitsandbytes
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__serving-llms-vllm
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__sglang
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__speculative-decoding
+    Credit: Orchestra Research
+  skills/machine-learning/inference/orchestra-research__ai-research-skills__tensorrt-llm
+    Credit: Orchestra Research
+  skills/machine-learning/mlops/orchestra-research__ai-research-skills__experiment-tracking-swanlab
+    Credit: Orchestra Research
+  skills/machine-learning/mlops/orchestra-research__ai-research-skills__mlflow
+    Credit: Orchestra Research
+  skills/machine-learning/mlops/orchestra-research__ai-research-skills__tensorboard
+    Credit: Orchestra Research
+  skills/machine-learning/mlops/orchestra-research__ai-research-skills__weights-and-biases
+    Credit: Orchestra Research
+  skills/machine-learning/speech-nlp/orchestra-research__ai-research-skills__huggingface-tokenizers
+    Credit: Orchestra Research
+  skills/machine-learning/speech-nlp/orchestra-research__ai-research-skills__sentencepiece
+    Credit: Orchestra Research
+  skills/machine-learning/speech-nlp/orchestra-research__ai-research-skills__whisper
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__distributed-llm-pretraining-torchtitan
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__fine-tuning-openvla-oft
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__fine-tuning-serving-openpi
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__fine-tuning-with-trl
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__grpo-rl-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__huggingface-accelerate
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__implementing-llms-litgpt
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__knowledge-distillation
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__long-context
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__mamba-architecture
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__miles-rl-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__ml-training-recipes
+    Credit: dailycafi
+  skills/machine-learning/training/orchestra-research__ai-research-skills__model-merging
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__moe-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__nanogpt
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__openrlhf-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__peft-fine-tuning
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__pytorch-fsdp2
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__pytorch-lightning
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__ray-train
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__rwkv-architecture
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__simpo-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__slime-rl-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__torchforge-rl-training
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__training-llms-megatron
+    Credit: Orchestra Research
+  skills/machine-learning/training/orchestra-research__ai-research-skills__verl-rl-training
+    Credit: Orchestra Research
+  skills/science/research-methods/orchestra-research__ai-research-skills__ara-compiler
+    Credit: Orchestra Research
+  skills/science/research-methods/orchestra-research__ai-research-skills__ara-research-manager
+    Credit: Orchestra Research
+  skills/science/research-methods/orchestra-research__ai-research-skills__ara-rigor-reviewer
+    Credit: Orchestra Research
+  skills/science/research-methods/orchestra-research__ai-research-skills__ml-paper-writing
+    Credit: Orchestra Research
+  skills/writing/academic/orchestra-research__ai-research-skills__presenting-conference-talks
+    Credit: Orchestra Research
+  skills/writing/academic/orchestra-research__ai-research-skills__systems-paper-writing
+    Credit: Orchestra Research
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

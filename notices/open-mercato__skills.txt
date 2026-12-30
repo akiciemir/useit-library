@@ -1,0 +1,111 @@
+Third-party notices for open-mercato/skills
+
+Source: https://github.com/open-mercato/skills at commit c8bc54000ee813f7d2cb985485fa6a20784a53f2
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/open-mercato/skills/blob/c8bc54000ee813f7d2cb985485fa6a20784a53f2/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Open Mercato
+
+Applies to:
+  skills/ai-agents/autonomous-loops/open-mercato__skills__om-auto-continue-pr-loop
+  skills/ai-agents/autonomous-loops/open-mercato__skills__om-auto-create-pr-loop
+  skills/ai-agents/evaluation/open-mercato__skills__om-evolve-harness
+  skills/ai-agents/evaluation/open-mercato__skills__om-judge-agent-session
+  skills/ai-agents/evaluation/open-mercato__skills__om-pipeline-retro
+  skills/ai-agents/memory-context/open-mercato__skills__om-ai-context-maintenance
+  skills/ai-agents/orchestration/open-mercato__skills__om-auto-create-pr
+  skills/ai-agents/project-instructions/open-mercato__skills__om-create-agents-md
+  skills/ai-agents/session-handoff/open-mercato__skills__om-share-this-session
+  skills/ai-agents/skill-authoring/open-mercato__skills__om-create-skill
+  skills/ai-agents/skill-discovery/open-mercato__skills__om-apply-upgrade-notes
+  skills/ai-agents/workflow-packs/open-mercato__skills__om-harness
+  skills/ai-agents/workflow-packs/open-mercato__skills__om-help
+  skills/ai-agents/workflow-packs/open-mercato__skills__om-setup-agent-harness
+  skills/ai-agents/workflow-packs/open-mercato__skills__om-setup-agent-pipeline
+  skills/design/design-systems/open-mercato__skills__om-ux-setup
+  skills/design/figma-tools/open-mercato__skills__om-figma-design-with-ds
+  skills/design/ui-design/open-mercato__skills__om-mockup-prototype
+  skills/design/ui-design/open-mercato__skills__om-ux-design
+  skills/design/ui-review/open-mercato__skills__om-ux-review-pr
+  skills/design/ux-research/open-mercato__skills__om-ux-shape
+  skills/engineering/code-review/open-mercato__skills__om-auto-review-pr
+  skills/engineering/code-review/open-mercato__skills__om-code-review
+  skills/engineering/code-review/open-mercato__skills__om-review-prs
+  skills/engineering/debugging/open-mercato__skills__om-auto-fix-issue
+  skills/engineering/debugging/open-mercato__skills__om-fix
+  skills/engineering/debugging/open-mercato__skills__om-fix-issue
+  skills/engineering/debugging/open-mercato__skills__om-fix-issue-multi
+  skills/engineering/debugging/open-mercato__skills__om-fix-issue-multi-optimized
+  skills/engineering/debugging/open-mercato__skills__om-fix-issue-optimized
+  skills/engineering/debugging/open-mercato__skills__om-root-cause
+  skills/engineering/debugging/open-mercato__skills__om-troubleshooter
+  skills/engineering/debugging/open-mercato__skills__om-verify-in-repo
+  skills/engineering/documentation/open-mercato__skills__om-auto-update-changelog
+  skills/engineering/documentation/open-mercato__skills__om-framework-context
+  skills/engineering/e2e-testing/open-mercato__skills__om-auto-qa-pr
+  skills/engineering/e2e-testing/open-mercato__skills__om-integration-tests
+  skills/engineering/e2e-testing/open-mercato__skills__om-qa-buddy
+  skills/engineering/git/open-mercato__skills__om-approve-merge-pr
+  skills/engineering/git/open-mercato__skills__om-auto-continue-pr
+  skills/engineering/git/open-mercato__skills__om-auto-fix-pr
+  skills/engineering/git/open-mercato__skills__om-auto-merge-buddy
+  skills/engineering/git/open-mercato__skills__om-auto-merge-triage
+  skills/engineering/git/open-mercato__skills__om-check-and-commit
+  skills/engineering/git/open-mercato__skills__om-merge-buddy
+  skills/engineering/git/open-mercato__skills__om-open-pr
+  skills/engineering/git/open-mercato__skills__om-pr-autopilot
+  skills/engineering/implementation/open-mercato__skills__om-auto-implement-spec
+  skills/engineering/implementation/open-mercato__skills__om-implement-feature
+  skills/engineering/implementation/open-mercato__skills__om-implement-feature-multi
+  skills/engineering/implementation/open-mercato__skills__om-implement-feature-multi-optimized
+  skills/engineering/implementation/open-mercato__skills__om-implement-feature-optimized
+  skills/engineering/planning/open-mercato__skills__om-auto-write-spec
+  skills/engineering/planning/open-mercato__skills__om-pre-implement-spec
+  skills/engineering/planning/open-mercato__skills__om-spec-writing
+  skills/engineering/refactoring/open-mercato__skills__om-eject-and-customize
+  skills/engineering/repositories/open-mercato__skills__om-auto-issue-triage
+  skills/engineering/repositories/open-mercato__skills__om-auto-manage-issues
+  skills/engineering/repositories/open-mercato__skills__om-close-fixed-issues
+  skills/engineering/repositories/open-mercato__skills__om-followup-issue-from-pr
+  skills/engineering/repositories/open-mercato__skills__om-prepare-issue
+  skills/engineering/testing/open-mercato__skills__om-auto-qa-scenarios
+  skills/engineering/testing/open-mercato__skills__om-prepare-test-env
+  skills/engineering/testing/open-mercato__skills__om-smart-test
+  skills/product/discovery/open-mercato__skills__om-brainstorm
+  skills/product/discovery/open-mercato__skills__om-discover
+  skills/product/discovery/open-mercato__skills__om-setup-discovery-pipeline
+  skills/product/discovery/open-mercato__skills__om-synthetic-users
+  skills/product/project-management/open-mercato__skills__om-backlog
+  skills/product/requirements/open-mercato__skills__om-app-spec-writing
+  skills/product/requirements/open-mercato__skills__om-gap-analysis
+  skills/security/application/open-mercato__skills__om-auto-sec-report
+  skills/security/application/open-mercato__skills__om-auto-sec-report-pr
+  skills/security/supply-chain/open-mercato__skills__om-auto-audit-dependencies
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

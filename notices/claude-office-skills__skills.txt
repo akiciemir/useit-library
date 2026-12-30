@@ -1,0 +1,305 @@
+Third-party notices for claude-office-skills/skills
+
+Source: https://github.com/claude-office-skills/skills at commit 9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Claude Office Skills Contributors
+
+Applies to:
+  skills/ai-agents/agent-frameworks/claude-office-skills__skills__ai-agent-builder
+    Credit: claude-office-skills
+  skills/ai-agents/mcp/claude-office-skills__skills__mcp-hub
+    Credit: claude-office-skills
+  skills/automation/browser/claude-office-skills__skills__browser-automation
+    Credit: Claude Office Skills
+  skills/automation/messaging-bots/claude-office-skills__skills__discord-bot
+    Credit: claude-office-skills
+  skills/automation/messaging-bots/claude-office-skills__skills__slack-workflows
+    Credit: claude-office-skills
+  skills/automation/messaging-bots/claude-office-skills__skills__telegram-bot
+    Credit: claude-office-skills
+  skills/automation/messaging-bots/claude-office-skills__skills__twilio-sms-automation
+    Credit: Claude Office Skills
+  skills/automation/messaging-bots/claude-office-skills__skills__whatsapp-automation
+    Credit: claude-office-skills
+  skills/automation/saas-integrations/claude-office-skills__skills__airtable-automation
+    Credit: claude-office-skills
+  skills/automation/saas-integrations/claude-office-skills__skills__docusign-automation
+    Credit: Claude Office Skills
+  skills/automation/web-scraping/claude-office-skills__skills__data-extractor
+    Credit: claude-office-skills
+  skills/automation/web-search/claude-office-skills__skills__web-search
+    Credit: claude-office-skills
+  skills/automation/workflow-tools/claude-office-skills__skills__apple-shortcuts-integration
+    Credit: Claude Office Skills
+  skills/automation/workflow-tools/claude-office-skills__skills__home-assistant-automation
+    Credit: Claude Office Skills
+  skills/automation/workflow-tools/claude-office-skills__skills__n8n-workflow
+    Credit: claude-office-skills
+  skills/automation/workflow-tools/claude-office-skills__skills__weather-automation
+    Credit: Claude Office Skills
+  skills/backend/payments/claude-office-skills__skills__stripe-payments
+    Credit: Claude Office Skills
+  skills/backend/payments/claude-office-skills__skills__subscription-management
+    Credit: claude-office-skills
+  skills/backend/realtime-messaging/claude-office-skills__skills__webhook-automation
+    Credit: Claude Office Skills
+  skills/blockchain/defi-crypto/claude-office-skills__skills__crypto-report
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__applicant-screening
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__cover-letter
+    Credit: Claude Office Skills Contributors
+  skills/business/hr-recruiting/claude-office-skills__skills__cv-builder
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__hr-automation
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__job-description-generator
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__offer-letter-generator
+    Credit: claude-office-skills
+  skills/business/hr-recruiting/claude-office-skills__skills__resume-tailor
+    Credit: claude-office-skills
+  skills/business/meetings-communication/claude-office-skills__skills__meeting-notes
+    Credit: Claude Office Skills Contributors
+  skills/business/meetings-communication/claude-office-skills__skills__weekly-report
+    Credit: Claude Office Skills Contributors
+  skills/commerce/amazon/claude-office-skills__skills__amazon-seller
+    Credit: Claude Office Skills
+  skills/commerce/operations/claude-office-skills__skills__woocommerce-automation
+    Credit: Claude Office Skills
+  skills/commerce/shopify/claude-office-skills__skills__shopify-automation
+    Credit: claude-office-skills
+  skills/data/analytics/claude-office-skills__skills__data-analysis
+    Credit: claude-office-skills
+  skills/data/analytics/claude-office-skills__skills__report-generator
+    Credit: claude-office-skills
+  skills/data/engineering/claude-office-skills__skills__data-pipeline
+    Credit: claude-office-skills
+  skills/data/engineering/claude-office-skills__skills__database-sync
+    Credit: Claude Office Skills
+  skills/data/engineering/claude-office-skills__skills__etl-pipeline
+    Credit: Claude Office Skills
+  skills/data/visualization/claude-office-skills__skills__chart-designer
+    Credit: claude-office-skills
+  skills/design/branding/claude-office-skills__skills__brand-guidelines-generator
+    Credit: claude-office-skills
+  skills/design/diagrams/claude-office-skills__skills__diagram-creator
+    Credit: claude-office-skills
+  skills/design/graphics/claude-office-skills__skills__infographic
+    Credit: claude-office-skills
+  skills/devops/ci-cd/claude-office-skills__skills__devops-automation
+    Credit: claude-office-skills
+  skills/engineering/documentation/claude-office-skills__skills__changelog-generator
+    Credit: claude-office-skills
+  skills/finance/accounting/claude-office-skills__skills__expense-report
+    Credit: Claude Office Skills Contributors
+  skills/finance/accounting/claude-office-skills__skills__invoice-automation
+    Credit: Claude Office Skills
+  skills/finance/accounting/claude-office-skills__skills__invoice-generator
+    Credit: claude-office-skills
+  skills/finance/accounting/claude-office-skills__skills__invoice-organizer
+    Credit: claude-office-skills
+  skills/finance/accounting/claude-office-skills__skills__invoice-template
+    Credit: claude-office-skills
+  skills/finance/accounting/claude-office-skills__skills__quickbooks-automation
+    Credit: Claude Office Skills
+  skills/finance/investment-banking/claude-office-skills__skills__investment-memo
+    Credit: claude-office-skills
+  skills/finance/investment-research/claude-office-skills__skills__company-research
+    Credit: claude-office-skills
+  skills/finance/investment-research/claude-office-skills__skills__stock-analysis
+    Credit: claude-office-skills
+  skills/finance/modeling/claude-office-skills__skills__dcf-valuation
+    Credit: claude-office-skills
+  skills/finance/modeling/claude-office-skills__skills__financial-modeling
+    Credit: claude-office-skills
+  skills/finance/personal/claude-office-skills__skills__expense-tracker
+    Credit: Claude Office Skills
+  skills/generative-media/audio/claude-office-skills__skills__podcast-automation
+    Credit: Claude Office Skills
+  skills/generative-media/image/claude-office-skills__skills__image-generation
+    Credit: claude-office-skills
+  skills/generative-media/transcripts/claude-office-skills__skills__transcription-automation
+    Credit: Claude Office Skills
+  skills/legal/contracts/claude-office-skills__skills__contract-review
+    Credit: claude-office-skills
+  skills/legal/contracts/claude-office-skills__skills__contract-template
+    Credit: claude-office-skills
+  skills/legal/contracts/claude-office-skills__skills__nda-generator
+    Credit: claude-office-skills
+  skills/lifestyle/news-entertainment/claude-office-skills__skills__news-monitor
+    Credit: claude-office-skills
+  skills/lifestyle/news-entertainment/claude-office-skills__skills__spotify-automation
+    Credit: Claude Office Skills
+  skills/machine-learning/computer-vision/claude-office-skills__skills__smart-ocr
+    Credit: claude-office-skills
+  skills/marketing/advertising/claude-office-skills__skills__ads-copywriter
+    Credit: claude-office-skills
+  skills/marketing/advertising/claude-office-skills__skills__google-ads-manager
+    Credit: claude-office-skills
+  skills/marketing/content/claude-office-skills__skills__content-research-writer
+    Credit: claude-office-skills
+  skills/marketing/email/claude-office-skills__skills__email-marketing
+    Credit: claude-office-skills
+  skills/marketing/email/claude-office-skills__skills__mailchimp-automation
+    Credit: Claude Office Skills
+  skills/marketing/research/claude-office-skills__skills__competitive-analysis
+    Credit: claude-office-skills
+  skills/marketing/seo/claude-office-skills__skills__seo-optimizer
+    Credit: claude-office-skills
+  skills/marketing/social-media/claude-office-skills__skills__tiktok-marketing
+    Credit: claude-office-skills
+  skills/marketing/social-publishing/claude-office-skills__skills__linkedin-automation
+    Credit: Claude Office Skills
+  skills/marketing/social-publishing/claude-office-skills__skills__social-publisher
+    Credit: claude-office-skills
+  skills/marketing/social-publishing/claude-office-skills__skills__youtube-automation
+    Credit: Claude Office Skills
+  skills/office/documents/claude-office-skills__skills__batch-convert
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__batch-processor
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__doc-parser
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__doc-pipeline
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__docx-manipulation
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__form-builder
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__layout-analyzer
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__md-to-office
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__office-mcp
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__office-to-md
+    Credit: claude-office-skills
+  skills/office/documents/claude-office-skills__skills__template-engine
+    Credit: claude-office-skills
+  skills/office/google-workspace/claude-office-skills__skills__gmail-workflows
+    Credit: claude-office-skills
+  skills/office/microsoft-365/claude-office-skills__skills__microsoft-teams-automation
+    Credit: Claude Office Skills
+  skills/office/notes-knowledge/claude-office-skills__skills__notion-automation
+    Credit: claude-office-skills
+  skills/office/notes-knowledge/claude-office-skills__skills__obsidian-automation
+    Credit: Claude Office Skills
+  skills/office/pdf/claude-office-skills__skills__chat-with-pdf
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-compress
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-converter
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-extraction
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-form-filler
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-ocr-extraction
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-to-docx
+    Credit: claude-office-skills
+  skills/office/pdf/claude-office-skills__skills__pdf-watermark
+    Credit: claude-office-skills
+  skills/office/personal-productivity/claude-office-skills__skills__calendar-automation
+    Credit: claude-office-skills
+  skills/office/personal-productivity/claude-office-skills__skills__email-classifier
+    Credit: claude-office-skills
+  skills/office/personal-productivity/claude-office-skills__skills__email-drafter
+    Credit: Claude Office Skills Contributors
+  skills/office/personal-productivity/claude-office-skills__skills__file-organizer
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__ai-slides
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__dev-slides
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__html-slides
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__html-to-ppt
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__md-slides
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__ppt-visual
+    Credit: claude-office-skills
+  skills/office/presentations/claude-office-skills__skills__pptx-manipulation
+    Credit: claude-office-skills
+  skills/office/spreadsheets/claude-office-skills__skills__excel-automation
+    Credit: claude-office-skills
+  skills/office/spreadsheets/claude-office-skills__skills__sheets-automation
+    Credit: claude-office-skills
+  skills/office/spreadsheets/claude-office-skills__skills__table-extractor
+    Credit: claude-office-skills
+  skills/office/spreadsheets/claude-office-skills__skills__xlsx-manipulation
+    Credit: claude-office-skills
+  skills/other/general/claude-office-skills__skills__skill-name
+    Credit: claude-office-skills
+  skills/product/metrics/claude-office-skills__skills__saas-metrics
+    Credit: claude-office-skills
+  skills/product/project-management/claude-office-skills__skills__asana-automation
+    Credit: Claude Office Skills
+  skills/product/project-management/claude-office-skills__skills__clickup-automation
+    Credit: Claude Office Skills
+  skills/product/project-management/claude-office-skills__skills__jira-automation
+    Credit: Claude Office Skills
+  skills/product/project-management/claude-office-skills__skills__linear-automation
+    Credit: Claude Office Skills
+  skills/product/project-management/claude-office-skills__skills__monday.com-automation
+    Credit: Claude Office Skills
+  skills/product/project-management/claude-office-skills__skills__trello-automation
+    Credit: Claude Office Skills
+  skills/sales/crm-other/claude-office-skills__skills__crm-automation
+    Credit: claude-office-skills
+  skills/sales/crm-other/claude-office-skills__skills__pipedrive-automation
+    Credit: Claude Office Skills
+  skills/sales/deals/claude-office-skills__skills__proposal-writer
+    Credit: Claude Office Skills Contributors
+  skills/sales/prospecting/claude-office-skills__skills__lead-qualification
+    Credit: claude-office-skills
+  skills/sales/prospecting/claude-office-skills__skills__lead-research-assistant
+    Credit: claude-office-skills
+  skills/sales/prospecting/claude-office-skills__skills__lead-routing
+    Credit: claude-office-skills
+  skills/sales/support/claude-office-skills__skills__customer-success
+    Credit: claude-office-skills
+  skills/sales/support/claude-office-skills__skills__intercom-automation
+    Credit: Claude Office Skills
+  skills/sales/support/claude-office-skills__skills__zendesk-automation
+    Credit: Claude Office Skills
+  skills/science/research-methods/claude-office-skills__skills__academic-search
+    Credit: claude-office-skills
+  skills/science/research-methods/claude-office-skills__skills__deep-research
+    Credit: claude-office-skills
+  skills/security/detection-response/claude-office-skills__skills__security-monitoring
+    Credit: Claude Office Skills
+  skills/security/detection-response/claude-office-skills__skills__suspicious-email-analyzer
+    Credit: claude-office-skills
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

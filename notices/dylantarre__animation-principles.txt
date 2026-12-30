@@ -1,0 +1,181 @@
+Third-party notices for dylantarre/animation-principles
+
+Source: https://github.com/dylantarre/animation-principles at commit 83597134ba8ff59838270f94d7ac7282ffa3b54d
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/dylantarre/animation-principles/blob/83597134ba8ff59838270f94d7ac7282ffa3b54d/LICENSE
+Text: MIT text 1
+Copyright (c) 2024 Dylan Tarre
+
+Applies to:
+  skills/motion/interface-motion/dylantarre__animation-principles__accessibility-issues
+  skills/motion/interface-motion/dylantarre__animation-principles__accessible-motion
+  skills/motion/interface-motion/dylantarre__animation-principles__accordions-dropdowns
+  skills/motion/interface-motion/dylantarre__animation-principles__buttons-ctas
+  skills/motion/interface-motion/dylantarre__animation-principles__cards-containers
+  skills/motion/interface-motion/dylantarre__animation-principles__carousels-sliders
+  skills/motion/interface-motion/dylantarre__animation-principles__continuous-infinite
+  skills/motion/interface-motion/dylantarre__animation-principles__continuous-loops
+  skills/motion/interface-motion/dylantarre__animation-principles__data-visualization
+  skills/motion/interface-motion/dylantarre__animation-principles__entrance-animations
+  skills/motion/interface-motion/dylantarre__animation-principles__exit-animations
+  skills/motion/interface-motion/dylantarre__animation-principles__feedback-indicators
+  skills/motion/interface-motion/dylantarre__animation-principles__forms-inputs
+  skills/motion/interface-motion/dylantarre__animation-principles__gesture-responses
+  skills/motion/interface-motion/dylantarre__animation-principles__hover-interactions
+  skills/motion/interface-motion/dylantarre__animation-principles__icons-badges
+  skills/motion/interface-motion/dylantarre__animation-principles__lists-grids
+  skills/motion/interface-motion/dylantarre__animation-principles__loaders-spinners
+  skills/motion/interface-motion/dylantarre__animation-principles__loading-states
+  skills/motion/interface-motion/dylantarre__animation-principles__micro-interactions
+  skills/motion/interface-motion/dylantarre__animation-principles__mobile-touch
+  skills/motion/interface-motion/dylantarre__animation-principles__modals-dialogs
+  skills/motion/interface-motion/dylantarre__animation-principles__navigation-menus
+  skills/motion/interface-motion/dylantarre__animation-principles__notifications-toasts
+  skills/motion/interface-motion/dylantarre__animation-principles__orchestrated-sequences
+  skills/motion/interface-motion/dylantarre__animation-principles__page-transitions
+  skills/motion/interface-motion/dylantarre__animation-principles__responsive-adaptive
+  skills/motion/interface-motion/dylantarre__animation-principles__scroll-animations
+  skills/motion/interface-motion/dylantarre__animation-principles__state-changes
+  skills/motion/interface-motion/dylantarre__animation-principles__transition-sequences
+  skills/motion/interface-motion/dylantarre__animation-principles__user-feedback-clarity
+  skills/motion/interface-motion/dylantarre__animation-principles__ux-friction
+  skills/motion/principles/dylantarre__animation-principles__3d-spatial
+  skills/motion/principles/dylantarre__animation-principles__accessibility-advocate
+  skills/motion/principles/dylantarre__animation-principles__after-effects
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---absolute-beginner
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---advanced
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---deep-dive
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---expert
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---intermediate
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---master
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---novice
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---quick-start
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---refresher
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---teaching-others
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---troubleshooting
+  skills/motion/principles/dylantarre__animation-principles__animation-principles---universal-reference
+  skills/motion/principles/dylantarre__animation-principles__animator-traditional
+  skills/motion/principles/dylantarre__animation-principles__anticipation-mastery
+  skills/motion/principles/dylantarre__animation-principles__anticipation-payoff
+  skills/motion/principles/dylantarre__animation-principles__appeal-mastery
+  skills/motion/principles/dylantarre__animation-principles__arc-mastery
+  skills/motion/principles/dylantarre__animation-principles__attention-direction
+  skills/motion/principles/dylantarre__animation-principles__attention-grabbers
+  skills/motion/principles/dylantarre__animation-principles__attention-management
+  skills/motion/principles/dylantarre__animation-principles__brand-consistency
+  skills/motion/principles/dylantarre__animation-principles__brand-marketing
+  skills/motion/principles/dylantarre__animation-principles__brand-strategist
+  skills/motion/principles/dylantarre__animation-principles__calm-relaxation
+  skills/motion/principles/dylantarre__animation-principles__character-appeal
+  skills/motion/principles/dylantarre__animation-principles__comfort-safety
+  skills/motion/principles/dylantarre__animation-principles__creative-director
+  skills/motion/principles/dylantarre__animation-principles__deliberate-1200-2000ms
+  skills/motion/principles/dylantarre__animation-principles__dramatic-2000ms-plus
+  skills/motion/principles/dylantarre__animation-principles__e-commerce-retail
+  skills/motion/principles/dylantarre__animation-principles__education-learning
+  skills/motion/principles/dylantarre__animation-principles__educator-teacher
+  skills/motion/principles/dylantarre__animation-principles__elegance-sophistication
+  skills/motion/principles/dylantarre__animation-principles__emotional-disconnect
+  skills/motion/principles/dylantarre__animation-principles__emotional-narrative
+  skills/motion/principles/dylantarre__animation-principles__enterprise-b2b
+  skills/motion/principles/dylantarre__animation-principles__exaggerated-clarity
+  skills/motion/principles/dylantarre__animation-principles__exaggeration-mastery
+  skills/motion/principles/dylantarre__animation-principles__excitement-energy
+  skills/motion/principles/dylantarre__animation-principles__figma-prototyping
+  skills/motion/principles/dylantarre__animation-principles__filmmaker
+  skills/motion/principles/dylantarre__animation-principles__fintech-banking
+  skills/motion/principles/dylantarre__animation-principles__fitness-wellness
+  skills/motion/principles/dylantarre__animation-principles__follow-through-overlapping
+  skills/motion/principles/dylantarre__animation-principles__friendliness-approachability
+  skills/motion/principles/dylantarre__animation-principles__frontend-developer
+  skills/motion/principles/dylantarre__animation-principles__game-designer
+  skills/motion/principles/dylantarre__animation-principles__game-development
+  skills/motion/principles/dylantarre__animation-principles__gaming-entertainment
+  skills/motion/principles/dylantarre__animation-principles__healthcare-medical
+  skills/motion/principles/dylantarre__animation-principles__implementation-debugging
+  skills/motion/principles/dylantarre__animation-principles__instant-0-100ms
+  skills/motion/principles/dylantarre__animation-principles__joy-delight
+  skills/motion/principles/dylantarre__animation-principles__large-500-800ms
+  skills/motion/principles/dylantarre__animation-principles__media-publishing
+  skills/motion/principles/dylantarre__animation-principles__medium-300-500ms
+  skills/motion/principles/dylantarre__animation-principles__micro-100-200ms
+  skills/motion/principles/dylantarre__animation-principles__motion-designer
+  skills/motion/principles/dylantarre__animation-principles__motion-sickness
+  skills/motion/principles/dylantarre__animation-principles__naturalistic-motion
+  skills/motion/principles/dylantarre__animation-principles__physics-intuition
+  skills/motion/principles/dylantarre__animation-principles__playfulness-fun
+  skills/motion/principles/dylantarre__animation-principles__power-confidence
+  skills/motion/principles/dylantarre__animation-principles__presentations
+  skills/motion/principles/dylantarre__animation-principles__problem-diagnosis
+  skills/motion/principles/dylantarre__animation-principles__product-manager
+  skills/motion/principles/dylantarre__animation-principles__professionalism-credibility
+  skills/motion/principles/dylantarre__animation-principles__rhythm-pacing
+  skills/motion/principles/dylantarre__animation-principles__saas-productivity
+  skills/motion/principles/dylantarre__animation-principles__secondary-action-mastery
+  skills/motion/principles/dylantarre__animation-principles__slow-800-1200ms
+  skills/motion/principles/dylantarre__animation-principles__slow-in-out-mastery
+  skills/motion/principles/dylantarre__animation-principles__small-200-300ms
+  skills/motion/principles/dylantarre__animation-principles__social-media
+  skills/motion/principles/dylantarre__animation-principles__solid-drawing-mastery
+  skills/motion/principles/dylantarre__animation-principles__spatial-thinking
+  skills/motion/principles/dylantarre__animation-principles__squash-stretch-mastery
+  skills/motion/principles/dylantarre__animation-principles__staging-mastery
+  skills/motion/principles/dylantarre__animation-principles__straight-ahead-pose-mastery
+  skills/motion/principles/dylantarre__animation-principles__technical-constraints
+  skills/motion/principles/dylantarre__animation-principles__timing-calibration
+  skills/motion/principles/dylantarre__animation-principles__timing-mastery
+  skills/motion/principles/dylantarre__animation-principles__timing-principle-mastery
+  skills/motion/principles/dylantarre__animation-principles__travel-hospitality
+  skills/motion/principles/dylantarre__animation-principles__trust-reliability
+  skills/motion/principles/dylantarre__animation-principles__universal-elements
+  skills/motion/principles/dylantarre__animation-principles__universal-emotion
+  skills/motion/principles/dylantarre__animation-principles__universal-fallback
+  skills/motion/principles/dylantarre__animation-principles__universal-industry
+  skills/motion/principles/dylantarre__animation-principles__universal-mindset
+  skills/motion/principles/dylantarre__animation-principles__universal-patterns
+  skills/motion/principles/dylantarre__animation-principles__universal-practitioner
+  skills/motion/principles/dylantarre__animation-principles__universal-solutions
+  skills/motion/principles/dylantarre__animation-principles__universal-timing
+  skills/motion/principles/dylantarre__animation-principles__universal-tool
+  skills/motion/principles/dylantarre__animation-principles__urgency-action
+  skills/motion/principles/dylantarre__animation-principles__ux-researcher
+  skills/motion/principles/dylantarre__animation-principles__video-motion-graphics
+  skills/motion/web-animation/dylantarre__animation-principles__anime-js
+  skills/motion/web-animation/dylantarre__animation-principles__css-native
+  skills/motion/web-animation/dylantarre__animation-principles__framer-motion
+  skills/motion/web-animation/dylantarre__animation-principles__gsap-greensock
+  skills/motion/web-animation/dylantarre__animation-principles__lottie-bodymovin
+  skills/motion/web-animation/dylantarre__animation-principles__motion-one
+  skills/motion/web-animation/dylantarre__animation-principles__performance-optimization
+  skills/motion/web-animation/dylantarre__animation-principles__popmotion
+  skills/motion/web-animation/dylantarre__animation-principles__react-spring
+  skills/motion/web-animation/dylantarre__animation-principles__rive-animations
+  skills/motion/web-animation/dylantarre__animation-principles__web-motion-design
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

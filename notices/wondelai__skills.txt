@@ -1,0 +1,103 @@
+Third-party notices for wondelai/skills
+
+Source: https://github.com/wondelai/skills at commit 28792ab307c17b96b47ef9f3667492199a71a038
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/wondelai/skills/blob/28792ab307c17b96b47ef9f3667492199a71a038/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Wondel.ai sp. z o.o.
+
+Applies to:
+  skills/ai-agents/project-instructions/wondelai__skills__harness-audit
+  skills/business/hr-recruiting/wondelai__skills__drive-motivation
+  skills/business/leadership-career/wondelai__skills__high-output-management
+  skills/business/leadership-career/wondelai__skills__negotiation
+  skills/business/leadership-career/wondelai__skills__traction-eos
+  skills/business/operations/wondelai__skills__team-topologies
+  skills/business/startup/wondelai__skills__create-business
+  skills/business/startup/wondelai__skills__lean-startup
+  skills/business/strategy-consulting/wondelai__skills__37signals-way
+  skills/business/strategy-consulting/wondelai__skills__blue-ocean-strategy
+  skills/business/strategy-consulting/wondelai__skills__good-strategy-bad-strategy
+  skills/business/strategy-consulting/wondelai__skills__improve-business
+  skills/data/engineering/wondelai__skills__ddia-systems
+  skills/design/typography/wondelai__skills__web-typography
+  skills/design/ui-design/wondelai__skills__design-everyday-things
+  skills/design/ui-design/wondelai__skills__microinteractions
+  skills/design/ui-design/wondelai__skills__refactoring-ui
+  skills/design/ui-review/wondelai__skills__steve-jobs-design-review
+  skills/design/ux-research/wondelai__skills__hooked-ux
+  skills/design/ux-research/wondelai__skills__improve-app
+  skills/design/ux-research/wondelai__skills__lean-ux
+  skills/design/ux-research/wondelai__skills__ux-heuristics
+  skills/devops/reliability/wondelai__skills__release-it
+  skills/engineering/architecture/wondelai__skills__clean-architecture
+  skills/engineering/architecture/wondelai__skills__design-code-architecture
+  skills/engineering/architecture/wondelai__skills__domain-driven-design
+  skills/engineering/architecture/wondelai__skills__pragmatic-programmer
+  skills/engineering/architecture/wondelai__skills__software-design-philosophy
+  skills/engineering/architecture/wondelai__skills__system-design
+  skills/engineering/documentation/wondelai__skills__technical-documentation
+  skills/engineering/performance/wondelai__skills__architecture-optimization
+  skills/engineering/refactoring/wondelai__skills__clean-code
+  skills/engineering/refactoring/wondelai__skills__improve-code-quality
+  skills/engineering/refactoring/wondelai__skills__refactoring-patterns
+  skills/engineering/refactoring/wondelai__skills__remove-technical-debt
+  skills/engineering/refactoring/wondelai__skills__working-with-legacy-code
+  skills/frontend/landing-pages/wondelai__skills__create-website
+  skills/frontend/landing-pages/wondelai__skills__top-design
+  skills/frontend/performance/wondelai__skills__high-perf-browser
+  skills/marketing/conversion/wondelai__skills__conversion-optimization
+  skills/marketing/conversion/wondelai__skills__cro-methodology
+  skills/marketing/conversion/wondelai__skills__grow-website
+  skills/marketing/conversion/wondelai__skills__improve-website
+  skills/marketing/conversion/wondelai__skills__scorecard-marketing
+  skills/marketing/copywriting/wondelai__skills__hundred-million-offers
+  skills/marketing/copywriting/wondelai__skills__influence-psychology
+  skills/marketing/copywriting/wondelai__skills__made-to-stick
+  skills/marketing/copywriting/wondelai__skills__obviously-awesome
+  skills/marketing/copywriting/wondelai__skills__storybrand-messaging
+  skills/marketing/growth/wondelai__skills__cold-start-problem
+  skills/marketing/growth/wondelai__skills__contagious
+  skills/marketing/growth/wondelai__skills__grow-app
+  skills/marketing/growth/wondelai__skills__grow-business
+  skills/marketing/growth/wondelai__skills__one-page-marketing
+  skills/mobile-desktop/ios-ui/wondelai__skills__ios-hig-design
+  skills/product/discovery/wondelai__skills__continuous-discovery
+  skills/product/discovery/wondelai__skills__design-sprint
+  skills/product/discovery/wondelai__skills__jobs-to-be-done
+  skills/product/discovery/wondelai__skills__mom-test
+  skills/product/metrics/wondelai__skills__improve-retention
+  skills/product/metrics/wondelai__skills__lean-analytics
+  skills/product/strategy/wondelai__skills__create-app
+  skills/product/strategy/wondelai__skills__crossing-the-chasm
+  skills/product/strategy/wondelai__skills__inspired-product
+  skills/product/strategy/wondelai__skills__monetizing-innovation
+  skills/sales/prospecting/wondelai__skills__predictable-revenue
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

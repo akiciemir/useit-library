@@ -1,0 +1,434 @@
+Third-party notices for mindrally/skills
+
+Source: https://github.com/mindrally/skills at commit 7682ca77710e0971eab4e0ae5dddfa281aea0ba5
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: Apache-2.0, from https://github.com/mindrally/skills/blob/7682ca77710e0971eab4e0ae5dddfa281aea0ba5/LICENSE
+Text: Apache-2.0 text 1
+The license file has no copyright line.
+
+Applies to:
+  skills/ai-agents/agent-frameworks/mindrally__skills__autogen-development
+  skills/ai-agents/agent-frameworks/mindrally__skills__langchain-development
+  skills/ai-agents/llm-apps/mindrally__skills__anthropic-claude-development
+  skills/ai-agents/llm-apps/mindrally__skills__llm
+  skills/ai-agents/llm-apps/mindrally__skills__openai-api-development
+  skills/ai-agents/prompt-engineering/mindrally__skills__meta-prompt
+  skills/ai-agents/rag-search/mindrally__skills__llamaindex-development
+  skills/automation/browser/mindrally__skills__puppeteer-automation
+  skills/automation/web-scraping/mindrally__skills__beautifulsoup-parsing
+  skills/automation/web-scraping/mindrally__skills__cheerio-parsing
+  skills/automation/web-scraping/mindrally__skills__scrapy-web-scraping
+  skills/automation/web-scraping/mindrally__skills__web-scraping
+  skills/automation/workflow-tools/mindrally__skills__robocorp-cursor-rules
+  skills/backend/api-design/mindrally__skills__api-development
+  skills/backend/auth/mindrally__skills__auth0-authentication
+  skills/backend/auth/mindrally__skills__clerk-authentication
+  skills/backend/auth/mindrally__skills__jwt-security
+  skills/backend/auth/mindrally__skills__nextauth-authentication
+  skills/backend/auth/mindrally__skills__oauth-implementation
+  skills/backend/cms-platforms/mindrally__skills__drupal-development
+  skills/backend/cms-platforms/mindrally__skills__ghost
+  skills/backend/cms-platforms/mindrally__skills__sanity
+  skills/backend/cms-platforms/mindrally__skills__woocommerce
+  skills/backend/cms-platforms/mindrally__skills__wordpress
+  skills/backend/dotnet-web/mindrally__skills__aspnet-core
+  skills/backend/dotnet-web/mindrally__skills__blazor
+  skills/backend/dotnet-web/mindrally__skills__dotnet
+  skills/backend/graphql-grpc/mindrally__skills__apollo-graphql
+  skills/backend/graphql-grpc/mindrally__skills__graphql
+  skills/backend/graphql-grpc/mindrally__skills__graphql-development
+  skills/backend/graphql-grpc/mindrally__skills__grpc-development
+  skills/backend/graphql-grpc/mindrally__skills__trpc
+  skills/backend/java-spring/mindrally__skills__graalvm
+  skills/backend/java-spring/mindrally__skills__java-quarkus-development
+  skills/backend/java-spring/mindrally__skills__java-spring-development
+  skills/backend/java-spring/mindrally__skills__micronaut
+  skills/backend/java-spring/mindrally__skills__quarkus
+  skills/backend/java-spring/mindrally__skills__spring-boot
+  skills/backend/java-spring/mindrally__skills__spring-framework
+  skills/backend/node/mindrally__skills__deno-typescript
+  skills/backend/node/mindrally__skills__express-typescript
+  skills/backend/node/mindrally__skills__fastify-typescript
+  skills/backend/node/mindrally__skills__hono-typescript
+  skills/backend/node/mindrally__skills__koa-typescript
+  skills/backend/node/mindrally__skills__nestjs-clean-typescript
+  skills/backend/node/mindrally__skills__nodejs-development
+  skills/backend/other-frameworks/mindrally__skills__backend-development
+  skills/backend/other-frameworks/mindrally__skills__phoenix
+  skills/backend/other-frameworks/mindrally__skills__ruby-rails
+  skills/backend/payments/mindrally__skills__stripe
+  skills/backend/php-web/mindrally__skills__laravel
+  skills/backend/php-web/mindrally__skills__laravel-development
+  skills/backend/platforms/mindrally__skills__convex
+  skills/backend/platforms/mindrally__skills__firebase-development
+  skills/backend/platforms/mindrally__skills__supabase
+  skills/backend/platforms/mindrally__skills__supabase-development
+  skills/backend/python-web/mindrally__skills__django-python
+  skills/backend/python-web/mindrally__skills__django-rest-api-development
+  skills/backend/python-web/mindrally__skills__fastapi-microservices-serverless
+  skills/backend/python-web/mindrally__skills__fastapi-python
+  skills/backend/python-web/mindrally__skills__flask-python
+  skills/backend/python-web/mindrally__skills__rest-api-django
+  skills/backend/python-web/mindrally__skills__viewcomfy-api-rules
+  skills/backend/realtime-messaging/mindrally__skills__kafka-development
+  skills/backend/realtime-messaging/mindrally__skills__rabbitmq-development
+  skills/backend/realtime-messaging/mindrally__skills__websocket-development
+  skills/blockchain/defi-crypto/mindrally__skills__onchainkit
+  skills/blockchain/smart-contracts/mindrally__skills__blockchain
+  skills/blockchain/smart-contracts/mindrally__skills__ethereum
+  skills/blockchain/smart-contracts/mindrally__skills__solana
+  skills/blockchain/smart-contracts/mindrally__skills__solidity
+  skills/business/erp/mindrally__skills__business-central-development
+  skills/business/erp/mindrally__skills__odoo-development
+  skills/business/erp/mindrally__skills__python-odoo-cursor-rules
+  skills/cloud/aws/mindrally__skills__aws-development
+  skills/cloud/azure/mindrally__skills__azure
+  skills/cloud/cloudflare-edge/mindrally__skills__cloudflare-development
+  skills/cloud/cloudflare-edge/mindrally__skills__netlify-development
+  skills/cloud/cloudflare-edge/mindrally__skills__vercel-development
+  skills/cloud/google-cloud/mindrally__skills__gcp-development
+  skills/cloud/other-providers/mindrally__skills__serverless
+  skills/commerce/shopify/mindrally__skills__shopify
+  skills/commerce/shopify/mindrally__skills__shopify-theme-development-guidelines
+  skills/data/analytics/mindrally__skills__analytics-data-analysis
+  skills/data/analytics/mindrally__skills__data-analyst
+  skills/data/nosql/mindrally__skills__elasticsearch-best-practices
+  skills/data/nosql/mindrally__skills__mongodb-development
+  skills/data/nosql/mindrally__skills__redis-best-practices
+  skills/data/science/mindrally__skills__data-analysis-jupyter
+  skills/data/science/mindrally__skills__data-jupyter-python
+  skills/data/science/mindrally__skills__numpy-best-practices
+  skills/data/science/mindrally__skills__pandas-best-practices
+  skills/data/science/mindrally__skills__scipy-best-practices
+  skills/data/sql-databases/mindrally__skills__drizzle-orm
+  skills/data/sql-databases/mindrally__skills__kysely
+  skills/data/sql-databases/mindrally__skills__mysql-best-practices
+  skills/data/sql-databases/mindrally__skills__postgresql-best-practices
+  skills/data/sql-databases/mindrally__skills__prisma
+  skills/data/sql-databases/mindrally__skills__prisma-development
+  skills/data/sql-databases/mindrally__skills__sequelize
+  skills/data/sql-databases/mindrally__skills__sql-best-practices
+  skills/data/sql-databases/mindrally__skills__typeorm
+  skills/data/visualization/mindrally__skills__matplotlib-best-practices
+  skills/design/design-systems/mindrally__skills__design-systems
+  skills/design/figma-tools/mindrally__skills__figma-integration
+  skills/design/ui-design/mindrally__skills__ui-design
+  skills/design/ux-research/mindrally__skills__ux-design
+  skills/devops/ci-cd/mindrally__skills__ci-cd-best-practices
+  skills/devops/ci-cd/mindrally__skills__devops
+  skills/devops/containers/mindrally__skills__docker
+  skills/devops/infrastructure-as-code/mindrally__skills__terraform
+  skills/devops/kubernetes/mindrally__skills__kubernetes
+  skills/devops/observability/mindrally__skills__logging-best-practices
+  skills/devops/observability/mindrally__skills__monitoring-guidelines
+  skills/devops/observability/mindrally__skills__observability-guidelines
+  skills/engineering/architecture/mindrally__skills__clean-architecture
+  skills/engineering/architecture/mindrally__skills__microservices
+  skills/engineering/e2e-testing/mindrally__skills__cypress
+  skills/engineering/e2e-testing/mindrally__skills__playwright
+  skills/engineering/e2e-testing/mindrally__skills__playwright-cursor-rules
+  skills/engineering/e2e-testing/mindrally__skills__selenium-automation
+  skills/engineering/git/mindrally__skills__bitbucket-workflow
+  skills/engineering/git/mindrally__skills__git-workflow
+  skills/engineering/git/mindrally__skills__github-workflow
+  skills/engineering/git/mindrally__skills__gitlab-workflow
+  skills/engineering/implementation/mindrally__skills__general-best-practices
+  skills/engineering/repositories/mindrally__skills__lerna
+  skills/engineering/repositories/mindrally__skills__monorepo
+  skills/engineering/repositories/mindrally__skills__monorepo-tamagui
+  skills/engineering/repositories/mindrally__skills__nx
+  skills/engineering/repositories/mindrally__skills__pnpm
+  skills/engineering/repositories/mindrally__skills__turborepo
+  skills/engineering/testing/mindrally__skills__jest
+  skills/engineering/testing/mindrally__skills__python-testing
+  skills/engineering/testing/mindrally__skills__rspec
+  skills/engineering/testing/mindrally__skills__testing
+  skills/frontend/accessibility/mindrally__skills__accessibility-a11y
+  skills/frontend/angular/mindrally__skills__angular
+  skills/frontend/angular/mindrally__skills__angular-development
+  skills/frontend/angular/mindrally__skills__ionic
+  skills/frontend/browser-extensions/mindrally__skills__chrome-extension-development
+  skills/frontend/component-libraries/mindrally__skills__storybook
+  skills/frontend/css/mindrally__skills__bootstrap
+  skills/frontend/css/mindrally__skills__css
+  skills/frontend/css/mindrally__skills__html
+  skills/frontend/css/mindrally__skills__less-best-practices
+  skills/frontend/css/mindrally__skills__postcss-best-practices
+  skills/frontend/css/mindrally__skills__responsive-design
+  skills/frontend/css/mindrally__skills__sass-best-practices
+  skills/frontend/css/mindrally__skills__scss-best-practices
+  skills/frontend/css/mindrally__skills__styled-components-best-practices
+  skills/frontend/css/mindrally__skills__tailwindcss
+  skills/frontend/css/mindrally__skills__web-development
+  skills/frontend/nextjs/mindrally__skills__modern-web-development
+  skills/frontend/nextjs/mindrally__skills__nextjs-react-redux-typescript-cursor-rules
+  skills/frontend/nextjs/mindrally__skills__nextjs-react-typescript
+  skills/frontend/nextjs/mindrally__skills__nextjs-typescript-tailwindcss-supabase
+  skills/frontend/nextjs/mindrally__skills__optimized-nextjs-typescript
+  skills/frontend/performance/mindrally__skills__esbuild-bundler
+  skills/frontend/performance/mindrally__skills__parcel-bundler
+  skills/frontend/performance/mindrally__skills__performance-optimization
+  skills/frontend/performance/mindrally__skills__pwa-development
+  skills/frontend/performance/mindrally__skills__rollup-bundler
+  skills/frontend/performance/mindrally__skills__turbopack-bundler
+  skills/frontend/performance/mindrally__skills__vite
+  skills/frontend/performance/mindrally__skills__webpack-bundler
+  skills/frontend/react/mindrally__skills__front-end-developer
+  skills/frontend/react/mindrally__skills__react
+  skills/frontend/react/mindrally__skills__remix
+  skills/frontend/state-data/mindrally__skills__react-query
+  skills/frontend/state-data/mindrally__skills__redux-toolkit
+  skills/frontend/state-data/mindrally__skills__swr
+  skills/frontend/state-data/mindrally__skills__tanstack-query
+  skills/frontend/state-data/mindrally__skills__zod-schema-validation
+  skills/frontend/state-data/mindrally__skills__zustand-state-management
+  skills/frontend/svelte-other/mindrally__skills__alpine-js
+  skills/frontend/svelte-other/mindrally__skills__astro
+  skills/frontend/svelte-other/mindrally__skills__htmx
+  skills/frontend/svelte-other/mindrally__skills__svelte
+  skills/frontend/svelte-other/mindrally__skills__sveltekit
+  skills/frontend/vue/mindrally__skills__nuxtjs-vue-typescript
+  skills/frontend/vue/mindrally__skills__vue-typescript
+  skills/frontend/vue/mindrally__skills__vuejs-typescript-best-practices
+  skills/games/unity/mindrally__skills__game-development
+  skills/games/unity/mindrally__skills__unity
+  skills/games/web-other-engines/mindrally__skills__pixi-js
+  skills/hardware/electronics-robotics/mindrally__skills__fpga
+  skills/hardware/electronics-robotics/mindrally__skills__systemverilog
+  skills/hardware/embedded-iot/mindrally__skills__mqtt-development
+  skills/languages/c-cpp/mindrally__skills__cpp
+  skills/languages/csharp/mindrally__skills__c-sharp
+  skills/languages/functional-other/mindrally__skills__elixir
+  skills/languages/functional-other/mindrally__skills__julia
+  skills/languages/functional-other/mindrally__skills__lua
+  skills/languages/go/mindrally__skills__go
+  skills/languages/go/mindrally__skills__go-api-development
+  skills/languages/go/mindrally__skills__go-backend-microservices
+  skills/languages/java-kotlin/mindrally__skills__java
+  skills/languages/java-kotlin/mindrally__skills__kotlin-development
+  skills/languages/php-ruby/mindrally__skills__php-development
+  skills/languages/php-ruby/mindrally__skills__ruby
+  skills/languages/python/mindrally__skills__python
+  skills/languages/python/mindrally__skills__python-uv
+  skills/languages/rust/mindrally__skills__rust
+  skills/languages/shell/mindrally__skills__bash-scripting
+  skills/languages/typescript-javascript/mindrally__skills__typescript
+  skills/machine-learning/classical/mindrally__skills__scikit-learn-best-practices
+  skills/machine-learning/computer-vision/mindrally__skills__computer-vision-opencv
+  skills/machine-learning/speech-nlp/mindrally__skills__nlp-natural-language-processing
+  skills/machine-learning/training/mindrally__skills__deep-learning
+  skills/machine-learning/training/mindrally__skills__deep-learning-python
+  skills/machine-learning/training/mindrally__skills__deep-learning-pytorch
+  skills/machine-learning/training/mindrally__skills__jax-best-practices
+  skills/machine-learning/training/mindrally__skills__machine-learning
+  skills/machine-learning/training/mindrally__skills__pytorch
+  skills/machine-learning/training/mindrally__skills__transformers-huggingface
+  skills/marketing/seo/mindrally__skills__seo-best-practices
+  skills/mobile-desktop/android/mindrally__skills__android-development
+  skills/mobile-desktop/desktop/mindrally__skills__electron-development
+  skills/mobile-desktop/desktop/mindrally__skills__tauri-development
+  skills/mobile-desktop/flutter/mindrally__skills__flutter
+  skills/mobile-desktop/ios-ui/mindrally__skills__swiftui-development
+  skills/mobile-desktop/ios/mindrally__skills__swift
+  skills/mobile-desktop/react-native/mindrally__skills__expo-react-native-javascript-best-practices
+  skills/mobile-desktop/react-native/mindrally__skills__expo-react-native-typescript
+  skills/mobile-desktop/react-native/mindrally__skills__react-native-cursor-rules
+  skills/motion/web-animation/mindrally__skills__anime-js
+  skills/motion/web-animation/mindrally__skills__framer-motion
+  skills/motion/web-animation/mindrally__skills__gsap
+  skills/motion/web-animation/mindrally__skills__lottie
+  skills/motion/web-animation/mindrally__skills__motion
+  skills/sales/salesforce/mindrally__skills__salesforce-development
+  skills/sales/salesforce/mindrally__skills__salesforce-dx
+  skills/security/application/mindrally__skills__python-cybersecurity-tool-development
+  skills/security/application/mindrally__skills__security-best-practices
+  skills/three-d/web-3d/mindrally__skills__react-native-r3f
+  skills/three-d/web-3d/mindrally__skills__three-js
+  skills/writing/technical/mindrally__skills__technical-writing
+  skills/writing/translation/mindrally__skills__internationalization-i18n
+  skills/writing/translation/mindrally__skills__localization-l10n
+
+========================================================================
+Apache-2.0 text 1
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS

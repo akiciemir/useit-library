@@ -1,0 +1,110 @@
+Third-party notices for tradermonty/claude-trading-skills
+
+Source: https://github.com/tradermonty/claude-trading-skills at commit f6009f354a08fd3587591b07bad780f4896fa7b7
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/tradermonty/claude-trading-skills/blob/f6009f354a08fd3587591b07bad780f4896fa7b7/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 TraderMonty
+
+Applies to:
+  skills/ai-agents/skill-authoring/tradermonty__claude-trading-skills__dual-axis-skill-reviewer
+  skills/ai-agents/skill-authoring/tradermonty__claude-trading-skills__skill-designer
+  skills/ai-agents/skill-authoring/tradermonty__claude-trading-skills__skill-idea-miner
+  skills/ai-agents/skill-authoring/tradermonty__claude-trading-skills__skill-integration-tester
+  skills/blockchain/defi-crypto/tradermonty__claude-trading-skills__crypto-regime-analyzer
+  skills/data/analytics/tradermonty__claude-trading-skills__data-quality-checker
+  skills/finance/accounting/tradermonty__claude-trading-skills__kanchi-dividend-us-tax-accounting
+  skills/finance/investment-research/tradermonty__claude-trading-skills__canslim-screener
+  skills/finance/investment-research/tradermonty__claude-trading-skills__dividend-growth-pullback-screener
+  skills/finance/investment-research/tradermonty__claude-trading-skills__earnings-calendar
+  skills/finance/investment-research/tradermonty__claude-trading-skills__economic-calendar-fetcher
+  skills/finance/investment-research/tradermonty__claude-trading-skills__finviz-screener
+  skills/finance/investment-research/tradermonty__claude-trading-skills__institutional-flow-tracker
+  skills/finance/investment-research/tradermonty__claude-trading-skills__kanchi-dividend-review-monitor
+  skills/finance/investment-research/tradermonty__claude-trading-skills__kanchi-dividend-sop
+  skills/finance/investment-research/tradermonty__claude-trading-skills__market-environment-analysis
+  skills/finance/investment-research/tradermonty__claude-trading-skills__scenario-analyzer
+  skills/finance/investment-research/tradermonty__claude-trading-skills__sector-analyst
+  skills/finance/investment-research/tradermonty__claude-trading-skills__stanley-druckenmiller-investment
+  skills/finance/investment-research/tradermonty__claude-trading-skills__theme-detector
+  skills/finance/investment-research/tradermonty__claude-trading-skills__us-market-bubble-detector
+  skills/finance/investment-research/tradermonty__claude-trading-skills__us-stock-analysis
+  skills/finance/investment-research/tradermonty__claude-trading-skills__us-undervalued-growth-screener
+  skills/finance/investment-research/tradermonty__claude-trading-skills__value-dividend-screener
+  skills/finance/portfolio-wealth/tradermonty__claude-trading-skills__portfolio-manager
+  skills/finance/quant/tradermonty__claude-trading-skills__backtest-expert
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-candidate-agent
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-concept-synthesizer
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-hint-extractor
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-pipeline-orchestrator
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-signal-aggregator
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-strategy-designer
+  skills/finance/quant/tradermonty__claude-trading-skills__edge-strategy-reviewer
+  skills/finance/quant/tradermonty__claude-trading-skills__futures-position-sizer
+  skills/finance/quant/tradermonty__claude-trading-skills__manifoldbt-backtester
+  skills/finance/quant/tradermonty__claude-trading-skills__mt5-robot-tester
+  skills/finance/quant/tradermonty__claude-trading-skills__pair-trade-screener
+  skills/finance/quant/tradermonty__claude-trading-skills__position-sizer
+  skills/finance/quant/tradermonty__claude-trading-skills__residual-edge-analyzer
+  skills/finance/quant/tradermonty__claude-trading-skills__signal-postmortem
+  skills/finance/quant/tradermonty__claude-trading-skills__strategy-pivot-designer
+  skills/finance/quant/tradermonty__claude-trading-skills__trade-hypothesis-ideator
+  skills/finance/trading/tradermonty__claude-trading-skills__breadth-chart-analyst
+  skills/finance/trading/tradermonty__claude-trading-skills__breakout-trade-planner
+  skills/finance/trading/tradermonty__claude-trading-skills__contrarian-setup-gate
+  skills/finance/trading/tradermonty__claude-trading-skills__cot-contrarian-detector
+  skills/finance/trading/tradermonty__claude-trading-skills__downtrend-duration-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__drawdown-circuit-breaker
+  skills/finance/trading/tradermonty__claude-trading-skills__earnings-trade-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__exposure-coach
+  skills/finance/trading/tradermonty__claude-trading-skills__ftd-detector
+  skills/finance/trading/tradermonty__claude-trading-skills__fxmacrodata-calendar
+  skills/finance/trading/tradermonty__claude-trading-skills__ibd-distribution-day-monitor
+  skills/finance/trading/tradermonty__claude-trading-skills__macro-regime-detector
+  skills/finance/trading/tradermonty__claude-trading-skills__market-breadth-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__market-news-analyst
+  skills/finance/trading/tradermonty__claude-trading-skills__market-top-detector
+  skills/finance/trading/tradermonty__claude-trading-skills__news-reaction-failure-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__options-strategy-advisor
+  skills/finance/trading/tradermonty__claude-trading-skills__parabolic-short-trade-planner
+  skills/finance/trading/tradermonty__claude-trading-skills__pead-screener
+  skills/finance/trading/tradermonty__claude-trading-skills__pre-trade-discipline-gate
+  skills/finance/trading/tradermonty__claude-trading-skills__stockbee-20pct-study
+  skills/finance/trading/tradermonty__claude-trading-skills__stockbee-episodic-pivot-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__stockbee-exhaustion-hammer-screener
+  skills/finance/trading/tradermonty__claude-trading-skills__stockbee-momentum-burst-screener
+  skills/finance/trading/tradermonty__claude-trading-skills__stockbee-setup-fluency-trainer
+  skills/finance/trading/tradermonty__claude-trading-skills__technical-analyst
+  skills/finance/trading/tradermonty__claude-trading-skills__trade-performance-coach
+  skills/finance/trading/tradermonty__claude-trading-skills__trader-memory-core
+  skills/finance/trading/tradermonty__claude-trading-skills__trading-skills-navigator
+  skills/finance/trading/tradermonty__claude-trading-skills__uptrend-analyzer
+  skills/finance/trading/tradermonty__claude-trading-skills__weekly-performance-digest
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

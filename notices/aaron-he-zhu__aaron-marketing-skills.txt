@@ -1,0 +1,314 @@
+Third-party notices for aaron-he-zhu/aaron-marketing-skills
+
+Source: https://github.com/aaron-he-zhu/aaron-marketing-skills at commit 37fb76f62f245d0a5b99f6f3c53c696d0ae07e9c
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: Apache-2.0, from https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/37fb76f62f245d0a5b99f6f3c53c696d0ae07e9c/LICENSE
+Text: Apache-2.0 text 1
+Copyright 2024 Aaron He Zhu
+
+Applies to:
+  skills/ai-agents/memory-context/aaron-he-zhu__aaron-marketing-skills__memory-management
+  skills/business/startup/aaron-he-zhu__aaron-marketing-skills__pitch-narrative-builder
+  skills/commerce/listings-products/aaron-he-zhu__aaron-marketing-skills__product-feed-optimizer
+  skills/data/analytics/aaron-he-zhu__aaron-marketing-skills__dark-social-attributor
+  skills/design/branding/aaron-he-zhu__aaron-marketing-skills__brand-language-codifier
+  skills/legal/contracts/aaron-he-zhu__aaron-marketing-skills__contract-helper
+  skills/legal/privacy/aaron-he-zhu__aaron-marketing-skills__consent-registry
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__ad-account-auditor
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__ad-creative-builder
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__ad-test-designer
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__attribution-reconciler
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__audience-segment-builder
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__bid-strategy-planner
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__budget-optimizer
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__budget-pacing-monitor
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__campaign-architect
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__content-amplifier
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__conversion-value-mapper
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__fatigue-frequency-manager
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__paid-measurement-loop
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__placement-exclusion-manager
+  skills/marketing/advertising/aaron-he-zhu__aaron-marketing-skills__search-term-miner
+  skills/marketing/ai-search/aaron-he-zhu__aaron-marketing-skills__geo-content-optimizer
+  skills/marketing/content/aaron-he-zhu__aaron-marketing-skills__content-writer
+  skills/marketing/content/aaron-he-zhu__aaron-marketing-skills__newsletter-monetization-planner
+  skills/marketing/conversion/aaron-he-zhu__aaron-marketing-skills__conversion-signal-qa
+  skills/marketing/conversion/aaron-he-zhu__aaron-marketing-skills__landing-experience-checker
+  skills/marketing/conversion/aaron-he-zhu__aaron-marketing-skills__landing-optimizer
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__message-house-builder
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__message-system-architect
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-baseline-mapper
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-cascade-planner
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-drift-monitor
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-enablement-kit
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-quality-auditor
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-registry
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__narrative-resonance-monitor
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__offer-claims-registry
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__proof-point-packager
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__story-bank-builder
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__strategic-narrative-designer
+  skills/marketing/copywriting/aaron-he-zhu__aaron-marketing-skills__voice-dossier-builder
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__deliverability-qa
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__dynamic-content-personalizer
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__email-creative-builder
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__email-quality-auditor
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__email-render-builder
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__email-sequence-designer
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__inbox-placement-monitor
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__list-growth-designer
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__list-hygiene-monitor
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__list-segment-builder
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__preference-frequency-manager
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__reactivation-specialist
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__send-experiment-designer
+  skills/marketing/email/aaron-he-zhu__aaron-marketing-skills__subject-line-lab
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__community-launch-runner
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__early-access-designer
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__launch-asset-packager
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__launch-day-conductor
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__launch-monitor
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__momentum-planner
+  skills/marketing/growth/aaron-he-zhu__aaron-marketing-skills__participation-warmup-planner
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__advocacy-program-designer
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__brief-generator
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__campaign-planner
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__competitor-tracker
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__creator-content-auditor
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__creator-registry
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__fit-scorer
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__influencer-discovery
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__outreach-manager
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__performance-analyzer
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__press-media-relations
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__report-generator
+  skills/marketing/influencer-pr/aaron-he-zhu__aaron-marketing-skills__roi-calculator
+  skills/marketing/link-building/aaron-he-zhu__aaron-marketing-skills__domain-authority-auditor
+  skills/marketing/link-building/aaron-he-zhu__aaron-marketing-skills__offsite-signal-analyzer
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__audience-belief-mapper
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__audience-mapper
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__category-narrative-mapper
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__competitor-analysis
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__message-test-designer
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__share-of-voice-tracker
+  skills/marketing/research/aaron-he-zhu__aaron-marketing-skills__trend-spotter
+  skills/marketing/seo-content/aaron-he-zhu__aaron-marketing-skills__content-quality-auditor
+  skills/marketing/seo-keywords/aaron-he-zhu__aaron-marketing-skills__content-gap-analysis
+  skills/marketing/seo-keywords/aaron-he-zhu__aaron-marketing-skills__keyword-research
+  skills/marketing/seo-keywords/aaron-he-zhu__aaron-marketing-skills__rank-tracker
+  skills/marketing/seo-keywords/aaron-he-zhu__aaron-marketing-skills__serp-analysis
+  skills/marketing/seo-technical/aaron-he-zhu__aaron-marketing-skills__on-page-seo-checker
+  skills/marketing/seo-technical/aaron-he-zhu__aaron-marketing-skills__serp-markup-builder
+  skills/marketing/seo-technical/aaron-he-zhu__aaron-marketing-skills__site-structure-optimizer
+  skills/marketing/seo-technical/aaron-he-zhu__aaron-marketing-skills__technical-seo-checker
+  skills/marketing/seo/aaron-he-zhu__aaron-marketing-skills__entity-registry
+  skills/marketing/seo/aaron-he-zhu__aaron-marketing-skills__page-play-builder
+  skills/marketing/seo/aaron-he-zhu__aaron-marketing-skills__performance-monitor
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__channel-portfolio-planner
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__channel-registry
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__crisis-response-planner
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__engagement-inbox-manager
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__platform-norm-profiler
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__short-video-scripter
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__social-calendar-builder
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__social-creative-builder
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__social-measurement-loop
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__social-pulse-monitor
+  skills/marketing/social-media/aaron-he-zhu__aaron-marketing-skills__social-quality-auditor
+  skills/product/discovery/aaron-he-zhu__aaron-marketing-skills__launch-feedback-synthesizer
+  skills/product/metrics/aaron-he-zhu__aaron-marketing-skills__launch-retro-analyzer
+  skills/product/roadmap-delivery/aaron-he-zhu__aaron-marketing-skills__launch-readiness-auditor
+  skills/product/roadmap-delivery/aaron-he-zhu__aaron-marketing-skills__launch-registry
+  skills/product/roadmap-delivery/aaron-he-zhu__aaron-marketing-skills__launch-tier-planner
+  skills/product/roadmap-delivery/aaron-he-zhu__aaron-marketing-skills__launch-window-planner
+  skills/product/strategy/aaron-he-zhu__aaron-marketing-skills__positioning-mapper
+  skills/product/strategy/aaron-he-zhu__aaron-marketing-skills__positioning-truth-tracer
+  skills/product/strategy/aaron-he-zhu__aaron-marketing-skills__pricing-packaging-planner
+  skills/sales/deals/aaron-he-zhu__aaron-marketing-skills__sales-enablement-kit
+  skills/sales/prospecting/aaron-he-zhu__aaron-marketing-skills__cold-outbound-sequencer
+  skills/sales/prospecting/aaron-he-zhu__aaron-marketing-skills__social-selling-planner
+
+========================================================================
+Apache-2.0 text 1
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to the Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS

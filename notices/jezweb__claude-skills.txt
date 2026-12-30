@@ -1,0 +1,99 @@
+Third-party notices for jezweb/claude-skills
+
+Source: https://github.com/jezweb/claude-skills at commit 1260fa7439b36b18dbf16648ccc7fb44783f6c23
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/jezweb/claude-skills/blob/1260fa7439b36b18dbf16648ccc7fb44783f6c23/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Jeremy Dawes (Jezweb)
+
+Applies to:
+  skills/ai-agents/coding-assistants/jezweb__claude-skills__nemoclaw-setup
+  skills/ai-agents/mcp/jezweb__claude-skills__mcp-builder
+  skills/automation/workflow-tools/jezweb__claude-skills__google-apps-script
+  skills/backend/calls-messaging/jezweb__claude-skills__elevenlabs-agents
+  skills/backend/cms-platforms/jezweb__claude-skills__wordpress-content
+  skills/backend/cms-platforms/jezweb__claude-skills__wordpress-elementor
+  skills/backend/cms-platforms/jezweb__claude-skills__wordpress-setup
+  skills/backend/payments/jezweb__claude-skills__stripe-payments
+  skills/business/hr-recruiting/jezweb__claude-skills__resume-cover-letter
+  skills/business/meetings-communication/jezweb__claude-skills__team-update
+  skills/business/strategy-consulting/jezweb__claude-skills__strategy-document
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__cloudflare-api
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__cloudflare-worker-builder
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__d1-drizzle-schema
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__d1-migration
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__hono-api-scaffolder
+  skills/cloud/cloudflare-edge/jezweb__claude-skills__vite-flare-starter
+  skills/commerce/shopify/jezweb__claude-skills__shopify-content
+  skills/commerce/shopify/jezweb__claude-skills__shopify-products
+  skills/commerce/shopify/jezweb__claude-skills__shopify-setup
+  skills/data/sql-databases/jezweb__claude-skills__db-seed
+  skills/design/design-systems/jezweb__claude-skills__color-palette
+  skills/design/design-systems/jezweb__claude-skills__design-system
+  skills/design/graphics/jezweb__claude-skills__favicon-gen
+  skills/design/graphics/jezweb__claude-skills__icon-set-generator
+  skills/design/graphics/jezweb__claude-skills__image-processing
+  skills/design/ui-review/jezweb__claude-skills__design-review
+  skills/design/ux-research/jezweb__claude-skills__onboarding-ux
+  skills/design/ux-research/jezweb__claude-skills__ux-audit
+  skills/design/ux-research/jezweb__claude-skills__ux-compare
+  skills/design/ux-research/jezweb__claude-skills__ux-extract
+  skills/engineering/documentation/jezweb__claude-skills__app-docs
+  skills/engineering/documentation/jezweb__claude-skills__project-docs
+  skills/engineering/git/jezweb__claude-skills__git-workflow
+  skills/engineering/git/jezweb__claude-skills__github-release
+  skills/engineering/repositories/jezweb__claude-skills__fork-discipline
+  skills/engineering/repositories/jezweb__claude-skills__project-health
+  skills/engineering/testing/jezweb__claude-skills__vitest
+  skills/frontend/component-libraries/jezweb__claude-skills__shadcn-ui
+  skills/frontend/css/jezweb__claude-skills__responsiveness-check
+  skills/frontend/css/jezweb__claude-skills__tailwind-theme-builder
+  skills/frontend/landing-pages/jezweb__claude-skills__design-loop
+  skills/frontend/landing-pages/jezweb__claude-skills__landing-page
+  skills/frontend/react/jezweb__claude-skills__react-patterns
+  skills/frontend/react/jezweb__claude-skills__tanstack-start
+  skills/generative-media/image/jezweb__claude-skills__ai-image-generator
+  skills/marketing/conversion/jezweb__claude-skills__product-showcase
+  skills/marketing/local-seo/jezweb__claude-skills__seo-local-business
+  skills/marketing/social-media/jezweb__claude-skills__social-media-posts
+  skills/mobile-desktop/react-native/jezweb__claude-skills__react-native
+  skills/office/google-workspace/jezweb__claude-skills__google-chat-messages
+  skills/office/google-workspace/jezweb__claude-skills__gws-install
+  skills/office/google-workspace/jezweb__claude-skills__gws-setup
+  skills/office/google-workspace/jezweb__claude-skills__parcel-tracking
+  skills/product/roadmap-delivery/jezweb__claude-skills__roadmap
+  skills/sales/deals/jezweb__claude-skills__proposal-writer
+  skills/science/research-methods/jezweb__claude-skills__deep-research
+  skills/writing/editing/jezweb__claude-skills__aussie-business-english
+  skills/writing/editing/jezweb__claude-skills__award-application
+  skills/writing/editing/jezweb__claude-skills__nz-business-english
+  skills/writing/editing/jezweb__claude-skills__uk-business-english
+  skills/writing/editing/jezweb__claude-skills__us-business-english
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

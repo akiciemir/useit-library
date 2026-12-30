@@ -1,0 +1,240 @@
+Third-party notices for ruvnet/ruflo
+
+Source: https://github.com/ruvnet/ruflo at commit 497369ce8b090225285708bc6aaa2e2f89926465
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/ruvnet/ruflo/blob/497369ce8b090225285708bc6aaa2e2f89926465/LICENSE
+Text: MIT text 1
+Copyright (c) 2024-2026 ruvnet
+
+Applies to:
+  skills/ai-agents/autonomous-loops/ruvnet__ruflo__autopilot-loop
+  skills/ai-agents/autonomous-loops/ruvnet__ruflo__autopilot-predict
+  skills/ai-agents/autonomous-loops/ruvnet__ruflo__loop-worker
+  skills/ai-agents/coding-assistants/ruvnet__ruflo__hooks-automation
+  skills/ai-agents/guardrails/ruvnet__ruflo__safety-scan
+  skills/ai-agents/llm-apps/ruvnet__ruflo__chat-format
+  skills/ai-agents/llm-apps/ruvnet__ruflo__llm-config
+  skills/ai-agents/mcp/ruvnet__ruflo__v3-mcp-optimization
+  skills/ai-agents/memory-context/ruvnet__ruflo__agent-memory-coordinator
+  skills/ai-agents/memory-context/ruvnet__ruflo__agent-swarm-memory-manager
+  skills/ai-agents/memory-context/ruvnet__ruflo__agent-v3-memory-specialist
+  skills/ai-agents/memory-context/ruvnet__ruflo__agentdb-advanced-features
+  skills/ai-agents/memory-context/ruvnet__ruflo__agentdb-memory-patterns
+  skills/ai-agents/memory-context/ruvnet__ruflo__agentdb-query
+  skills/ai-agents/memory-context/ruvnet__ruflo__memory-bridge
+  skills/ai-agents/memory-context/ruvnet__ruflo__memory-management
+  skills/ai-agents/memory-context/ruvnet__ruflo__reasoningbank-intelligence
+  skills/ai-agents/memory-context/ruvnet__ruflo__reasoningbank-with-agentdb
+  skills/ai-agents/memory-context/ruvnet__ruflo__rvf-manage
+  skills/ai-agents/memory-context/ruvnet__ruflo__v3-memory-unification
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-adaptive-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-agent
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-automation-smart-agent
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-byzantine-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-collective-intelligence-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-consensus-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-coordination
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-coordinator-swarm-init
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-gossip-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-hierarchical-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-mesh-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-orchestrator-task
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-queen-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-quorum-manager
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-raft-manager
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-resource-allocator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-sparc-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-swarm
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-swarm-issue
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-sync-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-topology-optimizer
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-v3-queen-coordinator
+  skills/ai-agents/orchestration/ruvnet__ruflo__agent-worker-specialist
+  skills/ai-agents/orchestration/ruvnet__ruflo__daa-agent
+  skills/ai-agents/orchestration/ruvnet__ruflo__flow-nexus-swarm
+  skills/ai-agents/orchestration/ruvnet__ruflo__hive-mind
+  skills/ai-agents/orchestration/ruvnet__ruflo__hive-mind-advanced
+    Credit: Claude Flow Team
+  skills/ai-agents/orchestration/ruvnet__ruflo__intelligence-route
+  skills/ai-agents/orchestration/ruvnet__ruflo__stream-chain
+  skills/ai-agents/orchestration/ruvnet__ruflo__swarm-advanced
+    Credit: Claude Flow Team
+  skills/ai-agents/orchestration/ruvnet__ruflo__swarm-init
+  skills/ai-agents/orchestration/ruvnet__ruflo__swarm-orchestration
+  skills/ai-agents/orchestration/ruvnet__ruflo__v3-deep-integration
+  skills/ai-agents/orchestration/ruvnet__ruflo__v3-swarm-coordination
+  skills/ai-agents/orchestration/ruvnet__ruflo__wasm-agent
+  skills/ai-agents/orchestration/ruvnet__ruflo__worker-integration
+    Credit: agentic-flow
+  skills/ai-agents/prompt-engineering/ruvnet__ruflo__cognitive-pattern
+  skills/ai-agents/rag-search/ruvnet__ruflo__agentdb-vector-search
+  skills/ai-agents/rag-search/ruvnet__ruflo__embeddings
+  skills/ai-agents/rag-search/ruvnet__ruflo__memory-search
+  skills/ai-agents/rag-search/ruvnet__ruflo__vector-search
+  skills/ai-agents/session-handoff/ruvnet__ruflo__horizon-track
+  skills/ai-agents/session-handoff/ruvnet__ruflo__session-persist
+  skills/ai-agents/skill-authoring/ruvnet__ruflo__create-plugin
+  skills/ai-agents/skill-authoring/ruvnet__ruflo__skill-builder
+  skills/ai-agents/skill-authoring/ruvnet__ruflo__validate-plugin
+  skills/ai-agents/skill-discovery/ruvnet__ruflo__discover-plugins
+  skills/ai-agents/skill-discovery/ruvnet__ruflo__wasm-gallery
+  skills/ai-agents/token-cost/ruvnet__ruflo__cost-optimize
+  skills/ai-agents/workflow-packs/ruvnet__ruflo__init-project
+  skills/ai-agents/workflow-packs/ruvnet__ruflo__ruflo
+  skills/ai-agents/workflow-packs/ruvnet__ruflo__ruflo-doctor
+  skills/automation/web-scraping/ruvnet__ruflo__browser-scrape
+  skills/automation/workflow-tools/ruvnet__ruflo__agent-workflow
+  skills/automation/workflow-tools/ruvnet__ruflo__agent-workflow-automation
+  skills/automation/workflow-tools/ruvnet__ruflo__cron-schedule
+  skills/automation/workflow-tools/ruvnet__ruflo__workflow-automation
+  skills/automation/workflow-tools/ruvnet__ruflo__workflow-create
+  skills/automation/workflow-tools/ruvnet__ruflo__workflow-run
+  skills/backend/api-design/ruvnet__ruflo__agent-dev-backend-api
+  skills/backend/api-design/ruvnet__ruflo__agent-docs-api-openapi
+  skills/backend/auth/ruvnet__ruflo__agent-authentication
+  skills/backend/payments/ruvnet__ruflo__agent-agentic-payments
+  skills/backend/payments/ruvnet__ruflo__agent-payments
+  skills/backend/realtime-messaging/ruvnet__ruflo__agent-crdt-synchronizer
+  skills/cloud/other-providers/ruvnet__ruflo__flow-nexus-platform
+    Credit: Flow Nexus
+  skills/data/analytics/ruvnet__ruflo__agent-pagerank-analyzer
+  skills/devops/ci-cd/ruvnet__ruflo__agent-ops-cicd-github
+  skills/devops/ci-cd/ruvnet__ruflo__agent-release-manager
+  skills/devops/ci-cd/ruvnet__ruflo__agent-release-swarm
+  skills/devops/ci-cd/ruvnet__ruflo__github-release-management
+    Credit: Claude Flow Team
+  skills/devops/ci-cd/ruvnet__ruflo__github-workflow-automation
+  skills/devops/containers/ruvnet__ruflo__agent-sandbox
+  skills/devops/networking-systems/ruvnet__ruflo__agent-load-balancer
+  skills/devops/observability/ruvnet__ruflo__agent-performance-monitor
+  skills/devops/observability/ruvnet__ruflo__monitor-stream
+  skills/engineering/architecture/ruvnet__ruflo__adr-create
+  skills/engineering/architecture/ruvnet__ruflo__adr-index
+  skills/engineering/architecture/ruvnet__ruflo__agent-arch-system-design
+  skills/engineering/architecture/ruvnet__ruflo__agent-architecture
+  skills/engineering/architecture/ruvnet__ruflo__agent-v3-integration-architect
+  skills/engineering/architecture/ruvnet__ruflo__ddd-aggregate
+  skills/engineering/architecture/ruvnet__ruflo__ddd-context
+  skills/engineering/architecture/ruvnet__ruflo__ddd-validate
+  skills/engineering/architecture/ruvnet__ruflo__v3-ddd-architecture
+  skills/engineering/code-review/ruvnet__ruflo__adr-review
+  skills/engineering/code-review/ruvnet__ruflo__agent-analyze-code-quality
+  skills/engineering/code-review/ruvnet__ruflo__agent-code-analyzer
+  skills/engineering/code-review/ruvnet__ruflo__agent-code-review-swarm
+  skills/engineering/code-review/ruvnet__ruflo__agent-reviewer
+  skills/engineering/code-review/ruvnet__ruflo__diff-analyze
+  skills/engineering/code-review/ruvnet__ruflo__github-code-review
+    Credit: Claude Code Flow
+  skills/engineering/codebase-understanding/ruvnet__ruflo__agent-scout-explorer
+  skills/engineering/documentation/ruvnet__ruflo__api-docs
+  skills/engineering/documentation/ruvnet__ruflo__doc-gen
+  skills/engineering/e2e-testing/ruvnet__ruflo__browser-test
+  skills/engineering/git/ruvnet__ruflo__agent-github-modes
+  skills/engineering/git/ruvnet__ruflo__agent-github-pr-manager
+  skills/engineering/git/ruvnet__ruflo__agent-pr-manager
+  skills/engineering/git/ruvnet__ruflo__agent-swarm-pr
+  skills/engineering/git/ruvnet__ruflo__agentic-jujutsu
+  skills/engineering/git/ruvnet__ruflo__git-workflow
+  skills/engineering/git/ruvnet__ruflo__github-automation
+  skills/engineering/implementation/ruvnet__ruflo__agent-base-template-generator
+  skills/engineering/implementation/ruvnet__ruflo__agent-coder
+  skills/engineering/implementation/ruvnet__ruflo__agent-implementer-sparc-coder
+  skills/engineering/implementation/ruvnet__ruflo__pair-programming
+  skills/engineering/implementation/ruvnet__ruflo__v3-cli-modernization
+  skills/engineering/implementation/ruvnet__ruflo__v3-core-implementation
+  skills/engineering/migration/ruvnet__ruflo__agent-migration-plan
+  skills/engineering/performance/ruvnet__ruflo__agent-benchmark-suite
+  skills/engineering/performance/ruvnet__ruflo__agent-performance-analyzer
+  skills/engineering/performance/ruvnet__ruflo__agent-performance-benchmarker
+  skills/engineering/performance/ruvnet__ruflo__agent-performance-optimizer
+  skills/engineering/performance/ruvnet__ruflo__agent-v3-performance-engineer
+  skills/engineering/performance/ruvnet__ruflo__agentdb-performance-optimization
+  skills/engineering/performance/ruvnet__ruflo__performance-analysis
+    Credit: Claude Flow Team
+  skills/engineering/performance/ruvnet__ruflo__v3-performance-optimization
+  skills/engineering/performance/ruvnet__ruflo__worker-benchmarks
+    Credit: agentic-flow
+  skills/engineering/planning/ruvnet__ruflo__agent-code-goal-planner
+  skills/engineering/planning/ruvnet__ruflo__agent-goal-planner
+  skills/engineering/planning/ruvnet__ruflo__agent-planner
+  skills/engineering/planning/ruvnet__ruflo__agent-pseudocode
+  skills/engineering/planning/ruvnet__ruflo__agent-specification
+  skills/engineering/planning/ruvnet__ruflo__goal-plan
+  skills/engineering/planning/ruvnet__ruflo__sparc-methodology
+  skills/engineering/refactoring/ruvnet__ruflo__agent-refinement
+  skills/engineering/repositories/ruvnet__ruflo__agent-multi-repo-swarm
+  skills/engineering/repositories/ruvnet__ruflo__agent-repo-architect
+  skills/engineering/repositories/ruvnet__ruflo__github-multi-repo
+    Credit: Claude Flow Team
+  skills/engineering/tdd/ruvnet__ruflo__agent-tdd-london-swarm
+  skills/engineering/tdd/ruvnet__ruflo__tdd-workflow
+  skills/engineering/testing/ruvnet__ruflo__agent-production-validator
+  skills/engineering/testing/ruvnet__ruflo__agent-test-long-runner
+  skills/engineering/testing/ruvnet__ruflo__agent-tester
+  skills/engineering/testing/ruvnet__ruflo__test-gaps
+  skills/finance/quant/ruvnet__ruflo__agent-trading-predictor
+  skills/finance/quant/ruvnet__ruflo__trader-backtest
+  skills/finance/quant/ruvnet__ruflo__trader-train
+  skills/finance/trading/ruvnet__ruflo__market-pattern
+  skills/finance/trading/ruvnet__ruflo__trader-portfolio
+  skills/finance/trading/ruvnet__ruflo__trader-regime
+  skills/finance/trading/ruvnet__ruflo__trader-signal
+  skills/hardware/embedded-iot/ruvnet__ruflo__iot-firmware
+  skills/hardware/embedded-iot/ruvnet__ruflo__iot-fleet
+  skills/hardware/embedded-iot/ruvnet__ruflo__iot-register
+  skills/machine-learning/classical/ruvnet__ruflo__agent-data-ml-model
+  skills/machine-learning/training/ruvnet__ruflo__agent-neural-network
+  skills/machine-learning/training/ruvnet__ruflo__agent-safla-neural
+  skills/machine-learning/training/ruvnet__ruflo__agent-sona-learning-optimizer
+  skills/machine-learning/training/ruvnet__ruflo__agentdb-learning-plugins
+  skills/machine-learning/training/ruvnet__ruflo__flow-nexus-neural
+  skills/machine-learning/training/ruvnet__ruflo__neural-train
+  skills/machine-learning/training/ruvnet__ruflo__neural-training
+  skills/mobile-desktop/app-stores/ruvnet__ruflo__agent-app-store
+  skills/mobile-desktop/react-native/ruvnet__ruflo__agent-spec-mobile-react-native
+  skills/other/general/ruvnet__ruflo__agent-challenges
+  skills/other/general/ruvnet__ruflo__agent-user-tools
+  skills/product/project-management/ruvnet__ruflo__agent-issue-tracker
+  skills/product/project-management/ruvnet__ruflo__agent-project-board-sync
+  skills/product/project-management/ruvnet__ruflo__github-project-management
+    Credit: Claude Code
+  skills/science/physics-math/ruvnet__ruflo__agent-matrix-optimizer
+  skills/science/research-methods/ruvnet__ruflo__agent-researcher
+  skills/science/research-methods/ruvnet__ruflo__deep-research
+  skills/science/research-methods/ruvnet__ruflo__research-synthesize
+  skills/security/application/ruvnet__ruflo__agent-security-manager
+  skills/security/application/ruvnet__ruflo__agent-v3-security-architect
+  skills/security/application/ruvnet__ruflo__pii-detect
+  skills/security/application/ruvnet__ruflo__security-audit
+  skills/security/application/ruvnet__ruflo__security-scan
+  skills/security/application/ruvnet__ruflo__v3-security-overhaul
+  skills/security/cloud-identity/ruvnet__ruflo__claims
+  skills/security/supply-chain/ruvnet__ruflo__dependency-check
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,69 @@
+Third-party notices for codewithmukesh/dotnet-agent-kit
+
+Source: https://github.com/codewithmukesh/dotnet-agent-kit at commit 8a45240877e59bba6420a6d03992f5893d52ccfd
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/codewithmukesh/dotnet-agent-kit/blob/8a45240877e59bba6420a6d03992f5893d52ccfd/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Mukesh Murugan
+
+Applies to:
+  skills/ai-agents/memory-context/codewithmukesh__dotnet-agent-kit__instinct-system
+  skills/ai-agents/session-handoff/codewithmukesh__dotnet-agent-kit__wrap-up
+  skills/backend/auth/codewithmukesh__dotnet-agent-kit__authentication
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__aspire
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__caching
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__configuration
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__dependency-injection
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__error-handling
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__minimal-api
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__openapi
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__resilience
+  skills/backend/dotnet-web/codewithmukesh__dotnet-agent-kit__scaffold
+  skills/backend/realtime-messaging/codewithmukesh__dotnet-agent-kit__messaging
+  skills/data/sql-databases/codewithmukesh__dotnet-agent-kit__ef-core
+  skills/devops/ci-cd/codewithmukesh__dotnet-agent-kit__ci-cd
+  skills/devops/containers/codewithmukesh__dotnet-agent-kit__docker
+  skills/devops/observability/codewithmukesh__dotnet-agent-kit__logging
+  skills/devops/observability/codewithmukesh__dotnet-agent-kit__opentelemetry
+  skills/engineering/architecture/codewithmukesh__dotnet-agent-kit__architecture-advisor
+  skills/engineering/code-review/codewithmukesh__dotnet-agent-kit__code-review
+  skills/engineering/migration/codewithmukesh__dotnet-agent-kit__migrate
+  skills/engineering/planning/codewithmukesh__dotnet-agent-kit__spec
+  skills/engineering/refactoring/codewithmukesh__dotnet-agent-kit__de-sloppify
+  skills/engineering/tdd/codewithmukesh__dotnet-agent-kit__tdd
+  skills/engineering/testing/codewithmukesh__dotnet-agent-kit__testing
+  skills/engineering/verification/codewithmukesh__dotnet-agent-kit__verify
+  skills/languages/csharp/codewithmukesh__dotnet-agent-kit__build-fix
+  skills/languages/csharp/codewithmukesh__dotnet-agent-kit__console-cli
+  skills/languages/csharp/codewithmukesh__dotnet-agent-kit__dotnet-init
+  skills/languages/csharp/codewithmukesh__dotnet-agent-kit__modern-csharp
+  skills/languages/csharp/codewithmukesh__dotnet-agent-kit__native-aot
+  skills/mobile-desktop/desktop/codewithmukesh__dotnet-agent-kit__desktop-mvvm
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

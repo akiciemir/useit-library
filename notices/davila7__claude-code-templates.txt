@@ -1,0 +1,116 @@
+Third-party notices for davila7/claude-code-templates
+
+Source: https://github.com/davila7/claude-code-templates at commit 1c7e268428bedd77ebac16662747a78780ea95f3
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Daniel (San) Ávila
+
+Applies to:
+  skills/ai-agents/agent-frameworks/davila7__claude-code-templates__ai-agents-architect
+  skills/ai-agents/coding-assistants/davila7__claude-code-templates__claude-code-guide
+  skills/ai-agents/mcp/davila7__claude-code-templates__context7-auto-research
+  skills/ai-agents/memory-context/davila7__claude-code-templates__agent-memory-systems
+  skills/ai-agents/memory-context/davila7__claude-code-templates__conversation-memory
+  skills/ai-agents/prompt-engineering/davila7__claude-code-templates__prompt-engineer
+  skills/ai-agents/prompt-engineering/davila7__claude-code-templates__senior-prompt-engineer
+  skills/automation/browser/davila7__claude-code-templates__browser-automation
+  skills/backend/api-design/davila7__claude-code-templates__api-integration-specialist
+  skills/backend/api-design/davila7__claude-code-templates__senior-backend
+  skills/business/executive-advisory/davila7__claude-code-templates__ceo-advisor
+  skills/cloud/other-providers/davila7__claude-code-templates__modal
+  skills/data/analytics/davila7__claude-code-templates__google-analytics
+  skills/data/engineering/davila7__claude-code-templates__senior-data-engineer
+  skills/data/science/davila7__claude-code-templates__exploratory-data-analysis
+  skills/data/science/davila7__claude-code-templates__senior-data-scientist
+  skills/data/science/davila7__claude-code-templates__statistical-analysis
+  skills/data/visualization/davila7__claude-code-templates__matplotlib
+  skills/data/visualization/davila7__claude-code-templates__plotly
+  skills/data/visualization/davila7__claude-code-templates__scientific-visualization
+  skills/design/design-systems/davila7__claude-code-templates__ui-design-system
+  skills/design/diagrams/davila7__claude-code-templates__draw-io
+  skills/design/diagrams/davila7__claude-code-templates__excalidraw
+  skills/design/diagrams/davila7__claude-code-templates__mermaid-diagram-specialist
+  skills/design/diagrams/davila7__claude-code-templates__mermaid-diagrams
+  skills/design/diagrams/davila7__claude-code-templates__scientific-schematics
+  skills/design/ui-design/davila7__claude-code-templates__mobile-design
+  skills/design/ui-design/davila7__claude-code-templates__ui-ux-pro-max
+  skills/design/ux-research/davila7__claude-code-templates__ux-researcher-designer
+  skills/devops/ci-cd/davila7__claude-code-templates__senior-devops
+  skills/devops/containers/davila7__claude-code-templates__docker-expert
+  skills/devops/infrastructure-as-code/davila7__claude-code-templates__devops-iac-engineer
+  skills/engineering/architecture/davila7__claude-code-templates__senior-architect
+  skills/engineering/code-review/davila7__claude-code-templates__code-reviewer
+  skills/engineering/implementation/davila7__claude-code-templates__senior-fullstack
+  skills/engineering/refactoring/davila7__claude-code-templates__clean-code
+  skills/engineering/testing/davila7__claude-code-templates__senior-qa
+  skills/frontend/component-libraries/davila7__claude-code-templates__mui
+  skills/frontend/react/davila7__claude-code-templates__frontend-dev-guidelines
+  skills/frontend/react/davila7__claude-code-templates__senior-frontend
+  skills/games/web-other-engines/davila7__claude-code-templates__game-development
+  skills/generative-media/image/davila7__claude-code-templates__generate-image
+  skills/generative-media/transcripts/davila7__claude-code-templates__video-downloader
+  skills/machine-learning/classical/davila7__claude-code-templates__scikit-learn
+  skills/machine-learning/computer-vision/davila7__claude-code-templates__senior-computer-vision
+  skills/machine-learning/mlops/davila7__claude-code-templates__senior-ml-engineer
+  skills/marketing/content/davila7__claude-code-templates__content-creator
+  skills/marketing/copywriting/davila7__claude-code-templates__copywriting
+  skills/marketing/growth/davila7__claude-code-templates__marketing-ideas
+  skills/marketing/research/davila7__claude-code-templates__market-research-reports
+  skills/marketing/seo/davila7__claude-code-templates__seo-optimizer
+  skills/motion/remotion/davila7__claude-code-templates__remotion
+    Credit: remotion-dev
+  skills/motion/web-animation/davila7__claude-code-templates__scroll-experience
+  skills/office/pdf/davila7__claude-code-templates__pdf-processing-pro
+  skills/office/presentations/davila7__claude-code-templates__scientific-slides
+  skills/office/spreadsheets/davila7__claude-code-templates__excel-analysis
+  skills/product/project-management/davila7__claude-code-templates__jira
+  skills/product/requirements/davila7__claude-code-templates__agile-product-owner
+  skills/product/strategy/davila7__claude-code-templates__marketing-strategy-pmm
+  skills/science/medicine/davila7__claude-code-templates__clinical-reports
+  skills/science/quality-regulatory/davila7__claude-code-templates__quality-documentation-manager
+  skills/science/research-methods/davila7__claude-code-templates__citation-management
+  skills/science/research-methods/davila7__claude-code-templates__literature-review
+  skills/science/research-methods/davila7__claude-code-templates__pubmed-database
+  skills/science/research-methods/davila7__claude-code-templates__scientific-brainstorming
+  skills/science/research-methods/davila7__claude-code-templates__scientific-critical-thinking
+  skills/security/application/davila7__claude-code-templates__senior-security
+  skills/security/compliance/davila7__claude-code-templates__security-compliance
+  skills/three-d/web-3d/davila7__claude-code-templates__3d-web-experience
+  skills/writing/academic/davila7__claude-code-templates__scientific-writing
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) Microsoft Corporation.
+
+Applies to:
+  skills/office/documents/davila7__claude-code-templates__markitdown
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,104 @@
+Third-party notices for jeffallan/claude-skills
+
+Source: https://github.com/jeffallan/claude-skills at commit 2a775921812cc1621a104c29adc2a72d0d243b9d
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/jeffallan/claude-skills/blob/2a775921812cc1621a104c29adc2a72d0d243b9d/plugin/LICENSE
+Text: MIT text 1
+Copyright (c) 2025
+
+Applies to:
+  skills/ai-agents/mcp/jeffallan__claude-skills__mcp-developer
+  skills/ai-agents/prompt-engineering/jeffallan__claude-skills__prompt-engineer
+  skills/ai-agents/rag-search/jeffallan__claude-skills__rag-architect
+  skills/backend/api-design/jeffallan__claude-skills__api-designer
+  skills/backend/cms-platforms/jeffallan__claude-skills__wordpress-pro
+  skills/backend/dotnet-web/jeffallan__claude-skills__dotnet-core-expert
+  skills/backend/graphql-grpc/jeffallan__claude-skills__graphql-architect
+  skills/backend/java-spring/jeffallan__claude-skills__java-architect
+  skills/backend/java-spring/jeffallan__claude-skills__spring-boot-engineer
+  skills/backend/node/jeffallan__claude-skills__nestjs-expert
+  skills/backend/other-frameworks/jeffallan__claude-skills__rails-expert
+  skills/backend/php-web/jeffallan__claude-skills__laravel-specialist
+  skills/backend/python-web/jeffallan__claude-skills__django-expert
+  skills/backend/python-web/jeffallan__claude-skills__django-storages-s3
+  skills/backend/python-web/jeffallan__claude-skills__fastapi-expert
+  skills/backend/realtime-messaging/jeffallan__claude-skills__websocket-engineer
+  skills/business/strategy-consulting/jeffallan__claude-skills__the-fool
+  skills/cloud/other-providers/jeffallan__claude-skills__cloud-architect
+  skills/commerce/shopify/jeffallan__claude-skills__shopify-expert
+  skills/data/engineering/jeffallan__claude-skills__spark-engineer
+  skills/data/science/jeffallan__claude-skills__pandas-pro
+  skills/data/sql-databases/jeffallan__claude-skills__database-optimizer
+  skills/data/sql-databases/jeffallan__claude-skills__postgres-pro
+  skills/data/sql-databases/jeffallan__claude-skills__sql-pro
+  skills/devops/ci-cd/jeffallan__claude-skills__devops-engineer
+  skills/devops/infrastructure-as-code/jeffallan__claude-skills__terraform-engineer
+  skills/devops/kubernetes/jeffallan__claude-skills__kubernetes-specialist
+  skills/devops/observability/jeffallan__claude-skills__monitoring-expert
+  skills/devops/reliability/jeffallan__claude-skills__chaos-engineer
+  skills/devops/reliability/jeffallan__claude-skills__sre-engineer
+  skills/engineering/architecture/jeffallan__claude-skills__architecture-designer
+  skills/engineering/architecture/jeffallan__claude-skills__microservices-architect
+  skills/engineering/code-review/jeffallan__claude-skills__code-reviewer
+  skills/engineering/debugging/jeffallan__claude-skills__debugging-wizard
+  skills/engineering/documentation/jeffallan__claude-skills__code-documenter
+  skills/engineering/e2e-testing/jeffallan__claude-skills__playwright-expert
+  skills/engineering/implementation/jeffallan__claude-skills__cli-developer
+  skills/engineering/migration/jeffallan__claude-skills__legacy-modernizer
+  skills/engineering/planning/jeffallan__claude-skills__feature-forge
+  skills/engineering/planning/jeffallan__claude-skills__spec-miner
+  skills/engineering/testing/jeffallan__claude-skills__test-master
+  skills/frontend/angular/jeffallan__claude-skills__angular-architect
+  skills/frontend/nextjs/jeffallan__claude-skills__nextjs-developer
+  skills/frontend/react/jeffallan__claude-skills__react-expert
+  skills/frontend/vue/jeffallan__claude-skills__vue-expert
+  skills/frontend/vue/jeffallan__claude-skills__vue-expert-js
+  skills/games/unity/jeffallan__claude-skills__game-developer
+  skills/hardware/embedded-iot/jeffallan__claude-skills__embedded-systems
+  skills/languages/c-cpp/jeffallan__claude-skills__cpp-pro
+  skills/languages/csharp/jeffallan__claude-skills__csharp-developer
+  skills/languages/go/jeffallan__claude-skills__golang-pro
+  skills/languages/java-kotlin/jeffallan__claude-skills__kotlin-specialist
+  skills/languages/php-ruby/jeffallan__claude-skills__php-pro
+  skills/languages/python/jeffallan__claude-skills__python-pro
+  skills/languages/rust/jeffallan__claude-skills__rust-engineer
+  skills/languages/typescript-javascript/jeffallan__claude-skills__javascript-pro
+  skills/languages/typescript-javascript/jeffallan__claude-skills__typescript-pro
+  skills/machine-learning/mlops/jeffallan__claude-skills__ml-pipeline
+  skills/machine-learning/training/jeffallan__claude-skills__fine-tuning-expert
+  skills/mobile-desktop/flutter/jeffallan__claude-skills__flutter-expert
+  skills/mobile-desktop/ios/jeffallan__claude-skills__swift-expert
+  skills/mobile-desktop/react-native/jeffallan__claude-skills__react-native-expert
+  skills/product/project-management/jeffallan__claude-skills__atlassian-mcp
+  skills/sales/salesforce/jeffallan__claude-skills__salesforce-developer
+  skills/security/application/jeffallan__claude-skills__fullstack-guardian
+  skills/security/application/jeffallan__claude-skills__secure-code-guardian
+  skills/security/application/jeffallan__claude-skills__security-reviewer
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,208 @@
+Third-party notices for scenario-labs/skills
+
+Source: https://github.com/scenario-labs/skills at commit 208936255772598e9e64f83a5f6873ea882c474f
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/scenario-labs/skills/blob/208936255772598e9e64f83a5f6873ea882c474f/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Scenario Inc.
+
+Applies to:
+  skills/ai-agents/guardrails/scenario-labs__skills__scenario-moderation
+  skills/automation/workflow-tools/scenario-labs__skills__scenario-workflow-authoring
+  skills/automation/workflow-tools/scenario-labs__skills__scenario-workflows
+  skills/data/analytics/scenario-labs__skills__scenario-admin-analytics
+  skills/design/branding/scenario-labs__skills__scenario-brand-kit
+  skills/design/visual-styles/scenario-labs__skills__scenario-inspiration
+  skills/games/art-audio/scenario-labs__skills__scenario-game-assets
+  skills/games/art-audio/scenario-labs__skills__scenario-side-view-game-kit
+  skills/games/art-audio/scenario-labs__skills__scenario-sprite-animation
+  skills/games/art-audio/scenario-labs__skills__scenario-textures
+  skills/games/godot/scenario-labs__skills__scenario-godot-2d
+  skills/games/godot/scenario-labs__skills__scenario-godot-3d-world
+  skills/games/godot/scenario-labs__skills__scenario-godot-animation
+  skills/games/godot/scenario-labs__skills__scenario-godot-architecture
+  skills/games/godot/scenario-labs__skills__scenario-godot-audio
+  skills/games/godot/scenario-labs__skills__scenario-godot-expert
+  skills/games/godot/scenario-labs__skills__scenario-godot-gameplay
+  skills/games/godot/scenario-labs__skills__scenario-godot-multiplayer
+  skills/games/godot/scenario-labs__skills__scenario-godot-performance-export
+  skills/games/godot/scenario-labs__skills__scenario-godot-pipeline-automation
+  skills/games/godot/scenario-labs__skills__scenario-godot-rendering-lighting
+  skills/games/godot/scenario-labs__skills__scenario-godot-shaders
+  skills/games/godot/scenario-labs__skills__scenario-godot-ui
+  skills/games/godot/scenario-labs__skills__scenario-godot-vfx
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-animation
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-architecture
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-assets
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-data
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-environment
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-expert
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-gameplay
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-luau
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-monetization
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-networking
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-performance
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-tooling
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-ui
+  skills/games/roblox/scenario-labs__skills__scenario-roblox-vfx-audio
+  skills/games/unity/scenario-labs__skills__scenario-unity-2d
+  skills/games/unity/scenario-labs__skills__scenario-unity-animation
+  skills/games/unity/scenario-labs__skills__scenario-unity-architecture
+  skills/games/unity/scenario-labs__skills__scenario-unity-expert
+  skills/games/unity/scenario-labs__skills__scenario-unity-gameplay
+  skills/games/unity/scenario-labs__skills__scenario-unity-mobile
+  skills/games/unity/scenario-labs__skills__scenario-unity-performance
+  skills/games/unity/scenario-labs__skills__scenario-unity-pipeline-automation
+  skills/games/unity/scenario-labs__skills__scenario-unity-rendering-lighting
+  skills/games/unity/scenario-labs__skills__scenario-unity-shaders
+  skills/games/unity/scenario-labs__skills__scenario-unity-ui
+  skills/games/unity/scenario-labs__skills__scenario-unity-vfx
+  skills/games/unity/scenario-labs__skills__scenario-unity-web
+  skills/games/unity/scenario-labs__skills__scenario-unity-world-building
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-animation
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-cinematics
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-expert
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-gameplay
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-lighting-rendering
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-materials
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-performance
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-pipeline-automation
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-vfx
+  skills/games/unreal/scenario-labs__skills__scenario-unreal-world-building
+  skills/generative-media/audio/scenario-labs__skills__scenario-ace-step
+  skills/generative-media/audio/scenario-labs__skills__scenario-audio
+  skills/generative-media/audio/scenario-labs__skills__scenario-elevenlabs
+  skills/generative-media/audio/scenario-labs__skills__scenario-minimax-music
+  skills/generative-media/audio/scenario-labs__skills__scenario-sonilo
+  skills/generative-media/image/scenario-labs__skills__scenario
+  skills/generative-media/image/scenario-labs__skills__scenario-asset-analysis
+  skills/generative-media/image/scenario-labs__skills__scenario-chatgpt-pet-create
+  skills/generative-media/image/scenario-labs__skills__scenario-chatgpt-pet-update
+  skills/generative-media/image/scenario-labs__skills__scenario-comic-creator
+  skills/generative-media/image/scenario-labs__skills__scenario-consistency
+  skills/generative-media/image/scenario-labs__skills__scenario-formats
+  skills/generative-media/image/scenario-labs__skills__scenario-gemini-image
+  skills/generative-media/image/scenario-labs__skills__scenario-gpt-image
+  skills/generative-media/image/scenario-labs__skills__scenario-grok-imagine-image
+  skills/generative-media/image/scenario-labs__skills__scenario-identity-library
+  skills/generative-media/image/scenario-labs__skills__scenario-ideogram
+  skills/generative-media/image/scenario-labs__skills__scenario-image
+  skills/generative-media/image/scenario-labs__skills__scenario-image-editing
+  skills/generative-media/image/scenario-labs__skills__scenario-luma-image
+  skills/generative-media/image/scenario-labs__skills__scenario-mai-image
+  skills/generative-media/image/scenario-labs__skills__scenario-model-comparison
+  skills/generative-media/image/scenario-labs__skills__scenario-multi-reference
+  skills/generative-media/image/scenario-labs__skills__scenario-orbit-views
+  skills/generative-media/image/scenario-labs__skills__scenario-product-shots
+  skills/generative-media/image/scenario-labs__skills__scenario-quality-gate
+  skills/generative-media/image/scenario-labs__skills__scenario-refine-loop
+  skills/generative-media/image/scenario-labs__skills__scenario-report
+  skills/generative-media/image/scenario-labs__skills__scenario-reve
+  skills/generative-media/image/scenario-labs__skills__scenario-seedream
+  skills/generative-media/image/scenario-labs__skills__scenario-skyboxes
+  skills/generative-media/image/scenario-labs__skills__scenario-storyboards
+  skills/generative-media/image/scenario-labs__skills__scenario-task-tracking
+  skills/generative-media/image/scenario-labs__skills__scenario-team-admin
+  skills/generative-media/image/scenario-labs__skills__scenario-thumbnails
+  skills/generative-media/video-production/scenario-labs__skills__scenario-ad-variants
+  skills/generative-media/video-production/scenario-labs__skills__scenario-blender-previs-storyboard
+  skills/generative-media/video-production/scenario-labs__skills__scenario-caption-studio
+  skills/generative-media/video-production/scenario-labs__skills__scenario-kinetic-film
+  skills/generative-media/video-production/scenario-labs__skills__scenario-kinetic-music-video
+  skills/generative-media/video-production/scenario-labs__skills__scenario-motion-loops
+  skills/generative-media/video-production/scenario-labs__skills__scenario-reel-recast
+  skills/generative-media/video-production/scenario-labs__skills__scenario-seedance-music-video
+  skills/generative-media/video-production/scenario-labs__skills__scenario-text-overlay
+  skills/generative-media/video-production/scenario-labs__skills__scenario-video-assembly
+  skills/generative-media/video-production/scenario-labs__skills__scenario-video-color-grade
+  skills/generative-media/video-production/scenario-labs__skills__scenario-video-editing
+  skills/generative-media/video/scenario-labs__skills__scenario-fan-cam
+  skills/generative-media/video/scenario-labs__skills__scenario-gemini-omni
+  skills/generative-media/video/scenario-labs__skills__scenario-grok-imagine-video
+  skills/generative-media/video/scenario-labs__skills__scenario-kling
+  skills/generative-media/video/scenario-labs__skills__scenario-luma-video
+  skills/generative-media/video/scenario-labs__skills__scenario-minimax-video
+  skills/generative-media/video/scenario-labs__skills__scenario-runway
+  skills/generative-media/video/scenario-labs__skills__scenario-seedance
+  skills/generative-media/video/scenario-labs__skills__scenario-seedance-drafts
+  skills/generative-media/video/scenario-labs__skills__scenario-seedance-storyboard
+  skills/generative-media/video/scenario-labs__skills__scenario-veo
+  skills/generative-media/video/scenario-labs__skills__scenario-video
+  skills/generative-media/video/scenario-labs__skills__scenario-vidu
+  skills/generative-media/video/scenario-labs__skills__scenario-wan
+  skills/machine-learning/training/scenario-labs__skills__scenario-model-training
+  skills/marketing/advertising/scenario-labs__skills__scenario-game-ua-ads
+  skills/marketing/advertising/scenario-labs__skills__scenario-playable-ads
+  skills/marketing/advertising/scenario-labs__skills__scenario-ugc
+  skills/marketing/advertising/scenario-labs__skills__scenario-video-ads
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-3d
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-3d-worlds
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-meshy
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-patina-retexture
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-rodin
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-sparc3d
+  skills/three-d/ai-3d/scenario-labs__skills__scenario-video-to-motion
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-2d-animation
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-animation
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-blockout
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-expert
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-export
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-geometry-nodes
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-grease-pencil
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-hair
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-hard-surface
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-lighting-rendering
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-retopology
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-rigging
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-sculpting
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-texturing-shading
+  skills/three-d/blender/scenario-labs__skills__scenario-blender-uv-baking
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-animation
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-deformation
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-expert
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-fx
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-groom
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-lighting-rendering
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-lookdev
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-modeling
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-pipeline-scripting
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-retopology-uv
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-maya-rigging
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-automation
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-character-creature
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-expert
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-hard-surface
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-paint-render
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-pose-print
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-retopology-export
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-sculpting
+  skills/three-d/modeling-tools/scenario-labs__skills__scenario-zbrush-stylized
+  skills/three-d/web-3d/scenario-labs__skills__scenario-walkable-room
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

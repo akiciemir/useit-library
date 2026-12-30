@@ -1,0 +1,91 @@
+Third-party notices for samber/developer-relations-skills
+
+Source: https://github.com/samber/developer-relations-skills at commit 2b1c9c90204bf3feafff44060962861984aa8a9a
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Samuel Berthe
+
+Applies to:
+  skills/education/developer-relations/samber__developer-relations-skills__build-in-public
+  skills/education/developer-relations/samber__developer-relations-skills__changelog-writing
+  skills/education/developer-relations/samber__developer-relations-skills__coding-agent-docs-optimization
+  skills/education/developer-relations/samber__developer-relations-skills__conference-cfp-submission
+  skills/education/developer-relations/samber__developer-relations-skills__developer-case-study
+  skills/education/developer-relations/samber__developer-relations-skills__developer-champions
+  skills/education/developer-relations/samber__developer-relations-skills__developer-community-health
+  skills/education/developer-relations/samber__developer-relations-skills__developer-community-launch
+  skills/education/developer-relations/samber__developer-relations-skills__developer-community-moderation
+  skills/education/developer-relations/samber__developer-relations-skills__developer-docs-structure-audit
+  skills/education/developer-relations/samber__developer-relations-skills__developer-ecosystem-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__developer-education-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__developer-event-sponsorship
+  skills/education/developer-relations/samber__developer-relations-skills__developer-first-gtm
+  skills/education/developer-relations/samber__developer-relations-skills__developer-journey-map
+  skills/education/developer-relations/samber__developer-relations-skills__developer-keyword-research
+  skills/education/developer-relations/samber__developer-relations-skills__developer-live-demo-design
+  skills/education/developer-relations/samber__developer-relations-skills__developer-meetup-program
+  skills/education/developer-relations/samber__developer-relations-skills__developer-quickstart-guide
+  skills/education/developer-relations/samber__developer-relations-skills__developer-relations-kickoff
+  skills/education/developer-relations/samber__developer-relations-skills__developer-segmentation
+  skills/education/developer-relations/samber__developer-relations-skills__developer-troubleshooting-docs
+  skills/education/developer-relations/samber__developer-relations-skills__developer-tutorial
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-analytics
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-budget-allocation
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-career
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-competitor-analysis
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-content-calendar
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-hiring
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-metrics
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-radar
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__devrel-team-structure
+  skills/education/developer-relations/samber__developer-relations-skills__devtools-business-model
+  skills/education/developer-relations/samber__developer-relations-skills__devtools-pricing-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__docs-seo
+  skills/education/developer-relations/samber__developer-relations-skills__engineering-blog-post
+  skills/education/developer-relations/samber__developer-relations-skills__github-profile-optimization
+  skills/education/developer-relations/samber__developer-relations-skills__open-source-company-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__open-standards-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__oss-contributor-onboarding
+  skills/education/developer-relations/samber__developer-relations-skills__oss-distribution-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__oss-governance
+  skills/education/developer-relations/samber__developer-relations-skills__oss-issue-triage
+  skills/education/developer-relations/samber__developer-relations-skills__oss-launch
+  skills/education/developer-relations/samber__developer-relations-skills__oss-sponsors-brand-strategy
+  skills/education/developer-relations/samber__developer-relations-skills__oss-sponsors-fundraising
+  skills/education/developer-relations/samber__developer-relations-skills__readme-optimization
+  skills/education/developer-relations/samber__developer-relations-skills__tech-employer-branding
+  skills/education/developer-relations/samber__developer-relations-skills__tech-podcast-interview-prep
+  skills/education/developer-relations/samber__developer-relations-skills__tech-press-relations
+  skills/education/developer-relations/samber__developer-relations-skills__tech-talk-outline
+  skills/education/developer-relations/samber__developer-relations-skills__technical-video-script
+  skills/education/developer-relations/samber__developer-relations-skills__version-migration-guide
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

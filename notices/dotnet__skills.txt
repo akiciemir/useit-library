@@ -1,0 +1,128 @@
+Third-party notices for dotnet/skills
+
+Source: https://github.com/dotnet/skills at commit 33c0c744b09ba5c8c0f73b0ec12cbedbc8806412
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/dotnet/skills/blob/33c0c744b09ba5c8c0f73b0ec12cbedbc8806412/LICENSE
+Text: MIT text 1
+Copyright (c) .NET Foundation and Contributors
+
+Applies to:
+  skills/ai-agents/coding-assistants/dotnet__skills__create-custom-agent
+  skills/ai-agents/skill-authoring/dotnet__skills__create-skill
+  skills/ai-agents/skill-authoring/dotnet__skills__create-skill-test
+  skills/ai-agents/skill-authoring/dotnet__skills__improve-skill-quality
+  skills/backend/auth/dotnet__skills__configure-auth
+  skills/backend/dotnet-web/dotnet__skills__add-aspire-to-blazor
+  skills/backend/dotnet-web/dotnet__skills__author-component
+  skills/backend/dotnet-web/dotnet__skills__collect-user-input
+  skills/backend/dotnet-web/dotnet__skills__convert-blazor-server-to-webapp
+  skills/backend/dotnet-web/dotnet__skills__coordinate-components
+  skills/backend/dotnet-web/dotnet__skills__create-blazor-project
+  skills/backend/dotnet-web/dotnet__skills__create-datadriven-aspnetcore
+  skills/backend/dotnet-web/dotnet__skills__dotnet-webapi
+  skills/backend/dotnet-web/dotnet__skills__fetch-and-send-data
+  skills/backend/dotnet-web/dotnet__skills__plan-ui-change
+  skills/backend/dotnet-web/dotnet__skills__support-prerendering
+  skills/backend/dotnet-web/dotnet__skills__use-igniteui-blazor
+  skills/backend/dotnet-web/dotnet__skills__use-js-interop
+  skills/devops/ci-cd/dotnet__skills__agentic-workflows
+  skills/devops/ci-cd/dotnet__skills__authoring-github-workflows
+  skills/devops/ci-cd/dotnet__skills__nuget-trusted-publishing
+  skills/languages/csharp/dotnet__skills__analyzing-dotnet-performance
+  skills/languages/csharp/dotnet__skills__android-tombstone-symbolication
+  skills/languages/csharp/dotnet__skills__apple-crash-symbolication
+  skills/languages/csharp/dotnet__skills__binlog-failure-analysis
+  skills/languages/csharp/dotnet__skills__binlog-generation
+  skills/languages/csharp/dotnet__skills__build-parallelism
+  skills/languages/csharp/dotnet__skills__build-perf-baseline
+  skills/languages/csharp/dotnet__skills__build-perf-diagnostics
+  skills/languages/csharp/dotnet__skills__check-bin-obj-clash
+  skills/languages/csharp/dotnet__skills__clr-activation-debugging
+  skills/languages/csharp/dotnet__skills__convert-to-cpm
+  skills/languages/csharp/dotnet__skills__copy-to-output-directory
+  skills/languages/csharp/dotnet__skills__csharp-expert
+  skills/languages/csharp/dotnet__skills__csharp-refactoring
+  skills/languages/csharp/dotnet__skills__csharp-scripts
+  skills/languages/csharp/dotnet__skills__directory-build-organization
+  skills/languages/csharp/dotnet__skills__dotnet-aot-compat
+  skills/languages/csharp/dotnet__skills__dotnet-breaking-changes
+  skills/languages/csharp/dotnet__skills__dotnet-pinvoke
+  skills/languages/csharp/dotnet__skills__dotnet-trace-collect
+  skills/languages/csharp/dotnet__skills__dump-collect
+  skills/languages/csharp/dotnet__skills__eliminate-redundant-restores
+  skills/languages/csharp/dotnet__skills__eval-performance
+  skills/languages/csharp/dotnet__skills__extension-points
+  skills/languages/csharp/dotnet__skills__find-repeated-work-within-one-build
+  skills/languages/csharp/dotnet__skills__including-generated-files
+  skills/languages/csharp/dotnet__skills__incremental-build
+  skills/languages/csharp/dotnet__skills__item-management
+  skills/languages/csharp/dotnet__skills__microbenchmarking
+  skills/languages/csharp/dotnet__skills__migrate-dotnet10-to-dotnet11
+  skills/languages/csharp/dotnet__skills__migrate-dotnet8-to-dotnet9
+  skills/languages/csharp/dotnet__skills__migrate-dotnet9-to-dotnet10
+  skills/languages/csharp/dotnet__skills__migrate-mstest-v1v2-to-v3
+  skills/languages/csharp/dotnet__skills__migrate-mstest-v3-to-v4
+  skills/languages/csharp/dotnet__skills__migrate-nullable-references
+  skills/languages/csharp/dotnet__skills__migrate-nunit-to-mstest
+  skills/languages/csharp/dotnet__skills__migrate-vstest-to-mtp
+  skills/languages/csharp/dotnet__skills__migrate-xunit-to-mstest
+  skills/languages/csharp/dotnet__skills__migrate-xunit-to-xunit-v3
+  skills/languages/csharp/dotnet__skills__msbuild
+  skills/languages/csharp/dotnet__skills__msbuild-antipatterns
+  skills/languages/csharp/dotnet__skills__msbuild-modernization
+  skills/languages/csharp/dotnet__skills__optimizing-ef-core-queries
+  skills/languages/csharp/dotnet__skills__process-api-net11
+  skills/languages/csharp/dotnet__skills__property-patterns
+  skills/languages/csharp/dotnet__skills__resolve-project-references
+  skills/languages/csharp/dotnet__skills__setup-local-sdk
+  skills/languages/csharp/dotnet__skills__system-text-json-net11
+  skills/languages/csharp/dotnet__skills__target-authoring
+  skills/languages/csharp/dotnet__skills__technology-selection
+  skills/languages/csharp/dotnet__skills__template-authoring
+  skills/languages/csharp/dotnet__skills__template-comparison
+  skills/languages/csharp/dotnet__skills__template-discovery
+  skills/languages/csharp/dotnet__skills__template-instantiation
+  skills/languages/csharp/dotnet__skills__template-smart-defaults
+  skills/languages/csharp/dotnet__skills__template-validation
+  skills/languages/csharp/dotnet__skills__thread-abort-migration
+  skills/languages/csharp/dotnet__skills__troubleshoot-binlog-mcp
+  skills/languages/csharp/dotnet__skills__vectorization
+  skills/mobile-desktop/desktop/dotnet__skills__dotnet-maui-doctor
+  skills/mobile-desktop/desktop/dotnet__skills__maui-app-lifecycle
+  skills/mobile-desktop/desktop/dotnet__skills__maui-collectionview
+  skills/mobile-desktop/desktop/dotnet__skills__maui-data-binding
+  skills/mobile-desktop/desktop/dotnet__skills__maui-dependency-injection
+  skills/mobile-desktop/desktop/dotnet__skills__maui-safe-area
+  skills/mobile-desktop/desktop/dotnet__skills__maui-shell-navigation
+  skills/mobile-desktop/desktop/dotnet__skills__maui-theming
+  skills/mobile-desktop/desktop/dotnet__skills__winforms-expert
+
+========================================================================
+MIT text 1
+
+The MIT License (MIT)
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

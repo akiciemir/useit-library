@@ -1,0 +1,133 @@
+Third-party notices for yaklang/hack-skills
+
+Source: https://github.com/yaklang/hack-skills at commit b10dc8f87bfa323278bceb0260093ffbf819bf3b
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/yaklang/hack-skills/blob/b10dc8f87bfa323278bceb0260093ffbf819bf3b/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 VillanCh
+
+Applies to:
+  skills/ai-agents/guardrails/yaklang__hack-skills__llm-prompt-injection
+  skills/blockchain/defi-crypto/yaklang__hack-skills__defi-attack-patterns
+  skills/blockchain/smart-contracts/yaklang__hack-skills__smart-contract-vulnerabilities
+  skills/security/cryptography/yaklang__hack-skills__hash-attack-techniques
+  skills/security/cryptography/yaklang__hack-skills__lattice-crypto-attacks
+  skills/security/cryptography/yaklang__hack-skills__rsa-attack-techniques
+  skills/security/cryptography/yaklang__hack-skills__symmetric-cipher-attacks
+  skills/security/detection-response/yaklang__hack-skills__memory-forensics-volatility
+  skills/security/detection-response/yaklang__hack-skills__traffic-analysis-pcap
+  skills/security/exploit-development/yaklang__hack-skills__arbitrary-write-to-rce
+  skills/security/exploit-development/yaklang__hack-skills__binary-protection-bypass
+  skills/security/exploit-development/yaklang__hack-skills__browser-exploitation-v8
+  skills/security/exploit-development/yaklang__hack-skills__format-string-exploitation
+  skills/security/exploit-development/yaklang__hack-skills__heap-exploitation
+  skills/security/exploit-development/yaklang__hack-skills__kernel-exploitation
+  skills/security/exploit-development/yaklang__hack-skills__stack-overflow-and-rop
+  skills/security/osint-recon/yaklang__hack-skills__attack-surface-mapping
+  skills/security/osint-recon/yaklang__hack-skills__recon-and-methodology
+  skills/security/osint-recon/yaklang__hack-skills__recon-for-sec
+  skills/security/penetration-testing/yaklang__hack-skills__active-directory-acl-abuse
+  skills/security/penetration-testing/yaklang__hack-skills__active-directory-certificate-services
+  skills/security/penetration-testing/yaklang__hack-skills__active-directory-kerberos-attacks
+  skills/security/penetration-testing/yaklang__hack-skills__ai-ml-security
+  skills/security/penetration-testing/yaklang__hack-skills__android-pentesting-tricks
+  skills/security/penetration-testing/yaklang__hack-skills__hack
+  skills/security/penetration-testing/yaklang__hack-skills__ios-pentesting-tricks
+  skills/security/penetration-testing/yaklang__hack-skills__kubernetes-pentesting
+  skills/security/penetration-testing/yaklang__hack-skills__linux-lateral-movement
+  skills/security/penetration-testing/yaklang__hack-skills__linux-privilege-escalation
+  skills/security/penetration-testing/yaklang__hack-skills__linux-security-bypass
+  skills/security/penetration-testing/yaklang__hack-skills__macos-process-injection
+  skills/security/penetration-testing/yaklang__hack-skills__macos-security-bypass
+  skills/security/penetration-testing/yaklang__hack-skills__mobile-ssl-pinning-bypass
+  skills/security/penetration-testing/yaklang__hack-skills__network-protocol-attacks
+  skills/security/penetration-testing/yaklang__hack-skills__ntlm-relay-coercion
+  skills/security/penetration-testing/yaklang__hack-skills__tunneling-and-pivoting
+  skills/security/penetration-testing/yaklang__hack-skills__windows-av-evasion
+  skills/security/penetration-testing/yaklang__hack-skills__windows-lateral-movement
+  skills/security/penetration-testing/yaklang__hack-skills__windows-privilege-escalation
+  skills/security/reverse-engineering/yaklang__hack-skills__anti-debugging-techniques
+  skills/security/reverse-engineering/yaklang__hack-skills__classical-cipher-analysis
+  skills/security/reverse-engineering/yaklang__hack-skills__code-obfuscation-deobfuscation
+  skills/security/reverse-engineering/yaklang__hack-skills__steganography-techniques
+  skills/security/reverse-engineering/yaklang__hack-skills__symbolic-execution-tools
+  skills/security/reverse-engineering/yaklang__hack-skills__vm-and-bytecode-reverse
+  skills/security/supply-chain/yaklang__hack-skills__dependency-confusion
+  skills/security/web-access/yaklang__hack-skills__401-403-bypass-techniques
+  skills/security/web-access/yaklang__hack-skills__api-auth-and-jwt-abuse
+  skills/security/web-access/yaklang__hack-skills__api-authorization-and-bola
+  skills/security/web-access/yaklang__hack-skills__api-recon-and-docs
+  skills/security/web-access/yaklang__hack-skills__api-sec
+  skills/security/web-access/yaklang__hack-skills__auth-sec
+  skills/security/web-access/yaklang__hack-skills__authbypass-authentication-flaws
+  skills/security/web-access/yaklang__hack-skills__business-logic-vuln
+  skills/security/web-access/yaklang__hack-skills__business-logic-vulnerabilities
+  skills/security/web-access/yaklang__hack-skills__cors-cross-origin-misconfiguration
+  skills/security/web-access/yaklang__hack-skills__csrf-cross-site-request-forgery
+  skills/security/web-access/yaklang__hack-skills__graphql-and-hidden-parameters
+  skills/security/web-access/yaklang__hack-skills__idor-broken-object-authorization
+  skills/security/web-access/yaklang__hack-skills__insecure-source-code-management
+  skills/security/web-access/yaklang__hack-skills__oauth-oidc-misconfiguration
+  skills/security/web-access/yaklang__hack-skills__race-condition
+  skills/security/web-access/yaklang__hack-skills__saml-sso-assertion-attacks
+  skills/security/web-access/yaklang__hack-skills__subdomain-takeover
+  skills/security/web-access/yaklang__hack-skills__type-juggling
+  skills/security/web-access/yaklang__hack-skills__websocket-security
+  skills/security/web-injection/yaklang__hack-skills__clickjacking
+  skills/security/web-injection/yaklang__hack-skills__cmdi-command-injection
+  skills/security/web-injection/yaklang__hack-skills__crlf-injection
+  skills/security/web-injection/yaklang__hack-skills__csp-bypass-advanced
+  skills/security/web-injection/yaklang__hack-skills__csv-formula-injection
+  skills/security/web-injection/yaklang__hack-skills__dangling-markup-injection
+  skills/security/web-injection/yaklang__hack-skills__deserialization-insecure
+  skills/security/web-injection/yaklang__hack-skills__dns-rebinding-attacks
+  skills/security/web-injection/yaklang__hack-skills__email-header-injection
+  skills/security/web-injection/yaklang__hack-skills__expression-language-injection
+  skills/security/web-injection/yaklang__hack-skills__file-access-vuln
+  skills/security/web-injection/yaklang__hack-skills__ghost-bits-cast-attack
+  skills/security/web-injection/yaklang__hack-skills__http-host-header-attacks
+  skills/security/web-injection/yaklang__hack-skills__http-parameter-pollution
+  skills/security/web-injection/yaklang__hack-skills__http2-specific-attacks
+  skills/security/web-injection/yaklang__hack-skills__injection-checking
+  skills/security/web-injection/yaklang__hack-skills__jndi-injection
+  skills/security/web-injection/yaklang__hack-skills__nosql-injection
+  skills/security/web-injection/yaklang__hack-skills__open-redirect
+  skills/security/web-injection/yaklang__hack-skills__path-traversal-lfi
+  skills/security/web-injection/yaklang__hack-skills__prototype-pollution
+  skills/security/web-injection/yaklang__hack-skills__prototype-pollution-advanced
+  skills/security/web-injection/yaklang__hack-skills__request-smuggling
+  skills/security/web-injection/yaklang__hack-skills__sqli-sql-injection
+  skills/security/web-injection/yaklang__hack-skills__ssrf-server-side-request-forgery
+  skills/security/web-injection/yaklang__hack-skills__waf-bypass-techniques
+  skills/security/web-injection/yaklang__hack-skills__web-cache-deception
+  skills/security/web-injection/yaklang__hack-skills__xslt-injection
+  skills/security/web-injection/yaklang__hack-skills__xss-cross-site-scripting
+  skills/security/web-injection/yaklang__hack-skills__xxe-xml-external-entity
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

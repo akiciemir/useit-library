@@ -1,0 +1,67 @@
+Third-party notices for flutter/agent-plugins
+
+Source: https://github.com/flutter/agent-plugins at commit 4525385100af3536abbe04230bcf2fea265ae56d
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: BSD-3-Clause, from https://github.com/flutter/agent-plugins/blob/4525385100af3536abbe04230bcf2fea265ae56d/LICENSE
+Text: BSD-3-Clause text 1
+Copyright 2026 The Flutter Authors. All rights reserved.
+
+Applies to:
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-add-unit-test
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-build-cli-app
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-collect-coverage
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-fix-runtime-errors
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-generate-test-mocks
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-migrate-to-checks-package
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-resolve-package-conflicts
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-run-static-analysis
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-setup-ffi-assets
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-use-doc-examples
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-use-ffigen
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-use-path-package
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-use-pattern-matching
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-use-primary-constructors
+  skills/mobile-desktop/flutter/flutter__agent-plugins__dart-write-documentation
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-add-integration-test
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-add-widget-preview
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-add-widget-test
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-apply-architecture-best-practices
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-build-responsive-layout
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-fix-layout-issues
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-implement-json-serialization
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-setup-declarative-routing
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-setup-localization
+  skills/mobile-desktop/flutter/flutter__agent-plugins__flutter-use-http-package
+
+========================================================================
+BSD-3-Clause text 1
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software without
+   specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

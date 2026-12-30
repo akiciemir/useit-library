@@ -1,0 +1,129 @@
+Third-party notices for giuseppe-trisciuoglio/developer-kit
+
+Source: https://github.com/giuseppe-trisciuoglio/developer-kit at commit fe73fb33a09ee6562eeec7415a3f9a3bcf795177
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/giuseppe-trisciuoglio/developer-kit/blob/fe73fb33a09ee6562eeec7415a3f9a3bcf795177/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Giuseppe Trisciuoglio
+
+Applies to:
+  skills/ai-agents/cli-delegation/giuseppe-trisciuoglio__developer-kit__codex
+  skills/ai-agents/cli-delegation/giuseppe-trisciuoglio__developer-kit__copilot-cli
+  skills/ai-agents/cli-delegation/giuseppe-trisciuoglio__developer-kit__gemini
+  skills/ai-agents/cli-delegation/giuseppe-trisciuoglio__developer-kit__qwen-coder
+  skills/ai-agents/evaluation/giuseppe-trisciuoglio__developer-kit__langchain4j-testing-strategies
+  skills/ai-agents/llm-apps/giuseppe-trisciuoglio__developer-kit__langchain4j-ai-services-patterns
+  skills/ai-agents/llm-apps/giuseppe-trisciuoglio__developer-kit__langchain4j-spring-boot-integration
+  skills/ai-agents/llm-apps/giuseppe-trisciuoglio__developer-kit__langchain4j-tool-function-calling-patterns
+  skills/ai-agents/mcp/giuseppe-trisciuoglio__developer-kit__langchain4j-mcp-server-patterns
+  skills/ai-agents/memory-context/giuseppe-trisciuoglio__developer-kit__memory-md-management
+  skills/ai-agents/prompt-engineering/giuseppe-trisciuoglio__developer-kit__prompt-engineering
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__chunking-strategy
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__langchain4j-rag-implementation-patterns
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__langchain4j-vector-stores-configuration
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__notebooklm
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__qdrant
+  skills/ai-agents/rag-search/giuseppe-trisciuoglio__developer-kit__rag
+  skills/backend/auth/giuseppe-trisciuoglio__developer-kit__better-auth
+  skills/backend/auth/giuseppe-trisciuoglio__developer-kit__spring-boot-security-jwt
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-ai-mcp-server-patterns
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-actuator
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-crud-patterns
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-event-driven-patterns
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-openapi-documentation
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-project-creator
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-resilience4j
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-rest-api-standards
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-boot-saga-pattern
+  skills/backend/java-spring/giuseppe-trisciuoglio__developer-kit__spring-data-jpa
+  skills/backend/node/giuseppe-trisciuoglio__developer-kit__nestjs-best-practices
+  skills/backend/node/giuseppe-trisciuoglio__developer-kit__nestjs-code-review
+  skills/backend/node/giuseppe-trisciuoglio__developer-kit__nestjs-drizzle-crud-generator
+  skills/cloud/aws-data/giuseppe-trisciuoglio__developer-kit__aws-rds-spring-boot-integration
+  skills/cloud/aws-data/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-dynamodb
+  skills/cloud/aws-data/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-messaging
+  skills/cloud/aws-data/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-rds
+  skills/cloud/aws-data/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-s3
+  skills/cloud/aws-operations/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-kms
+  skills/cloud/aws-operations/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-secrets-manager
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-cdk
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-lambda-java-integration
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-lambda-php-integration
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-lambda-python-integration
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-lambda-typescript-integration
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-bedrock
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-core
+  skills/cloud/aws/giuseppe-trisciuoglio__developer-kit__aws-sdk-java-v2-lambda
+  skills/data/nosql/giuseppe-trisciuoglio__developer-kit__dynamodb-toolbox-patterns
+  skills/data/nosql/giuseppe-trisciuoglio__developer-kit__spring-data-neo4j
+  skills/data/sql-databases/giuseppe-trisciuoglio__developer-kit__drizzle-orm-patterns
+  skills/design/diagrams/giuseppe-trisciuoglio__developer-kit__drawio-logical-diagrams
+  skills/engineering/architecture/giuseppe-trisciuoglio__developer-kit__adr-drafting
+  skills/engineering/architecture/giuseppe-trisciuoglio__developer-kit__clean-architecture
+  skills/engineering/code-review/giuseppe-trisciuoglio__developer-kit__pr-review-comments
+  skills/engineering/codebase-understanding/giuseppe-trisciuoglio__developer-kit__learn
+  skills/engineering/debugging/giuseppe-trisciuoglio__developer-kit__bug-fix-brief
+  skills/engineering/documentation/giuseppe-trisciuoglio__developer-kit__docs-updater
+  skills/engineering/documentation/giuseppe-trisciuoglio__developer-kit__typescript-docs
+  skills/engineering/repositories/giuseppe-trisciuoglio__developer-kit__github-issue-workflow
+  skills/engineering/repositories/giuseppe-trisciuoglio__developer-kit__nx-monorepo
+  skills/engineering/repositories/giuseppe-trisciuoglio__developer-kit__turborepo-monorepo
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__spring-boot-test-patterns
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-application-events
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-bean-validation
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-boundary-conditions
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-caching
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-config-properties
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-controller-layer
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-exception-handler
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-json-serialization
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-mapper-converter
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-parameterized
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-scheduled-async
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-security-authorization
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-service-layer
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-utility-methods
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__unit-test-wiremock-rest-api
+  skills/engineering/testing/giuseppe-trisciuoglio__developer-kit__wiremock-standalone-docker
+  skills/frontend/css/giuseppe-trisciuoglio__developer-kit__tailwind-css-patterns
+  skills/frontend/css/giuseppe-trisciuoglio__developer-kit__tailwind-design-system
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-app-router
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-authentication
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-code-review
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-data-fetching
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-deployment
+  skills/frontend/nextjs/giuseppe-trisciuoglio__developer-kit__nextjs-performance
+  skills/frontend/react/giuseppe-trisciuoglio__developer-kit__react-code-review
+  skills/frontend/react/giuseppe-trisciuoglio__developer-kit__react-patterns
+  skills/languages/java-kotlin/giuseppe-trisciuoglio__developer-kit__graalvm-native-image
+  skills/languages/typescript-javascript/giuseppe-trisciuoglio__developer-kit__zod-validation-utilities
+  skills/security/application/giuseppe-trisciuoglio__developer-kit__typescript-security-review
+  skills/security/static-analysis/giuseppe-trisciuoglio__developer-kit__sonarqube-mcp
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

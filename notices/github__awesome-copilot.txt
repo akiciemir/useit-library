@@ -1,0 +1,379 @@
+Third-party notices for github/awesome-copilot
+
+Source: https://github.com/github/awesome-copilot at commit 72b50b3a8e3730d0d4f715cb8202740894414f74
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/LICENSE
+Text: MIT text 1
+Copyright GitHub, Inc.
+
+Applies to:
+  skills/ai-agents/agent-frameworks/github__awesome-copilot__copilot-sdk
+  skills/ai-agents/agent-frameworks/github__awesome-copilot__declarative-agents
+  skills/ai-agents/agent-frameworks/github__awesome-copilot__microsoft-agent-framework
+  skills/ai-agents/agent-frameworks/github__awesome-copilot__semantic-kernel
+  skills/ai-agents/agent-frameworks/github__awesome-copilot__typespec-create-agent
+  skills/ai-agents/autonomous-loops/github__awesome-copilot__autoresearch
+  skills/ai-agents/coding-assistants/github__awesome-copilot__copilot-cli-quickstart
+  skills/ai-agents/coding-assistants/github__awesome-copilot__github-copilot-starter
+  skills/ai-agents/coding-assistants/github__awesome-copilot__lsp-setup
+  skills/ai-agents/coding-assistants/github__awesome-copilot__noob-mode
+  skills/ai-agents/coding-assistants/github__awesome-copilot__quasi-coder
+  skills/ai-agents/coding-assistants/github__awesome-copilot__remember-interactive-programming
+  skills/ai-agents/coding-assistants/github__awesome-copilot__what-context-needed
+  skills/ai-agents/evaluation/github__awesome-copilot__agentic-eval
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-ai-provider-integration
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-annotation
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-dataset
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-evaluator
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-experiment
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-instrumentation
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-link
+  skills/ai-agents/evaluation/github__awesome-copilot__arize-trace
+  skills/ai-agents/evaluation/github__awesome-copilot__eval-driven-dev
+  skills/ai-agents/guardrails/github__awesome-copilot__agent-governance
+  skills/ai-agents/guardrails/github__awesome-copilot__agent-owasp-compliance
+  skills/ai-agents/guardrails/github__awesome-copilot__agent-supply-chain
+  skills/ai-agents/guardrails/github__awesome-copilot__doublecheck
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-cli
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-copilot-studio-server-generator
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-create-adaptive-cards
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-create-declarative-agent
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-deploy-manage-agents
+  skills/ai-agents/mcp/github__awesome-copilot__mcp-security-audit
+  skills/ai-agents/memory-context/github__awesome-copilot__copilot-spaces
+  skills/ai-agents/memory-context/github__awesome-copilot__memory-merger
+  skills/ai-agents/memory-context/github__awesome-copilot__remember
+  skills/ai-agents/project-instructions/github__awesome-copilot__copilot-instructions-blueprint-generator
+  skills/ai-agents/project-instructions/github__awesome-copilot__create-agentsmd
+  skills/ai-agents/project-instructions/github__awesome-copilot__generate-custom-instructions-from-codebase
+  skills/ai-agents/prompt-engineering/github__awesome-copilot__ai-prompt-engineering-safety-review
+  skills/ai-agents/prompt-engineering/github__awesome-copilot__arize-prompt-optimization
+  skills/ai-agents/prompt-engineering/github__awesome-copilot__boost-prompt
+  skills/ai-agents/prompt-engineering/github__awesome-copilot__finalize-agent-prompt
+  skills/ai-agents/prompt-engineering/github__awesome-copilot__first-ask
+  skills/ai-agents/skill-authoring/github__awesome-copilot__microsoft-skill-creator
+  skills/ai-agents/skill-discovery/github__awesome-copilot__suggest-awesome-github-copilot-agents
+  skills/ai-agents/skill-discovery/github__awesome-copilot__suggest-awesome-github-copilot-instructions
+  skills/ai-agents/skill-discovery/github__awesome-copilot__suggest-awesome-github-copilot-skills
+  skills/ai-agents/token-cost/github__awesome-copilot__copilot-usage-metrics
+  skills/ai-agents/workflow-packs/github__awesome-copilot__structured-autonomy-generate
+  skills/ai-agents/workflow-packs/github__awesome-copilot__structured-autonomy-implement
+  skills/ai-agents/workflow-packs/github__awesome-copilot__structured-autonomy-plan
+  skills/automation/browser/github__awesome-copilot__chrome-devtools
+  skills/automation/saas-integrations/github__awesome-copilot__integrate-context-matic
+  skills/automation/saas-integrations/github__awesome-copilot__onboard-context-matic
+  skills/automation/workflow-tools/github__awesome-copilot__automate-this
+  skills/automation/workflow-tools/github__awesome-copilot__flowstudio-power-automate-build
+  skills/automation/workflow-tools/github__awesome-copilot__flowstudio-power-automate-debug
+  skills/automation/workflow-tools/github__awesome-copilot__flowstudio-power-automate-governance
+  skills/automation/workflow-tools/github__awesome-copilot__flowstudio-power-automate-mcp
+  skills/automation/workflow-tools/github__awesome-copilot__flowstudio-power-automate-monitoring
+  skills/backend/api-design/github__awesome-copilot__openapi-to-application-code
+  skills/backend/api-design/github__awesome-copilot__typespec-api-operations
+  skills/backend/api-design/github__awesome-copilot__typespec-create-api-plugin
+  skills/backend/dotnet-web/github__awesome-copilot__aspire
+  skills/backend/dotnet-web/github__awesome-copilot__aspnet-minimal-api-openapi
+  skills/backend/dotnet-web/github__awesome-copilot__fluentui-blazor
+  skills/backend/java-spring/github__awesome-copilot__create-spring-boot-java-project
+  skills/backend/java-spring/github__awesome-copilot__create-spring-boot-kotlin-project
+  skills/backend/java-spring/github__awesome-copilot__java-springboot
+  skills/backend/java-spring/github__awesome-copilot__kotlin-springboot
+  skills/backend/java-spring/github__awesome-copilot__spring-boot-testing
+  skills/business/meetings-communication/github__awesome-copilot__daily-prep
+  skills/business/meetings-communication/github__awesome-copilot__email-drafter
+  skills/business/meetings-communication/github__awesome-copilot__meeting-minutes
+  skills/business/meetings-communication/github__awesome-copilot__roundup
+  skills/business/meetings-communication/github__awesome-copilot__roundup-setup
+  skills/business/operations/github__awesome-copilot__gtm-operating-cadence
+  skills/business/startup/github__awesome-copilot__gtm-board-and-investor-communication
+  skills/cloud/aws/github__awesome-copilot__aws-cdk-python-setup
+  skills/cloud/azure/github__awesome-copilot__az-cost-optimize
+  skills/cloud/azure/github__awesome-copilot__azure-architecture-autopilot
+  skills/cloud/azure/github__awesome-copilot__azure-deployment-preflight
+  skills/cloud/azure/github__awesome-copilot__azure-devops-cli
+  skills/cloud/azure/github__awesome-copilot__azure-pricing
+  skills/cloud/azure/github__awesome-copilot__azure-resource-health-diagnose
+  skills/cloud/azure/github__awesome-copilot__azure-static-web-apps
+  skills/cloud/azure/github__awesome-copilot__microsoft-code-reference
+  skills/cloud/azure/github__awesome-copilot__update-avm-modules-in-bicep
+  skills/data/analytics/github__awesome-copilot__power-bi-model-design-review
+  skills/data/analytics/github__awesome-copilot__power-bi-performance-troubleshooting
+  skills/data/analytics/github__awesome-copilot__powerbi-modeling
+  skills/data/analytics/github__awesome-copilot__snowflake-semanticview
+  skills/data/engineering/github__awesome-copilot__bigquery-pipeline-audit
+  skills/data/engineering/github__awesome-copilot__fabric-lakehouse
+  skills/data/nosql/github__awesome-copilot__cosmosdb-datamodeling
+  skills/data/science/github__awesome-copilot__shuffle-json-data
+  skills/data/sql-databases/github__awesome-copilot__ef-core
+  skills/data/sql-databases/github__awesome-copilot__postgresql-code-review
+  skills/data/sql-databases/github__awesome-copilot__postgresql-optimization
+  skills/data/sql-databases/github__awesome-copilot__sql-code-review
+  skills/data/sql-databases/github__awesome-copilot__sql-optimization
+  skills/data/visualization/github__awesome-copilot__power-bi-dax-optimization
+  skills/data/visualization/github__awesome-copilot__power-bi-report-design-consultation
+  skills/design/diagrams/github__awesome-copilot__draw-io-diagram-generator
+  skills/design/diagrams/github__awesome-copilot__excalidraw-diagram-generator
+  skills/design/diagrams/github__awesome-copilot__napkin
+  skills/design/diagrams/github__awesome-copilot__plantuml-ascii
+  skills/design/ui-design/github__awesome-copilot__penpot-uiux-design
+  skills/design/ui-review/github__awesome-copilot__web-design-reviewer
+  skills/devops/ci-cd/github__awesome-copilot__create-github-action-workflow-specification
+  skills/devops/ci-cd/github__awesome-copilot__dependabot
+  skills/devops/ci-cd/github__awesome-copilot__devops-rollout-plan
+  skills/devops/ci-cd/github__awesome-copilot__github-actions-efficiency
+  skills/devops/ci-cd/github__awesome-copilot__github-actions-hardening
+  skills/devops/ci-cd/github__awesome-copilot__publish-to-pages
+  skills/devops/containers/github__awesome-copilot__containerize-aspnet-framework
+  skills/devops/containers/github__awesome-copilot__containerize-aspnetcore
+  skills/devops/containers/github__awesome-copilot__multi-stage-dockerfile
+  skills/devops/containers/github__awesome-copilot__sandbox-npm-install
+  skills/devops/infrastructure-as-code/github__awesome-copilot__import-infrastructure-as-code
+  skills/devops/infrastructure-as-code/github__awesome-copilot__terraform-azurerm-set-diff-analyzer
+  skills/devops/networking-systems/github__awesome-copilot__arch-linux-triage
+  skills/devops/networking-systems/github__awesome-copilot__centos-linux-triage
+  skills/devops/networking-systems/github__awesome-copilot__debian-linux-triage
+  skills/devops/networking-systems/github__awesome-copilot__fedora-linux-triage
+  skills/education/learning/github__awesome-copilot__cli-mastery
+  skills/education/teaching/github__awesome-copilot__comment-code-generate-a-tutorial
+  skills/education/teaching/github__awesome-copilot__mentoring-juniors
+  skills/engineering/architecture/github__awesome-copilot__architecture-blueprint-generator
+  skills/engineering/architecture/github__awesome-copilot__cloud-design-patterns
+  skills/engineering/architecture/github__awesome-copilot__create-architectural-decision-record
+  skills/engineering/architecture/github__awesome-copilot__folder-structure-blueprint-generator
+  skills/engineering/architecture/github__awesome-copilot__project-workflow-analysis-blueprint-generator
+  skills/engineering/architecture/github__awesome-copilot__technology-stack-blueprint-generator
+  skills/engineering/code-review/github__awesome-copilot__review-and-refactor
+  skills/engineering/codebase-understanding/github__awesome-copilot__acquire-codebase-knowledge
+  skills/engineering/codebase-understanding/github__awesome-copilot__code-tour
+  skills/engineering/codebase-understanding/github__awesome-copilot__context-map
+  skills/engineering/codebase-understanding/github__awesome-copilot__repo-story-time
+  skills/engineering/documentation/github__awesome-copilot__add-educational-comments
+  skills/engineering/documentation/github__awesome-copilot__code-exemplars-blueprint-generator
+  skills/engineering/documentation/github__awesome-copilot__create-llms
+  skills/engineering/documentation/github__awesome-copilot__create-readme
+  skills/engineering/documentation/github__awesome-copilot__create-tldr-page
+  skills/engineering/documentation/github__awesome-copilot__documentation-writer
+  skills/engineering/documentation/github__awesome-copilot__markdown-to-html
+  skills/engineering/documentation/github__awesome-copilot__microsoft-docs
+  skills/engineering/documentation/github__awesome-copilot__oo-component-documentation
+  skills/engineering/documentation/github__awesome-copilot__readme-blueprint-generator
+  skills/engineering/documentation/github__awesome-copilot__tldr-prompt
+  skills/engineering/documentation/github__awesome-copilot__update-llms
+  skills/engineering/documentation/github__awesome-copilot__update-markdown-file-index
+  skills/engineering/documentation/github__awesome-copilot__write-coding-standards-from-file
+  skills/engineering/e2e-testing/github__awesome-copilot__playwright-automation-fill-in-form
+  skills/engineering/e2e-testing/github__awesome-copilot__playwright-explore-website
+  skills/engineering/e2e-testing/github__awesome-copilot__playwright-generate-test
+  skills/engineering/e2e-testing/github__awesome-copilot__scoutqa-test
+  skills/engineering/e2e-testing/github__awesome-copilot__webapp-testing
+  skills/engineering/git/github__awesome-copilot__conventional-commit
+  skills/engineering/git/github__awesome-copilot__git-commit
+  skills/engineering/git/github__awesome-copilot__git-flow-branch-creator
+  skills/engineering/git/github__awesome-copilot__github-release
+  skills/engineering/migration/github__awesome-copilot__creating-oracle-to-postgres-master-migration-plan
+  skills/engineering/migration/github__awesome-copilot__creating-oracle-to-postgres-migration-bug-report
+  skills/engineering/migration/github__awesome-copilot__creating-oracle-to-postgres-migration-integration-tests
+  skills/engineering/migration/github__awesome-copilot__migrating-oracle-to-postgres-stored-procedures
+  skills/engineering/migration/github__awesome-copilot__planning-oracle-to-postgres-migration-integration-testing
+  skills/engineering/migration/github__awesome-copilot__reviewing-oracle-to-postgres-migration
+  skills/engineering/migration/github__awesome-copilot__scaffolding-oracle-to-postgres-migration-test-project
+  skills/engineering/planning/github__awesome-copilot__breakdown-feature-implementation
+  skills/engineering/planning/github__awesome-copilot__create-implementation-plan
+  skills/engineering/planning/github__awesome-copilot__create-specification
+  skills/engineering/planning/github__awesome-copilot__create-technical-spike
+  skills/engineering/planning/github__awesome-copilot__update-implementation-plan
+  skills/engineering/planning/github__awesome-copilot__update-specification
+  skills/engineering/refactoring/github__awesome-copilot__refactor
+  skills/engineering/refactoring/github__awesome-copilot__refactor-method-complexity-reduce
+  skills/engineering/refactoring/github__awesome-copilot__refactor-plan
+  skills/engineering/repositories/github__awesome-copilot__create-github-issue-feature-from-specification
+  skills/engineering/repositories/github__awesome-copilot__create-github-issues-feature-from-implementation-plan
+  skills/engineering/repositories/github__awesome-copilot__create-github-issues-for-unmet-specification-requirements
+  skills/engineering/repositories/github__awesome-copilot__editorconfig
+  skills/engineering/repositories/github__awesome-copilot__github-issues
+  skills/engineering/repositories/github__awesome-copilot__issue-fields-migration
+  skills/engineering/repositories/github__awesome-copilot__make-repo-contribution
+  skills/engineering/repositories/github__awesome-copilot__sponsor-finder
+  skills/engineering/testing/github__awesome-copilot__breakdown-test
+  skills/finance/modeling/github__awesome-copilot__datanalysis-credit-risk
+  skills/frontend/browser-extensions/github__awesome-copilot__vscode-ext-commands
+  skills/frontend/browser-extensions/github__awesome-copilot__vscode-ext-localization
+  skills/frontend/css/github__awesome-copilot__premium-frontend-ui
+  skills/frontend/nextjs/github__awesome-copilot__next-intl-add-language
+  skills/frontend/react/github__awesome-copilot__react-audit-grep-patterns
+  skills/frontend/react/github__awesome-copilot__react18-batching-patterns
+  skills/frontend/react/github__awesome-copilot__react18-dep-compatibility
+  skills/frontend/react/github__awesome-copilot__react18-enzyme-to-rtl
+  skills/frontend/react/github__awesome-copilot__react18-legacy-context
+  skills/frontend/react/github__awesome-copilot__react18-lifecycle-patterns
+  skills/frontend/react/github__awesome-copilot__react18-string-refs
+  skills/frontend/react/github__awesome-copilot__react19-concurrent-patterns
+  skills/frontend/react/github__awesome-copilot__react19-source-patterns
+  skills/frontend/react/github__awesome-copilot__react19-test-patterns
+  skills/frontend/vue/github__awesome-copilot__unit-test-vue-pinia
+  skills/games/web-other-engines/github__awesome-copilot__minecraft-plugin-development
+  skills/generative-media/image/github__awesome-copilot__image-manipulation-image-magick
+  skills/generative-media/image/github__awesome-copilot__nano-banana-pro-openrouter
+  skills/generative-media/video-production/github__awesome-copilot__transloadit-media-processing
+  skills/hardware/electronics-robotics/github__awesome-copilot__legacy-circuit-mockups
+  skills/languages/csharp/github__awesome-copilot__csharp-async
+  skills/languages/csharp/github__awesome-copilot__csharp-docs
+  skills/languages/csharp/github__awesome-copilot__csharp-mstest
+  skills/languages/csharp/github__awesome-copilot__csharp-nunit
+  skills/languages/csharp/github__awesome-copilot__csharp-tunit
+  skills/languages/csharp/github__awesome-copilot__csharp-xunit
+  skills/languages/csharp/github__awesome-copilot__dotnet-best-practices
+  skills/languages/csharp/github__awesome-copilot__dotnet-design-pattern-review
+  skills/languages/csharp/github__awesome-copilot__dotnet-timezone
+  skills/languages/csharp/github__awesome-copilot__dotnet-upgrade
+  skills/languages/csharp/github__awesome-copilot__nuget-manager
+  skills/languages/go/github__awesome-copilot__go-mcp-server-generator
+  skills/languages/java-kotlin/github__awesome-copilot__java-add-graalvm-native-image-support
+  skills/languages/java-kotlin/github__awesome-copilot__java-docs
+  skills/languages/java-kotlin/github__awesome-copilot__java-junit
+  skills/languages/java-kotlin/github__awesome-copilot__java-mcp-server-generator
+  skills/languages/java-kotlin/github__awesome-copilot__java-refactoring-extract-method
+  skills/languages/java-kotlin/github__awesome-copilot__java-refactoring-remove-parameter
+  skills/languages/java-kotlin/github__awesome-copilot__kotlin-mcp-server-generator
+  skills/languages/php-ruby/github__awesome-copilot__php-mcp-server-generator
+  skills/languages/php-ruby/github__awesome-copilot__ruby-mcp-server-generator
+  skills/languages/python/github__awesome-copilot__dataverse-python-advanced-patterns
+  skills/languages/python/github__awesome-copilot__dataverse-python-production-code
+  skills/languages/python/github__awesome-copilot__dataverse-python-quickstart
+  skills/languages/python/github__awesome-copilot__dataverse-python-usecase-builder
+  skills/languages/python/github__awesome-copilot__pytest-coverage
+  skills/languages/python/github__awesome-copilot__python-mcp-server-generator
+  skills/languages/python/github__awesome-copilot__python-pypi-package-builder
+  skills/languages/python/github__awesome-copilot__ruff-recursive-fix
+  skills/languages/rust/github__awesome-copilot__rust-mcp-server-generator
+  skills/languages/typescript-javascript/github__awesome-copilot__javascript-typescript-jest
+  skills/languages/typescript-javascript/github__awesome-copilot__typescript-mcp-server-generator
+  skills/legal/privacy/github__awesome-copilot__gdpr-compliant
+  skills/lifestyle/thinking-tools/github__awesome-copilot__from-the-other-side-vega
+  skills/marketing/growth/github__awesome-copilot__gtm-0-to-1-launch
+  skills/marketing/growth/github__awesome-copilot__gtm-ai-gtm
+  skills/marketing/growth/github__awesome-copilot__gtm-developer-ecosystem
+  skills/marketing/growth/github__awesome-copilot__gtm-product-led-growth
+  skills/marketing/influencer-pr/github__awesome-copilot__gtm-partnership-architecture
+  skills/mobile-desktop/app-stores/github__awesome-copilot__apple-appstore-reviewer
+  skills/mobile-desktop/app-stores/github__awesome-copilot__msstore-cli
+  skills/mobile-desktop/desktop/github__awesome-copilot__winui3-migration-guide
+  skills/mobile-desktop/ios/github__awesome-copilot__swift-mcp-server-generator
+  skills/motion/web-animation/github__awesome-copilot__gsap-framer-scroll-animation
+  skills/office/microsoft-365/github__awesome-copilot__power-apps-code-app-scaffold
+  skills/office/microsoft-365/github__awesome-copilot__power-platform-mcp-connector-suite
+  skills/office/microsoft-365/github__awesome-copilot__workiq-copilot
+  skills/product/project-management/github__awesome-copilot__breakdown-plan
+  skills/product/requirements/github__awesome-copilot__breakdown-epic-arch
+  skills/product/requirements/github__awesome-copilot__breakdown-epic-pm
+  skills/product/requirements/github__awesome-copilot__breakdown-feature-prd
+  skills/product/requirements/github__awesome-copilot__gen-specs-as-issues
+  skills/product/requirements/github__awesome-copilot__prd
+  skills/product/strategy/github__awesome-copilot__gtm-positioning-strategy
+  skills/product/strategy/github__awesome-copilot__gtm-technical-product-pricing
+  skills/sales/deals/github__awesome-copilot__gtm-enterprise-account-planning
+  skills/sales/salesforce-ui/github__awesome-copilot__salesforce-component-standards
+  skills/sales/salesforce/github__awesome-copilot__salesforce-apex-quality
+  skills/sales/salesforce/github__awesome-copilot__salesforce-flow-design
+  skills/sales/support/github__awesome-copilot__gtm-enterprise-onboarding
+  skills/security/application/github__awesome-copilot__security-review
+  skills/security/cloud-identity/github__awesome-copilot__entra-agent-user
+  skills/security/static-analysis/github__awesome-copilot__codeql
+  skills/security/supply-chain/github__awesome-copilot__secret-scanning
+  skills/security/threat-modeling/github__awesome-copilot__threat-model-analyst
+  skills/three-d/cad/github__awesome-copilot__freecad-scripts
+  skills/writing/editing/github__awesome-copilot__convert-plaintext-to-md
+  skills/writing/editing/github__awesome-copilot__finnish-humanizer
+  skills/writing/translation/github__awesome-copilot__mkdocs-translations
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 2
+Copyright 2025 (c) Microsoft Corporation.
+
+Applies to:
+  skills/cloud/azure/github__awesome-copilot__azure-resource-visualizer
+  skills/cloud/azure/github__awesome-copilot__azure-role-selector
+  skills/devops/observability/github__awesome-copilot__appinsights-instrumentation
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 3
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Applies to:
+  skills/mobile-desktop/desktop/github__awesome-copilot__winmd-api-search
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+MIT text 2
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE
+
+========================================================================
+MIT text 3
+
+The MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

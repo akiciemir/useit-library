@@ -1,0 +1,90 @@
+Third-party notices for daymade/claude-code-skills
+
+Source: https://github.com/daymade/claude-code-skills at commit f7022fd946efd2a85434c99ceb2be1f54b50bbc2
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/daymade/claude-code-skills/blob/f7022fd946efd2a85434c99ceb2be1f54b50bbc2/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 daymade
+
+Applies to:
+  skills/ai-agents/coding-assistants/daymade__claude-code-skills__ima-copilot
+  skills/ai-agents/coding-assistants/daymade__claude-code-skills__statusline-generator
+  skills/ai-agents/evaluation/daymade__claude-code-skills__promptfoo-evaluation
+  skills/ai-agents/project-instructions/daymade__claude-code-skills__claude-md-progressive-disclosurer
+  skills/ai-agents/prompt-engineering/daymade__claude-code-skills__prompt-optimizer
+  skills/ai-agents/session-handoff/daymade__claude-code-skills__fixing-claude-export-conversations
+  skills/ai-agents/skill-authoring/daymade__claude-code-skills__marketplace-dev
+  skills/ai-agents/skill-authoring/daymade__claude-code-skills__skill-reviewer
+  skills/ai-agents/skill-discovery/daymade__claude-code-skills__claude-skills-troubleshooting
+  skills/ai-agents/skill-discovery/daymade__claude-code-skills__skills-search
+  skills/automation/browser/daymade__claude-code-skills__capture-screen
+  skills/automation/social-media-data/daymade__claude-code-skills__twitter-reader
+  skills/automation/web-scraping/daymade__claude-code-skills__scrapling-skill
+  skills/business/meetings-communication/daymade__claude-code-skills__meeting-minutes-taker
+  skills/cloud/cloudflare-edge/daymade__claude-code-skills__cloudflare-troubleshooting
+  skills/design/diagrams/daymade__claude-code-skills__mermaid-tools
+  skills/design/graphics/daymade__claude-code-skills__cli-demo-generator
+  skills/design/graphics/daymade__claude-code-skills__llm-icon-finder
+  skills/design/ui-design/daymade__claude-code-skills__ui-designer
+  skills/devops/infrastructure-as-code/daymade__claude-code-skills__terraform-skill
+  skills/devops/networking-systems/daymade__claude-code-skills__tunnel-doctor
+  skills/devops/networking-systems/daymade__claude-code-skills__windows-remote-desktop-connection-doctor
+  skills/education/developer-relations/daymade__claude-code-skills__teams-channel-post-writer
+  skills/engineering/debugging/daymade__claude-code-skills__debugging-network-issues
+  skills/engineering/documentation/daymade__claude-code-skills__docs-cleaner
+  skills/engineering/e2e-testing/daymade__claude-code-skills__frontend-visual-qa
+  skills/engineering/git/daymade__claude-code-skills__github-contributor
+  skills/engineering/git/daymade__claude-code-skills__github-ops
+  skills/engineering/repositories/daymade__claude-code-skills__repomix-unmixer
+  skills/engineering/testing/daymade__claude-code-skills__qa-expert
+  skills/finance/investment-research/daymade__claude-code-skills__financial-data-collector
+  skills/finance/investment-research/daymade__claude-code-skills__gangtise-copilot
+  skills/generative-media/audio/daymade__claude-code-skills__stepfun-tts
+  skills/generative-media/transcripts/daymade__claude-code-skills__youtube-downloader
+  skills/generative-media/video-production/daymade__claude-code-skills__video-comparer
+  skills/lifestyle/news-entertainment/daymade__claude-code-skills__douban-skill
+  skills/machine-learning/speech-nlp/daymade__claude-code-skills__asr-transcribe-to-text
+  skills/machine-learning/speech-nlp/daymade__claude-code-skills__audio-router
+  skills/machine-learning/speech-nlp/daymade__claude-code-skills__stepfun-asr
+  skills/marketing/research/daymade__claude-code-skills__competitors-analysis
+  skills/mobile-desktop/desktop/daymade__claude-code-skills__macos-cleaner
+  skills/mobile-desktop/ios/daymade__claude-code-skills__developing-ios-apps
+  skills/office/documents/daymade__claude-code-skills__doc-to-markdown
+  skills/office/documents/daymade__claude-code-skills__feishu-doc-scraper
+  skills/office/pdf/daymade__claude-code-skills__pdf-creator
+  skills/office/presentations/daymade__claude-code-skills__ppt-creator
+  skills/office/presentations/daymade__claude-code-skills__slides-creator
+  skills/office/spreadsheets/daymade__claude-code-skills__excel-automation
+  skills/product/strategy/daymade__claude-code-skills__product-analysis
+  skills/science/research-methods/daymade__claude-code-skills__deep-research
+  skills/security/supply-chain/daymade__claude-code-skills__repomix-safe-mixer
+  skills/writing/editing/daymade__claude-code-skills__fact-checker
+  skills/writing/translation/daymade__claude-code-skills__i18n-expert
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

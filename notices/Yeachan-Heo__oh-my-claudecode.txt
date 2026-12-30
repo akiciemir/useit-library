@@ -1,0 +1,130 @@
+Third-party notices for Yeachan-Heo/oh-my-claudecode
+
+Source: https://github.com/Yeachan-Heo/oh-my-claudecode at commit 6c8b573ac5ce7a338b16363cd9d90245138b3f27
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/Yeachan-Heo/oh-my-claudecode/blob/6c8b573ac5ce7a338b16363cd9d90245138b3f27/LICENSE
+Text: MIT text 1
+Copyright (c) 2025 Yeachan Heo
+Notice: NOTICE 1
+
+Applies to:
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__autopilot
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__autoresearch
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__ralph
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__self-improve
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__show-me-your-work
+  skills/ai-agents/autonomous-loops/Yeachan-Heo__oh-my-claudecode__ultragoal
+  skills/ai-agents/cli-delegation/Yeachan-Heo__oh-my-claudecode__ask
+  skills/ai-agents/coding-assistants/Yeachan-Heo__oh-my-claudecode__accounts
+  skills/ai-agents/coding-assistants/Yeachan-Heo__oh-my-claudecode__agent-quality
+  skills/ai-agents/coding-assistants/Yeachan-Heo__oh-my-claudecode__correct
+  skills/ai-agents/guardrails/Yeachan-Heo__oh-my-claudecode__guard
+  skills/ai-agents/memory-context/Yeachan-Heo__oh-my-claudecode__personal-mode
+  skills/ai-agents/memory-context/Yeachan-Heo__oh-my-claudecode__screenpipe
+  skills/ai-agents/orchestration/Yeachan-Heo__oh-my-claudecode__arena
+  skills/ai-agents/orchestration/Yeachan-Heo__oh-my-claudecode__graph
+  skills/ai-agents/orchestration/Yeachan-Heo__oh-my-claudecode__team
+  skills/ai-agents/project-instructions/Yeachan-Heo__oh-my-claudecode__deepinit
+  skills/ai-agents/prompt-engineering/Yeachan-Heo__oh-my-claudecode__goal-draft
+  skills/ai-agents/session-handoff/Yeachan-Heo__oh-my-claudecode__recall
+  skills/ai-agents/session-handoff/Yeachan-Heo__oh-my-claudecode__refit
+  skills/ai-agents/session-handoff/Yeachan-Heo__oh-my-claudecode__session-flow
+  skills/ai-agents/skill-authoring/Yeachan-Heo__oh-my-claudecode__skillify
+  skills/ai-agents/skill-discovery/Yeachan-Heo__oh-my-claudecode__skill
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__cancel
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__drydock
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__hud
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__map
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__models
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__omc-doctor
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__omc-setup
+  skills/ai-agents/workflow-packs/Yeachan-Heo__oh-my-claudecode__whats-new
+  skills/automation/messaging-bots/Yeachan-Heo__oh-my-claudecode__configure-notifications
+  skills/data/analytics/Yeachan-Heo__oh-my-claudecode__data-analysis
+  skills/design/ui-design/Yeachan-Heo__oh-my-claudecode__loft
+  skills/design/ui-review/Yeachan-Heo__oh-my-claudecode__design-audit
+  skills/devops/ci-cd/Yeachan-Heo__oh-my-claudecode__actions-audit
+  skills/devops/ci-cd/Yeachan-Heo__oh-my-claudecode__fix-ci
+  skills/devops/ci-cd/Yeachan-Heo__oh-my-claudecode__release
+  skills/devops/observability/Yeachan-Heo__oh-my-claudecode__release-watch
+  skills/engineering/code-review/Yeachan-Heo__oh-my-claudecode__co-change
+  skills/engineering/code-review/Yeachan-Heo__oh-my-claudecode__interrogate
+  skills/engineering/code-review/Yeachan-Heo__oh-my-claudecode__omc-review
+  skills/engineering/codebase-understanding/Yeachan-Heo__oh-my-claudecode__how
+  skills/engineering/codebase-understanding/Yeachan-Heo__oh-my-claudecode__learn-codebase
+  skills/engineering/codebase-understanding/Yeachan-Heo__oh-my-claudecode__pathfinder
+  skills/engineering/codebase-understanding/Yeachan-Heo__oh-my-claudecode__why
+  skills/engineering/debugging/Yeachan-Heo__oh-my-claudecode__debug
+  skills/engineering/documentation/Yeachan-Heo__oh-my-claudecode__doc-sync
+  skills/engineering/documentation/Yeachan-Heo__oh-my-claudecode__external-context
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__babysit
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__pr
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__pr-program
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__project-session-manager
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__stacked-delivery
+  skills/engineering/git/Yeachan-Heo__oh-my-claudecode__standup
+  skills/engineering/performance/Yeachan-Heo__oh-my-claudecode__hillclimb
+  skills/engineering/planning/Yeachan-Heo__oh-my-claudecode__ask-navigator
+  skills/engineering/planning/Yeachan-Heo__oh-my-claudecode__figure-it-out
+  skills/engineering/planning/Yeachan-Heo__oh-my-claudecode__launch
+  skills/engineering/planning/Yeachan-Heo__oh-my-claudecode__omc-plan
+  skills/engineering/planning/Yeachan-Heo__oh-my-claudecode__ralplan
+  skills/engineering/refactoring/Yeachan-Heo__oh-my-claudecode__ai-slop-cleaner
+  skills/engineering/repositories/Yeachan-Heo__oh-my-claudecode__harbor
+  skills/engineering/repositories/Yeachan-Heo__oh-my-claudecode__plan-clusters
+  skills/engineering/repositories/Yeachan-Heo__oh-my-claudecode__repo-health
+  skills/engineering/verification/Yeachan-Heo__oh-my-claudecode__create-verification-skill
+  skills/engineering/verification/Yeachan-Heo__oh-my-claudecode__maintain-verification-skill
+  skills/generative-media/video-production/Yeachan-Heo__oh-my-claudecode__video-pipeline
+  skills/office/documents/Yeachan-Heo__oh-my-claudecode__doc-delivery
+  skills/office/notes-knowledge/Yeachan-Heo__oh-my-claudecode__km
+  skills/office/notes-knowledge/Yeachan-Heo__oh-my-claudecode__wiki
+  skills/product/project-management/Yeachan-Heo__oh-my-claudecode__task-list
+  skills/product/requirements/Yeachan-Heo__oh-my-claudecode__deep-interview
+  skills/security/static-analysis/Yeachan-Heo__oh-my-claudecode__create-formal-verification-skill
+  skills/security/static-analysis/Yeachan-Heo__oh-my-claudecode__maintain-formal-verification-skill
+  skills/security/static-analysis/Yeachan-Heo__oh-my-claudecode__statechart
+  skills/writing/technical/Yeachan-Heo__oh-my-claudecode__technical-writing
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+NOTICE 1
+
+Third-party notices
+
+aider (https://github.com/Aider-AI/aider), Apache License 2.0
+  The repository map in src/tools/repo-map-tools.ts follows the ranking described
+  in aider's repository map article: files are nodes of a graph linked by the
+  names they use, ranked with a personalised PageRank, cut to a token budget.
+  The code is written for this project; no code or text was copied.
+
+hermes-agent (https://github.com/NousResearch/hermes-agent), MIT License
+  The agent-quality skill (skills/agent-quality/SKILL.md) is adapted from the
+  troubleshooting guide in hermes-agent, rewritten for Claude Code and OMC commands.

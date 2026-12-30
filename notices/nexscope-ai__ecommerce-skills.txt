@@ -1,0 +1,138 @@
+Third-party notices for nexscope-ai/ecommerce-skills
+
+Source: https://github.com/nexscope-ai/ecommerce-skills at commit 55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/nexscope-ai/ecommerce-skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Nexscope AI
+
+Applies to:
+  skills/business/startup/nexscope-ai__ecommerce-skills__ecommerce-business-plan
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-advertising
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-competitor-analysis
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-custom-orders
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-digital-products
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-keyword-research
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-listing-photography
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-multi-shop
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-offsite-ads
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-pricing-strategy
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-print-on-demand
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-product-description
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-review-strategy
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-seasonal-strategy
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-seo
+    Credit: Nexscope AI
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-seo-tags
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-shipping-strategy
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-shop-analytics
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-shop-branding
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-shop-setup
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-social-media-marketing
+  skills/commerce/etsy/nexscope-ai__ecommerce-skills__etsy-star-seller
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__competitive-pricing-strategy
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__competitor-price-analysis
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__competitor-price-tracker
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__dropshipping-product-research
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__dynamic-pricing-ecommerce
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__price-optimization-tool
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__product-description-generator
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__product-title-optimization
+  skills/commerce/listings-products/nexscope-ai__ecommerce-skills__walmart-listing-optimization
+  skills/commerce/operations/nexscope-ai__ecommerce-skills__ecommerce-returns-management
+  skills/commerce/operations/nexscope-ai__ecommerce-skills__ecommerce-shipping-rates
+  skills/commerce/operations/nexscope-ai__ecommerce-skills__review-monitoring
+  skills/commerce/operations/nexscope-ai__ecommerce-skills__warehouse-optimization
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-app-recommendations
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-blog-strategy
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-cart-abandonment
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-checkout-customization
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-dropshipping
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-email-flows
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-facebook-instagram-shop
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-google-channel
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-international
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-inventory-management
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-landing-page-builder
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-loyalty-program
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-marketing
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-migration
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-product-photography-guide
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-speed-optimization
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-subscription-setup
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-tax-compliance
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-theme-optimization
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-upsell-cross-sell
+  skills/commerce/shopify/nexscope-ai__ecommerce-skills__shopify-wholesale-channel
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-creator-marketplace
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-influencer-marketing
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-ads
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-affiliate-program
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-analytics
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-branding
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-compliance
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-content-strategy
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-conversion
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-creator-management
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-cross-border
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-customer-service
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-fulfillment
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-inventory
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-listing-optimization
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-pricing
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-product-research
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-promotions
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-returns
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-reviews
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-seller-guide
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-shipping
+  skills/commerce/tiktok-shop/nexscope-ai__ecommerce-skills__tiktok-shop-trending-products
+  skills/data/analytics/nexscope-ai__ecommerce-skills__sales-tracking-tool
+  skills/design/branding/nexscope-ai__ecommerce-skills__ecommerce-branding
+  skills/marketing/advertising/nexscope-ai__ecommerce-skills__ecommerce-ppc-strategy-planner
+  skills/marketing/advertising/nexscope-ai__ecommerce-skills__google-shopping-optimization
+  skills/marketing/content/nexscope-ai__ecommerce-skills__ecommerce-content-marketing
+  skills/marketing/conversion/nexscope-ai__ecommerce-skills__ecommerce-checkout-optimization
+  skills/marketing/conversion/nexscope-ai__ecommerce-skills__ecommerce-landing-page
+  skills/marketing/conversion/nexscope-ai__ecommerce-skills__ecommerce-personalization
+  skills/marketing/email/nexscope-ai__ecommerce-skills__ecommerce-email-marketing-builder
+  skills/marketing/growth/nexscope-ai__ecommerce-skills__ecommerce-growth-strategy
+  skills/marketing/growth/nexscope-ai__ecommerce-skills__ecommerce-marketing-strategy-builder
+  skills/marketing/growth/nexscope-ai__ecommerce-skills__product-launch-strategy
+  skills/marketing/research/nexscope-ai__ecommerce-skills__brand-monitoring
+    Credit: Nexscope AI
+  skills/marketing/research/nexscope-ai__ecommerce-skills__ecommerce-competitor-analysis
+  skills/marketing/research/nexscope-ai__ecommerce-skills__market-gap-analysis
+  skills/marketing/research/nexscope-ai__ecommerce-skills__product-review-analysis
+  skills/marketing/seo-keywords/nexscope-ai__ecommerce-skills__ecommerce-keyword-research
+  skills/marketing/seo/nexscope-ai__ecommerce-skills__product-page-seo
+  skills/marketing/social-media/nexscope-ai__ecommerce-skills__ecommerce-social-media-marketing
+  skills/marketing/social-media/nexscope-ai__ecommerce-skills__social-media-monitor
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

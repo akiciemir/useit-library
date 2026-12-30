@@ -1,0 +1,218 @@
+Third-party notices for cursor/plugins
+
+Source: https://github.com/cursor/plugins at commit 3f7f415a493a0d5d42c8a178469f0146e8e7f6a1
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/cli-for-agent/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/coding-assistants/cursor__plugins__cli-for-agents
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/continual-learning/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/memory-context/cursor__plugins__continual-learning
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/create-plugin/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/skill-authoring/cursor__plugins__create-plugin-scaffold
+  skills/ai-agents/skill-authoring/cursor__plugins__review-plugin-submission
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/cursor-sdk/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/agent-frameworks/cursor__plugins__cursor-sdk
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/cursor-team-kit/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/memory-context/cursor__plugins__workflow-from-chats
+  skills/automation/browser/cursor__plugins__control-ui
+  skills/business/meetings-communication/cursor__plugins__weekly-review
+  skills/business/meetings-communication/cursor__plugins__what-did-i-get-done
+  skills/devops/ci-cd/cursor__plugins__fix-ci
+  skills/devops/ci-cd/cursor__plugins__loop-on-ci
+  skills/engineering/code-review/cursor__plugins__get-pr-comments
+  skills/engineering/code-review/cursor__plugins__make-pr-easy-to-review
+  skills/engineering/code-review/cursor__plugins__pr-review-canvas
+  skills/engineering/code-review/cursor__plugins__review-and-ship
+  skills/engineering/debugging/cursor__plugins__check-compiler-errors
+  skills/engineering/e2e-testing/cursor__plugins__run-smoke-tests
+  skills/engineering/git/cursor__plugins__fix-merge-conflicts
+  skills/engineering/git/cursor__plugins__new-branch-and-pr
+  skills/engineering/refactoring/cursor__plugins__deslop
+  skills/engineering/testing/cursor__plugins__control-cli
+  skills/engineering/verification/cursor__plugins__verify-this
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/docs-canvas/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/engineering/documentation/cursor__plugins__docs-canvas
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/orchestrate/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/orchestration/cursor__plugins__orchestrate
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/origin-apps/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/coding-assistants/cursor__plugins__origin-api
+  skills/ai-agents/coding-assistants/cursor__plugins__port-github-app-to-origin
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Lauren Tan
+
+Applies to:
+  skills/ai-agents/autonomous-loops/cursor__plugins__show-me-your-work
+  skills/ai-agents/coding-assistants/cursor__plugins__correct
+  skills/ai-agents/coding-assistants/cursor__plugins__setup-benny
+  skills/ai-agents/memory-context/cursor__plugins__principle-guard-the-context-window
+  skills/ai-agents/memory-context/cursor__plugins__reflect
+  skills/ai-agents/orchestration/cursor__plugins__arena
+  skills/ai-agents/orchestration/cursor__plugins__principle-never-block-on-the-human
+  skills/ai-agents/orchestration/cursor__plugins__swarm
+  skills/ai-agents/prompt-engineering/cursor__plugins__in-your-own-words
+  skills/ai-agents/prompt-engineering/cursor__plugins__no-prose
+  skills/ai-agents/prompt-engineering/cursor__plugins__sharpen
+  skills/ai-agents/session-handoff/cursor__plugins__ketchup
+  skills/ai-agents/session-handoff/cursor__plugins__recall
+  skills/ai-agents/skill-authoring/cursor__plugins__automate-me
+  skills/ai-agents/workflow-packs/cursor__plugins__poteto-help
+  skills/ai-agents/workflow-packs/cursor__plugins__poteto-mode
+  skills/ai-agents/workflow-packs/cursor__plugins__setup-pstack
+  skills/automation/messaging-bots/cursor__plugins__make-bot-ui
+  skills/education/learning/cursor__plugins__teach
+  skills/engineering/architecture/cursor__plugins__architect
+  skills/engineering/architecture/cursor__plugins__principle-boundary-discipline
+  skills/engineering/architecture/cursor__plugins__principle-encode-lessons-in-structure
+  skills/engineering/architecture/cursor__plugins__principle-exhaust-the-design-space
+  skills/engineering/architecture/cursor__plugins__principle-foundational-thinking
+  skills/engineering/architecture/cursor__plugins__principle-make-operations-idempotent
+  skills/engineering/architecture/cursor__plugins__principle-model-the-domain
+  skills/engineering/architecture/cursor__plugins__principle-redesign-from-first-principles
+  skills/engineering/architecture/cursor__plugins__principle-separate-before-serializing-shared-state
+  skills/engineering/code-review/cursor__plugins__blast-radius
+  skills/engineering/code-review/cursor__plugins__interrogate
+  skills/engineering/codebase-understanding/cursor__plugins__how
+  skills/engineering/codebase-understanding/cursor__plugins__why
+  skills/engineering/debugging/cursor__plugins__principle-attack-the-premise
+  skills/engineering/debugging/cursor__plugins__principle-fix-root-causes
+  skills/engineering/debugging/cursor__plugins__reproduce-and-fix-issues
+  skills/engineering/debugging/cursor__plugins__triage-issue-reports
+  skills/engineering/implementation/cursor__plugins__principle-build-the-lever
+  skills/engineering/migration/cursor__plugins__principle-migrate-callers-then-delete-legacy-apis
+  skills/engineering/performance/cursor__plugins__benchmark-checklist
+  skills/engineering/performance/cursor__plugins__principle-explain-the-number
+  skills/engineering/planning/cursor__plugins__figure-it-out
+  skills/engineering/planning/cursor__plugins__principle-outcome-oriented-execution
+  skills/engineering/planning/cursor__plugins__principle-sequence-verifiable-units
+  skills/engineering/refactoring/cursor__plugins__no-comments
+  skills/engineering/refactoring/cursor__plugins__principle-laziness-protocol
+  skills/engineering/refactoring/cursor__plugins__principle-minimize-reader-load
+  skills/engineering/refactoring/cursor__plugins__principle-subtract-before-you-add
+  skills/engineering/tdd/cursor__plugins__tdd
+  skills/engineering/testing/cursor__plugins__principle-test-behavior-not-implementation
+  skills/engineering/verification/cursor__plugins__create-verification-skill
+  skills/engineering/verification/cursor__plugins__maintain-verification-skill
+  skills/engineering/verification/cursor__plugins__principle-prove-it-works
+  skills/languages/typescript-javascript/cursor__plugins__principle-type-system-discipline
+  skills/languages/typescript-javascript/cursor__plugins__typescript-best-practices
+  skills/product/strategy/cursor__plugins__principle-experience-first
+  skills/security/static-analysis/cursor__plugins__create-formal-verification-skill
+  skills/security/static-analysis/cursor__plugins__maintain-formal-verification-skill
+  skills/security/static-analysis/cursor__plugins__statechart
+  skills/writing/editing/cursor__plugins__bro
+  skills/writing/editing/cursor__plugins__reframe
+  skills/writing/editing/cursor__plugins__unslop
+  skills/writing/technical/cursor__plugins__technical-writing
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/ralph-loop/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/ai-agents/autonomous-loops/cursor__plugins__cancel-ralph
+  skills/ai-agents/autonomous-loops/cursor__plugins__ralph-loop
+  skills/ai-agents/autonomous-loops/cursor__plugins__ralph-loop-help
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/teaching/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/education/learning/cursor__plugins__create-learning-path
+  skills/education/learning/cursor__plugins__run-learning-retrospective
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/thermos/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/engineering/code-review/cursor__plugins__thermo-nuclear-code-quality-review
+  skills/engineering/code-review/cursor__plugins__thermo-nuclear-review
+  skills/engineering/code-review/cursor__plugins__thermos
+
+========================================================================
+License: MIT, from https://github.com/cursor/plugins/blob/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/x/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 Cursor
+
+Applies to:
+  skills/marketing/social-publishing/cursor__plugins__x-mcp-guide
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

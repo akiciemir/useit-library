@@ -1,0 +1,148 @@
+Third-party notices for owl-listener/designer-skills
+
+Source: https://github.com/owl-listener/designer-skills at commit 42241ae6e1f74a536a731923b4ea3ec24a3a6a43
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: MIT, from https://github.com/owl-listener/designer-skills/blob/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/LICENSE
+Text: MIT text 1
+Copyright (c) 2026 MC Dean
+
+Applies to:
+  skills/business/leadership-career/owl-listener__designer-skills__design-negotiation
+  skills/business/meetings-communication/owl-listener__designer-skills__stakeholder-alignment
+  skills/business/operations/owl-listener__designer-skills__team-workflow
+  skills/data/visualization/owl-listener__designer-skills__data-visualization
+  skills/design/branding/owl-listener__designer-skills__critique-brand-consistency
+  skills/design/design-systems/owl-listener__designer-skills__color-system
+  skills/design/design-systems/owl-listener__designer-skills__component-spec
+  skills/design/design-systems/owl-listener__designer-skills__design-debt-audit
+  skills/design/design-systems/owl-listener__designer-skills__design-principles
+  skills/design/design-systems/owl-listener__designer-skills__design-system-adoption
+  skills/design/design-systems/owl-listener__designer-skills__design-system-governance
+  skills/design/design-systems/owl-listener__designer-skills__design-token
+  skills/design/design-systems/owl-listener__designer-skills__design-token-audit
+  skills/design/design-systems/owl-listener__designer-skills__naming-convention
+  skills/design/design-systems/owl-listener__designer-skills__pattern-library
+  skills/design/design-systems/owl-listener__designer-skills__spacing-system
+  skills/design/design-systems/owl-listener__designer-skills__theming-system
+  skills/design/graphics/owl-listener__designer-skills__icon-system
+  skills/design/graphics/owl-listener__designer-skills__illustration-style
+  skills/design/typography/owl-listener__designer-skills__readable-measure
+  skills/design/typography/owl-listener__designer-skills__typography-scale
+  skills/design/ui-design/owl-listener__designer-skills__conversational-ux
+  skills/design/ui-design/owl-listener__designer-skills__error-handling-ux
+  skills/design/ui-design/owl-listener__designer-skills__feedback-patterns
+  skills/design/ui-design/owl-listener__designer-skills__form-design
+  skills/design/ui-design/owl-listener__designer-skills__gesture-patterns
+  skills/design/ui-design/owl-listener__designer-skills__handoff-spec
+  skills/design/ui-design/owl-listener__designer-skills__interfaces-that-feel
+  skills/design/ui-design/owl-listener__designer-skills__law-of-closure
+  skills/design/ui-design/owl-listener__designer-skills__law-of-common-region
+  skills/design/ui-design/owl-listener__designer-skills__law-of-continuity
+  skills/design/ui-design/owl-listener__designer-skills__law-of-figure-ground
+  skills/design/ui-design/owl-listener__designer-skills__law-of-proximity
+  skills/design/ui-design/owl-listener__designer-skills__law-of-similarity
+  skills/design/ui-design/owl-listener__designer-skills__loading-states
+  skills/design/ui-design/owl-listener__designer-skills__localization-design
+  skills/design/ui-design/owl-listener__designer-skills__navigation-patterns
+  skills/design/ui-design/owl-listener__designer-skills__platform-conventions
+  skills/design/ui-design/owl-listener__designer-skills__search-ux
+  skills/design/ui-design/owl-listener__designer-skills__ux-writing
+  skills/design/ui-design/owl-listener__designer-skills__visual-hierarchy
+  skills/design/ui-design/owl-listener__designer-skills__wireframe-spec
+  skills/design/ui-review/owl-listener__designer-skills__critique-affordance
+  skills/design/ui-review/owl-listener__designer-skills__critique-color
+  skills/design/ui-review/owl-listener__designer-skills__critique-composition
+  skills/design/ui-review/owl-listener__designer-skills__critique-information-density
+  skills/design/ui-review/owl-listener__designer-skills__critique-typography
+  skills/design/ui-review/owl-listener__designer-skills__critique-visual-hierarchy
+  skills/design/ui-review/owl-listener__designer-skills__design-critique
+  skills/design/ui-review/owl-listener__designer-skills__design-qa-checklist
+  skills/design/ui-review/owl-listener__designer-skills__design-review-process
+  skills/design/ux-research/owl-listener__designer-skills__aesthetic-usability
+  skills/design/ux-research/owl-listener__designer-skills__affinity-diagram
+  skills/design/ux-research/owl-listener__designer-skills__card-sort-analysis
+  skills/design/ux-research/owl-listener__designer-skills__case-study
+  skills/design/ux-research/owl-listener__designer-skills__click-test-plan
+  skills/design/ux-research/owl-listener__designer-skills__concept-selection
+  skills/design/ux-research/owl-listener__designer-skills__design-rationale
+  skills/design/ux-research/owl-listener__designer-skills__diary-study-plan
+  skills/design/ux-research/owl-listener__designer-skills__doherty-threshold
+  skills/design/ux-research/owl-listener__designer-skills__empathy-map
+  skills/design/ux-research/owl-listener__designer-skills__experience-map
+  skills/design/ux-research/owl-listener__designer-skills__fitts-law
+  skills/design/ux-research/owl-listener__designer-skills__heuristic-evaluation
+  skills/design/ux-research/owl-listener__designer-skills__hicks-law
+  skills/design/ux-research/owl-listener__designer-skills__information-architecture
+  skills/design/ux-research/owl-listener__designer-skills__jakobs-law
+  skills/design/ux-research/owl-listener__designer-skills__journey-map
+  skills/design/ux-research/owl-listener__designer-skills__millers-law
+  skills/design/ux-research/owl-listener__designer-skills__onboarding-design
+  skills/design/ux-research/owl-listener__designer-skills__parallel-concepts
+  skills/design/ux-research/owl-listener__designer-skills__peak-end-rule
+  skills/design/ux-research/owl-listener__designer-skills__prototype-strategy
+  skills/design/ux-research/owl-listener__designer-skills__qual-quant-triangulation
+  skills/design/ux-research/owl-listener__designer-skills__research-repository
+  skills/design/ux-research/owl-listener__designer-skills__serial-position-effect
+  skills/design/ux-research/owl-listener__designer-skills__service-blueprint
+  skills/design/ux-research/owl-listener__designer-skills__survey-design
+  skills/design/ux-research/owl-listener__designer-skills__teslers-law
+  skills/design/ux-research/owl-listener__designer-skills__test-scenario
+  skills/design/ux-research/owl-listener__designer-skills__usability-test-plan
+  skills/design/ux-research/owl-listener__designer-skills__user-flow-diagram
+  skills/design/ux-research/owl-listener__designer-skills__user-persona
+  skills/design/ux-research/owl-listener__designer-skills__von-restorff-effect
+  skills/design/ux-research/owl-listener__designer-skills__zeigarnik-effect
+  skills/design/visual-styles/owl-listener__designer-skills__dark-mode-design
+  skills/engineering/documentation/owl-listener__designer-skills__documentation-template
+  skills/engineering/git/owl-listener__designer-skills__version-control-strategy
+  skills/frontend/accessibility/owl-listener__designer-skills__accessibility-audit
+  skills/frontend/accessibility/owl-listener__designer-skills__accessibility-test-plan
+  skills/frontend/css/owl-listener__designer-skills__layout-grid
+  skills/frontend/css/owl-listener__designer-skills__responsive-design
+  skills/frontend/state-data/owl-listener__designer-skills__state-machine
+  skills/marketing/content/owl-listener__designer-skills__content-strategy
+  skills/marketing/research/owl-listener__designer-skills__competitive-analysis
+  skills/motion/interface-motion/owl-listener__designer-skills__micro-interaction-spec
+  skills/motion/principles/owl-listener__designer-skills__animation-principles
+  skills/motion/principles/owl-listener__designer-skills__motion-system
+  skills/office/presentations/owl-listener__designer-skills__presentation-deck
+  skills/product/discovery/owl-listener__designer-skills__interview-script
+  skills/product/discovery/owl-listener__designer-skills__jobs-to-be-done
+  skills/product/discovery/owl-listener__designer-skills__opportunity-framework
+  skills/product/discovery/owl-listener__designer-skills__summarize-interview
+  skills/product/metrics/owl-listener__designer-skills__a-b-test-design
+  skills/product/metrics/owl-listener__designer-skills__behavioural-analytics
+  skills/product/metrics/owl-listener__designer-skills__design-impact-reporting
+  skills/product/metrics/owl-listener__designer-skills__metrics-definition
+  skills/product/requirements/owl-listener__designer-skills__design-brief
+  skills/product/roadmap-delivery/owl-listener__designer-skills__design-sprint-plan
+  skills/product/strategy/owl-listener__designer-skills__business-design
+  skills/product/strategy/owl-listener__designer-skills__north-star-vision
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

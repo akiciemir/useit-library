@@ -1,0 +1,549 @@
+Third-party notices for nomadamas/k-skill
+
+Source: https://github.com/nomadamas/k-skill at commit 8012c07d45412436a096b3a0a8130a73c1e223f8
+
+Changes: each skill was moved to a folder of its own, sorted by topic. Binary and media files, empty files,
+very large files, git control files and agent instruction files (such as CLAUDE.md) were left out.
+The contents of the copied files were not changed.
+
+========================================================================
+License: Apache-2.0, from the license file in each folder below
+Text: Apache-2.0 text 1
+Copyright 2026 kimlawtech (SpeciAI)
+
+Applies to:
+  skills/finance/accounting/nomadamas__k-skill__korean-jangbu-for
+
+========================================================================
+License: Apache-2.0, from the license file in each folder below
+Text: Apache-2.0 text 2
+Copyright 2026 kimlawtech (SpeciAI)
+
+Applies to:
+  skills/legal/privacy/nomadamas__k-skill__korean-privacy-terms
+
+========================================================================
+License: MIT, from https://github.com/nomadamas/k-skill/blob/8012c07d45412436a096b3a0a8130a73c1e223f8/LICENSE
+Text: MIT text 1
+Copyright (c) 2026
+
+Applies to:
+  skills/ai-agents/skill-discovery/nomadamas__k-skill__k-skill-cleaner
+  skills/ai-agents/skill-discovery/nomadamas__k-skill__k-skill-setup
+  skills/automation/messaging-bots/nomadamas__k-skill__kakaotalk-mac
+  skills/business/hr-recruiting/nomadamas__k-skill__daangn-jobs-search
+  skills/business/hr-recruiting/nomadamas__k-skill__job-posting-match
+  skills/business/hr-recruiting/nomadamas__k-skill__jobkorea-talent-search
+  skills/business/hr-recruiting/nomadamas__k-skill__saramin-talent-search
+  skills/business/startup/nomadamas__k-skill__kstartup-search
+  skills/data/public-data/nomadamas__k-skill__assembly-bill-vote-search
+  skills/data/public-data/nomadamas__k-skill__biz-health-check
+  skills/data/public-data/nomadamas__k-skill__building-register-search
+  skills/data/public-data/nomadamas__k-skill__d2b-notice-search
+  skills/data/public-data/nomadamas__k-skill__fsc-corporate-info
+  skills/data/public-data/nomadamas__k-skill__g2b-order-plan-search
+  skills/data/public-data/nomadamas__k-skill__g2b-sanctioned-supplier
+  skills/data/public-data/nomadamas__k-skill__gongsijiga-search
+  skills/data/public-data/nomadamas__k-skill__gov-overseas-trip-report
+  skills/data/public-data/nomadamas__k-skill__government-support-survey
+  skills/data/public-data/nomadamas__k-skill__iros-registry-automation
+  skills/data/public-data/nomadamas__k-skill__kosis-stats
+  skills/data/public-data/nomadamas__k-skill__localdata-business-status
+  skills/data/public-data/nomadamas__k-skill__national-pension-workplace
+  skills/data/public-data/nomadamas__k-skill__nts-tax-delinquency
+  skills/data/public-data/nomadamas__k-skill__s2b-notice-search
+  skills/data/public-data/nomadamas__k-skill__store-longevity-radar
+  skills/devops/networking-systems/nomadamas__k-skill__kr-whois-lookup
+  skills/education/learning/nomadamas__k-skill__korean-scholarship-search
+  skills/finance/accounting/nomadamas__k-skill__popbill
+  skills/finance/investment-research/nomadamas__k-skill__bok-ecos-stats
+  skills/finance/investment-research/nomadamas__k-skill__company-analysis
+  skills/finance/investment-research/nomadamas__k-skill__daishin-report-search
+  skills/finance/investment-research/nomadamas__k-skill__k-dart
+  skills/finance/investment-research/nomadamas__k-skill__korean-bond-search
+  skills/finance/investment-research/nomadamas__k-skill__korean-stock-search
+  skills/finance/investment-research/nomadamas__k-skill__market-event-impact
+  skills/finance/investment-research/nomadamas__k-skill__multi-asset-morning-briefing
+  skills/finance/trading/nomadamas__k-skill__toss-investment
+  skills/legal/ip/nomadamas__k-skill__korean-patent-search
+  skills/legal/litigation-regulatory/nomadamas__k-skill__court-payment-order-assistant
+  skills/legal/litigation-regulatory/nomadamas__k-skill__korean-law-search
+  skills/lifestyle/food/nomadamas__k-skill__bccard-eatpl-search
+  skills/lifestyle/food/nomadamas__k-skill__heyyumi
+  skills/lifestyle/food/nomadamas__k-skill__hola-poke-yeoksam
+  skills/lifestyle/food/nomadamas__k-skill__kamis-food-price
+  skills/lifestyle/food/nomadamas__k-skill__mfds-food-safety
+  skills/lifestyle/health-fitness/nomadamas__k-skill__kpic-drug-search
+  skills/lifestyle/health-fitness/nomadamas__k-skill__mfds-drug-safety
+  skills/lifestyle/health-fitness/nomadamas__k-skill__nhis-care-checkup-search
+  skills/lifestyle/local-services/nomadamas__k-skill__animal-pharmacy-search
+  skills/lifestyle/local-services/nomadamas__k-skill__cheap-gas-nearby
+  skills/lifestyle/local-services/nomadamas__k-skill__donation-place-search
+  skills/lifestyle/local-services/nomadamas__k-skill__emergency-room-beds
+  skills/lifestyle/local-services/nomadamas__k-skill__ev-charger-nearby
+  skills/lifestyle/local-services/nomadamas__k-skill__ev-subsidy-status
+  skills/lifestyle/local-services/nomadamas__k-skill__fine-dust-location
+  skills/lifestyle/local-services/nomadamas__k-skill__han-river-water-level
+  skills/lifestyle/local-services/nomadamas__k-skill__household-waste-info
+  skills/lifestyle/local-services/nomadamas__k-skill__k-schoollunch-menu
+  skills/lifestyle/local-services/nomadamas__k-skill__kakao-bar-nearby
+  skills/lifestyle/local-services/nomadamas__k-skill__korea-weather
+  skills/lifestyle/local-services/nomadamas__k-skill__korean-holiday-calendar
+  skills/lifestyle/local-services/nomadamas__k-skill__library-book-search
+  skills/lifestyle/local-services/nomadamas__k-skill__parking-lot-search
+  skills/lifestyle/local-services/nomadamas__k-skill__public-restroom-nearby
+  skills/lifestyle/local-services/nomadamas__k-skill__religious-facility-search
+  skills/lifestyle/local-services/nomadamas__k-skill__seoul-weather-risk
+  skills/lifestyle/local-services/nomadamas__k-skill__sharenuri-facility-search
+  skills/lifestyle/local-services/nomadamas__k-skill__zipcode-search
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__geeknews-search
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__hankookilbo-news
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__kopis-performance-search
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__korean-cinema-search
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__lotto-results
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__naver-news-search
+  skills/lifestyle/news-entertainment/nomadamas__k-skill__ticket-availability
+  skills/lifestyle/real-estate/nomadamas__k-skill__court-auction-notice-search
+  skills/lifestyle/real-estate/nomadamas__k-skill__daangn-realty-search
+  skills/lifestyle/real-estate/nomadamas__k-skill__housing-official-price
+  skills/lifestyle/real-estate/nomadamas__k-skill__housing-subscription-reference
+  skills/lifestyle/real-estate/nomadamas__k-skill__lh-notice-search
+  skills/lifestyle/real-estate/nomadamas__k-skill__real-estate-search
+  skills/lifestyle/real-estate/nomadamas__k-skill__sh-notice-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__bunjang-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__consumer-price-safety-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__coupang-product-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__daangn-cars-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__daangn-used-goods-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__daiso-product-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__danawa-price-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__delivery-tracking
+  skills/lifestyle/shopping-home/nomadamas__k-skill__market-kurly-search
+  skills/lifestyle/shopping-home/nomadamas__k-skill__ohou-today-deal
+  skills/lifestyle/shopping-home/nomadamas__k-skill__olive-young-search
+  skills/lifestyle/sports/nomadamas__k-skill__kbl-results
+  skills/lifestyle/sports/nomadamas__k-skill__kbo-results
+  skills/lifestyle/sports/nomadamas__k-skill__kleague-results
+  skills/lifestyle/sports/nomadamas__k-skill__korean-marathon-schedule
+  skills/lifestyle/sports/nomadamas__k-skill__lck-analytics
+  skills/lifestyle/thinking-tools/nomadamas__k-skill__naming-house
+  skills/lifestyle/thinking-tools/nomadamas__k-skill__saju-fortune
+  skills/lifestyle/travel/nomadamas__k-skill__express-bus-booking
+  skills/lifestyle/travel/nomadamas__k-skill__flight-ticket-search
+  skills/lifestyle/travel/nomadamas__k-skill__foresttrip-vacancy
+  skills/lifestyle/travel/nomadamas__k-skill__highway-traffic-status
+  skills/lifestyle/travel/nomadamas__k-skill__intercity-bus-booking
+  skills/lifestyle/travel/nomadamas__k-skill__kakao-map
+  skills/lifestyle/travel/nomadamas__k-skill__komsa-ferry-info
+  skills/lifestyle/travel/nomadamas__k-skill__korean-heritage-search
+  skills/lifestyle/travel/nomadamas__k-skill__korean-transit-route
+  skills/lifestyle/travel/nomadamas__k-skill__mofa-travel-safety
+  skills/lifestyle/travel/nomadamas__k-skill__myrealtrip-search
+  skills/lifestyle/travel/nomadamas__k-skill__railway-timetable
+  skills/lifestyle/travel/nomadamas__k-skill__seoul-bike
+  skills/lifestyle/travel/nomadamas__k-skill__seoul-density
+  skills/lifestyle/travel/nomadamas__k-skill__seoul-subway-arrival
+  skills/lifestyle/travel/nomadamas__k-skill__subway-lost-property
+  skills/marketing/advertising/nomadamas__k-skill__naver-ad-performance
+  skills/marketing/research/nomadamas__k-skill__naver-blog-research
+  skills/office/documents/nomadamas__k-skill__hwp
+  skills/office/documents/nomadamas__k-skill__rhwp-advanced
+  skills/office/documents/nomadamas__k-skill__rhwp-edit
+  skills/sales/prospecting/nomadamas__k-skill__boim-business-search
+  skills/science/research-methods/nomadamas__k-skill__joseon-sillok-search
+  skills/science/research-methods/nomadamas__k-skill__keris-academic-search
+  skills/writing/creative/nomadamas__k-skill__korean-middle-korean
+  skills/writing/editing/nomadamas__k-skill__korean-character-count
+  skills/writing/editing/nomadamas__k-skill__korean-humanizer
+  skills/writing/editing/nomadamas__k-skill__korean-spell-check
+
+========================================================================
+License: MIT, from the license file in each folder below
+Text: MIT text 1
+Copyright (c) 2026
+
+Applies to:
+  skills/finance/investment-research/nomadamas__k-skill__government-bond-analysis
+
+========================================================================
+Apache-2.0 text 1
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for describing the origin of the Work and
+      reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Support. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or support.
+
+   END OF TERMS AND CONDITIONS
+
+========================================================================
+Apache-2.0 text 2
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+========================================================================
+MIT text 1
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
